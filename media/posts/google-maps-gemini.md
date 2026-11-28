@@ -1,6 +1,7 @@
 ---
 title: 【2026年10月】GoogleマップのGeminiはオフにできる？ナビ・マップに相談の設定とデータ
 date: 2026-10-13
+modified: 2026-11-29
 category: AI活用
 description: GoogleマップのGeminiを止める設定をヘルプで確認。ナビ中の「OK Google」をAndroidとiPhoneで切る場所、マップに相談を切る設定がヘルプに見当たらないこと、会話と位置情報の扱い、使えないときの条件まで。
 cover_tag: 設定
@@ -159,6 +160,9 @@ Androidの仕事用プロファイル、管理者が許可していない仕事�
 ### Googleアシスタントに戻せますか？
 スマホのGoogleアシスタントは2026年9月4日から提供の終了が始まると報じられており、戻す方法はあてにできません。Androidでナビ中に声でGeminiを呼ぶ入口は、Geminiアプリの「OK Google」です。
 
+### マップに相談の新機能にオフにする設定は増えましたか？
+公式の発表とヘルプを見る限り、増えていません。Googleは2026年11月16日の公式ブログで、マップに相談に旅程づくり・保存したリストの検索・予約の空き探しを足すと発表しましたが、オフにする設定には触れていません。Googleマップ ヘルプ「[Google マップで質問する](https://support.google.com/maps/answer/16842041?hl=ja)」も、2026年11月29日に見た時点で会話の削除と共有リンクの管理だけで、機能を切る項目はありません。旅程と保存したリストの検索はマップに相談が使える国すべてで、予約の空き探しと経路の事前情報はまず米国から始まります。
+
 ## 出典
 
 本文の手順と条件は2026年10月13日に取得した次の公式ページで確認しています。Googleマップの画面は端末で試していないため、項目の名前がアプリの版で違うことがあります。
@@ -175,3 +179,4 @@ Androidの仕事用プロファイル、管理者が許可していない仕事�
 - [Google Maps launches Gemini features, including landmark navigation](https://blog.google/products-and-platforms/products/maps/gemini-navigation-features-landmark-lens/)（Google 公式ブログ、2025年11月5日）
 - [Gemini in navigation is now available for walking and cycling in Google Maps](https://blog.google/products-and-platforms/products/maps/gemini-navigation-biking-walking/)（Google 公式ブログ、2026年1月29日）
 - [「Googleアシスタント」モバイル版が終了へ 9月4日からアクセス削除開始、Geminiに一本化](https://www.itmedia.co.jp/mobile/articles/2608/06/news064.html)（ITmedia Mobile、2026年8月6日）
+- [New Ask Maps features to help with holiday travel and prep](https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/)（Google 公式ブログ、2026年11月16日。旅程・保存したリストの検索・予約の空き探しと、使える国）
