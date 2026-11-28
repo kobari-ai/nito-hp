@@ -159,6 +159,9 @@ Androidの仕事用プロファイル、管理者が許可していない仕事�
 ### Googleアシスタントに戻せますか？
 スマホのGoogleアシスタントは2026年9月4日から提供の終了が始まると報じられており、戻す方法はあてにできません。Androidでナビ中に声でGeminiを呼ぶ入口は、Geminiアプリの「OK Google」です。
 
+### マップに相談の新機能にオフにする設定は増えましたか？
+2026年11月16日、Googleは「マップに相談」に複数日の旅程作成など新機能を追加したと複数のニュースサイトが報じています（公式ブログはクラウドから確認できず本文未確認）。報じられた範囲にオフにする設定の追加は含まれていません。機能が増えても、切る設定がヘルプに見当たらない状況は本文の調査時点（2026年10月13日）から変わっていないとみられます。
+
 ## 出典
 
 本文の手順と条件は2026年10月13日に取得した次の公式ページで確認しています。Googleマップの画面は端末で試していないため、項目の名前がアプリの版で違うことがあります。
@@ -175,3 +178,4 @@ Androidの仕事用プロファイル、管理者が許可していない仕事�
 - [Google Maps launches Gemini features, including landmark navigation](https://blog.google/products-and-platforms/products/maps/gemini-navigation-features-landmark-lens/)（Google 公式ブログ、2025年11月5日）
 - [Gemini in navigation is now available for walking and cycling in Google Maps](https://blog.google/products-and-platforms/products/maps/gemini-navigation-biking-walking/)（Google 公式ブログ、2026年1月29日）
 - [「Googleアシスタント」モバイル版が終了へ 9月4日からアクセス削除開始、Geminiに一本化](https://www.itmedia.co.jp/mobile/articles/2608/06/news064.html)（ITmedia Mobile、2026年8月6日）
+- [Google マップ「マップに相談」4つの新機能展開](https://jetstream.blog/?p=229435)（jetstream.blog、2026年11月16日。二次情報・本文未確認。旅程作成・ルート案内・予約検索・保存リストの空き状況検索の4機能を報道）
