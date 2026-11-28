@@ -116,7 +116,7 @@ desc: 業務別の削減時間を対象の人数・時期・実績か見込み�
 
 PKSHA VoiceAgentは、大量の着信がある窓口向けのボイスボットです。用件を聞いて最適な窓口に振り分けるAI-IVRプランと、予約の受付・変更・キャンセルや資料請求のような特定の手続きを自動で終える自動応答プランがあります。聞き取った内容を引き継いでオペレーターに転送でき、CTI・PBXの連携先としてAvaya・BIZTEL・CT-e1/SaaS・Genesysのロゴを載せています。入電の理由を分類するコールリーズン分析で、次に自動化する用件を選べます。
 
-<!-- SHOT: 画面 https://aisaas.pkshatech.com/voicebot/・本文だけにある探す語「CTI/PBX連携」・赤枠にする語「代表的なCTIやPBXとの連携が可能」・PC・alt「PKSHA VoiceAgentのCTI・PBX連携の欄。Avaya・BIZTEL・CT-e1/SaaS・Genesysのロゴが並ぶ」・figcaption「PKSHA VoiceAgentのCTI・PBX連携（2026年11月29日）」 -->
+<figure class="post-figure"><img src="/media/images/ai-call-center-comparison/pksha-cti.png" alt="PKSHA VoiceAgentのCTI・PBX連携の欄。Avaya・BIZTEL・CT-e1/SaaS・Genesysのロゴが並ぶ" loading="lazy"><figcaption>PKSHA VoiceAgentのCTI・PBX連携（2026年11月29日）</figcaption></figure>
 
 ### ② MOBI VOICE
 
@@ -130,7 +130,7 @@ PKSHA Speech Insightは、通話中の支援と通話後の後処理、応対の
 
 AmiVoice Communication Suiteは、アドバンスト・メディアの全通話テキスト化の製品で、公式は導入実績630社と書いています。リアルタイムの文字起こしに加え、応対品質の評価・感情の解析・要約を自動で出し、要約や住所の抽出ごとに使う生成AIのモデル（Azure OpenAI・Claude・Geminiなど）を選べます。セキュリティの要件が厳しい会社向けに、社内で動かすローカルのモデルも用意されました。**9席以下のセンターやお客様相談室向けに月額10万円の料金を公開している**のは、7製品の中でここだけです。少数席でのPoCのほか、録音済みの音声を預けて試験する方法もあります。
 
-<!-- SHOT: 画面 https://www.advanced-media.co.jp/lp/communication-suite/・本文だけにある探す語「小規模なコールセンターでも導入できますか」・赤枠にする語「月額10万円」・PC・alt「AmiVoice Communication Suiteのよくある質問。9席以下のセンターやお客様相談室向けに月額10万円と書かれている」・figcaption「AmiVoice Communication Suiteのよくある質問（2026年11月29日）」 -->
+<figure class="post-figure"><img src="/media/images/ai-call-center-comparison/amivoice-price.png" alt="AmiVoice Communication Suiteの小規模センター向けプラン。9席以下のセンターやお客様相談室向けに月額10万円と書かれている" loading="lazy"><figcaption>AmiVoice Communication Suiteの小規模センター向けの低価格プラン（2026年11月29日）</figcaption></figure>
 
 ### ⑤ MOBI VOICE＋MooA
 
