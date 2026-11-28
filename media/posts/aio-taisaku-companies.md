@@ -369,6 +369,7 @@ Google検索については必要ありません。Googleの公式ガイドは�
 - [工務店・注文住宅会社におすすめのAIO対策会社](/media/koumuten-aio-companies/)
 - [リフォーム会社におすすめのAIO対策会社](/media/reform-aio-companies/)
 - [人材紹介会社におすすめのAIO対策会社](/media/recruitment-aio-companies/)
+- [人材派遣会社におすすめのAIO対策会社](/media/staffing-aio-companies/)
 - [保険代理店におすすめのAIO対策会社](/media/insurance-agency-aio-companies/)
 - [M&A仲介会社におすすめのAIO対策会社](/media/ma-aio-companies/)
 - [不動産売買・仲介会社におすすめのAIO対策会社](/media/real-estate-aio-companies/)
@@ -377,6 +378,7 @@ Google検索については必要ありません。Googleの公式ガイドは�
 - [介護施設・老人ホーム向けのAIO対策会社](/media/kaigo-aio-companies/)
 - [クリニック・病院向けのAIO対策会社](/media/clinic-aio-companies/)
 - [ホテル・旅館向けのAIO対策会社](/media/hotel-aio-companies/)
+- [美容室におすすめのAIO対策会社](/media/hair-salon-aio-companies/)
 - [EC（通販）のAIO対策会社](/media/ec-aio-companies/)
 
 地域で絞るなら、[大阪のAIO対策・LLMO対策会社おすすめ9選](/media/osaka-aio-companies/)で大阪に拠点のある会社を比べています。東京に拠点のある会社は[東京のLLMO対策・AIO対策会社おすすめ9選](/media/tokyo-aio-companies/)で比べています。
