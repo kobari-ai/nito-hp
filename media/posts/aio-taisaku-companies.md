@@ -377,6 +377,7 @@ Google検索については必要ありません。Googleの公式ガイドは�
 - [結婚相談所におすすめのAIO対策会社](/media/marriage-agency-aio-companies/)
 - [介護施設・老人ホーム向けのAIO対策会社](/media/kaigo-aio-companies/)
 - [クリニック・病院向けのAIO対策会社](/media/clinic-aio-companies/)
+- [整骨院・接骨院・整体におすすめのAIO対策会社](/media/seikotsuin-aio-companies/)
 - [ホテル・旅館向けのAIO対策会社](/media/hotel-aio-companies/)
 - [美容室におすすめのAIO対策会社](/media/hair-salon-aio-companies/)
 - [エステ・脱毛サロンにおすすめのAIO対策会社](/media/esthetic-salon-aio-companies/)
