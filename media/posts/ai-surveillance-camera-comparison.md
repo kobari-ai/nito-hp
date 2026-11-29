@@ -44,7 +44,7 @@ AIは映像の中から人・車・物を見つけ、その位置や動き方を
 
 検知の対象は製品ごとに違いますが、主な用途は次の5つにまとまります。**自社で減らしたい見回りや映像の見直しが、この表のどの行に当たるかを先に決めると、候補の製品が絞れます**。
 
-<!-- SHOT: 図 cam_detect（ChatGPT で作成、プロンプトは撮影リスト）→ ai-surveillance-camera-comparison_detect.png・alt「AI監視カメラで検知できる主な内容。侵入と立ち入り、転倒と危険行動、人数と混雑の3つ」 -->
+<figure class="post-figure"><img src="/media/images/ai-surveillance-camera-comparison/ai-surveillance-camera-comparison_detect.png" alt="AI監視カメラで検知できる主な内容。侵入と立ち入り、転倒と危険行動、人数と混雑の3つ" loading="lazy"></figure>
 
 | 検知の内容 | 主な使い場所 |
 |---|---|
@@ -98,7 +98,7 @@ AIが24時間映像を見て、条件に合った場面だけを知らせるた�
 
 7製品はカメラとクラウドが一体の型・今のカメラに後付けする型・工場など現場向けの型に分かれます。**今のカメラを残したいか、映像を社外に出してよいか、何を検知したいかで合う型が決まります**。
 
-<!-- SHOT: 図 cam_types（ChatGPT で作成、プロンプトは撮影リスト）→ ai-surveillance-camera-comparison_types.png・alt「AI監視カメラの3つの型。カメラとクラウドが一体の型、今のカメラに後付けする型、現場向けの型」 -->
+<figure class="post-figure"><img src="/media/images/ai-surveillance-camera-comparison/ai-surveillance-camera-comparison_types.png" alt="AI監視カメラの3つの型。カメラとクラウドが一体の型、今のカメラに後付けする型、現場向けの型" loading="lazy"></figure>
 
 - **工場**: 転倒や立ち入り禁止区域への侵入を検知したいなら、キヤノンの映像DXシリーズのような現場向けの型か、既設カメラに付けるAWLBOX・AI Security asillaが候補です
 - **店舗**: 夜間の侵入や来店客の数を見たい店舗には、カメラを入れ替えてすぐ使えるSafie Oneのような一体の型が向いています
@@ -157,8 +157,6 @@ Safieの金額は税込、OPTiMは税抜の表示です。どの製品も、カ�
 
 導入の期間はOPTiM AI Cameraが最短2営業日で、アジラは契約から約1か月です。アジラはここに通常の行動を学ぶ約1週間が加わり、現場での調査や工事が必要な製品ほど期間は延びます。
 
-<!-- SHOT: 画面 https://safie.jp/plan/・本文だけにある探す語「実際の利用料金イメージ」・赤枠にする語「小計： 299,050 円」・PC・alt「Safieの料金プランのページに載る料金の例。屋内カメラ2台と屋外カメラ1台で初期費用299,050円」・figcaption「Safieの料金プランのページ（2026年11月30日）」 -->
-
 ## 顔の画像を扱うときの注意点は？
 
 カメラの画像や顔の特徴のデータで特定の個人を識別できるなら、個人情報保護法の個人情報になります。顔識別機能付きカメラについて個人情報保護委員会は、**犯罪防止の目的だけでなく顔識別機能を使っていることも明らかにして利用目的を特定し、本人に通知または公表する必要がある**としています。カメラの外見からは顔識別に使っていると分からないためです。
@@ -171,7 +169,7 @@ Safieの金額は税込、OPTiMは税抜の表示です。どの製品も、カ�
 
 導入は相談と現地の確認・構成の提案・設置・試しの運用の順に進めるのが一般的です。
 
-<!-- SHOT: 図 cam_flow（ChatGPT で作成、プロンプトは撮影リスト）→ ai-surveillance-camera-comparison_flow.png・alt「AI監視カメラの導入の流れ。現地の確認、現場での試験運用、通知の条件の見直し」 -->
+<figure class="post-figure"><img src="/media/images/ai-surveillance-camera-comparison/ai-surveillance-camera-comparison_flow.png" alt="AI監視カメラの導入の流れ。現地の確認、現場での試験運用、通知の条件の見直し" loading="lazy"></figure>
 
 AWLBOXの公式では、課題のヒアリングと既設カメラ・ネットワークの確認、現地調査と構成の提案、契約と設置工事、PoCを含む運用開始の順です。アジラは申し込み、機材の選定、発注の確認、現場への設置、利用開始の5段階です。**どの製品でも、最初に「どこで何を検知し、通知を誰が受けて何をするか」を1枚にまとめておくと、見積もりの比較と試しの運用の評価がしやすくなります**。
 
