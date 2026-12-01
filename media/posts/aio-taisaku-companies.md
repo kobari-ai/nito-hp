@@ -367,7 +367,7 @@ Google検索については必要ありません。Googleの公式ガイドは�
 - [食品・飲料メーカーにおすすめのAIO対策会社](/media/food-maker-aio-companies/)
 - [建設会社におすすめのAIO対策会社](/media/construction-aio-companies/)
 - [工務店・注文住宅会社におすすめのAIO対策会社](/media/koumuten-aio-companies/)
-- [リフォーム会社におすすめのAIO対策会社](/media/reform-aio-companies/)
+- [リフォーム会社・外壁塗装・太陽光／蓄電池の会社におすすめのAIO対策会社](/media/reform-aio-companies/)
 - [人材紹介会社におすすめのAIO対策会社](/media/recruitment-aio-companies/)
 - [人材派遣会社におすすめのAIO対策会社](/media/staffing-aio-companies/)
 - [保険代理店におすすめのAIO対策会社](/media/insurance-agency-aio-companies/)
