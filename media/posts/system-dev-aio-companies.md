@@ -1,4 +1,5 @@
 ---
+redirect: /media/saas-aio-companies/
 title: 【2026年11月】システム開発会社におすすめのAIO対策（AI検索対策）会社7選・選び方
 date: 2026-11-17
 modified: 2026-11-30
