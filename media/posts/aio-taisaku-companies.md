@@ -365,15 +365,14 @@ Google検索については必要ありません。Googleの公式ガイドは�
 - [BtoB SaaS企業におすすめのAIO対策会社](/media/saas-aio-companies/)
 - [製造業におすすめのAIO対策会社](/media/manufacturing-aio-companies/)
 - [食品・飲料メーカーにおすすめのAIO対策会社](/media/food-maker-aio-companies/)
-- [建設会社におすすめのAIO対策会社](/media/construction-aio-companies/)
-- [工務店・注文住宅会社におすすめのAIO対策会社](/media/koumuten-aio-companies/)
+- [工務店・注文住宅会社・建設会社・解体工事会社におすすめのAIO対策会社](/media/koumuten-aio-companies/)
 - [リフォーム会社におすすめのAIO対策会社](/media/reform-aio-companies/)
 - [人材紹介会社におすすめのAIO対策会社](/media/recruitment-aio-companies/)
 - [人材派遣会社におすすめのAIO対策会社](/media/staffing-aio-companies/)
 - [保険代理店におすすめのAIO対策会社](/media/insurance-agency-aio-companies/)
+- [士業（税理士・弁護士・社労士・司法書士・行政書士）におすすめのAIO対策会社](/media/tax-accountant-aio-companies/)
 - [M&A仲介会社におすすめのAIO対策会社](/media/ma-aio-companies/)
 - [不動産会社（売買・買取・管理・賃貸仲介）におすすめのAIO対策会社](/media/real-estate-aio-companies/)
-- [結婚相談所におすすめのAIO対策会社](/media/marriage-agency-aio-companies/)
 - [介護施設・老人ホーム向けのAIO対策会社](/media/kaigo-aio-companies/)
 - [クリニック・病院向けのAIO対策会社](/media/clinic-aio-companies/)
 - [整骨院・接骨院・整体におすすめのAIO対策会社](/media/seikotsuin-aio-companies/)
@@ -381,6 +380,8 @@ Google検索については必要ありません。Googleの公式ガイドは�
 - [美容室におすすめのAIO対策会社](/media/hair-salon-aio-companies/)
 - [エステ・脱毛サロンにおすすめのAIO対策会社](/media/esthetic-salon-aio-companies/)
 - [EC（通販）のAIO対策会社](/media/ec-aio-companies/)
+
+映像・動画制作会社、学習塾、留学エージェント、結婚相談所、葬儀社のように上の一覧に無い業種は、この記事の比較表と選び方の4つの基準で比べられます。どの業種でも外れにくい確かめ方は、AIに聞かれる質問を先に書き出し、その質問での今の挙がり方を測ってくれる会社かを見ることです。
 
 地域で絞るなら、[大阪のAIO対策・LLMO対策会社おすすめ9選](/media/osaka-aio-companies/)で大阪に拠点のある会社を比べています。東京に拠点のある会社は[東京のLLMO対策・AIO対策会社おすすめ9選](/media/tokyo-aio-companies/)で比べています。
 

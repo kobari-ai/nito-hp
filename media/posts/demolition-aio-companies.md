@@ -1,4 +1,5 @@
 ---
+redirect: /media/koumuten-aio-companies/
 title: 【2026年11月】解体工事会社におすすめのAIO対策（AI検索対策）会社7選・選び方
 date: 2026-10-15
 category: AI検索対策
