@@ -371,6 +371,7 @@ Google検索については必要ありません。Googleの公式ガイドは�
 - [人材紹介会社におすすめのAIO対策会社](/media/recruitment-aio-companies/)
 - [人材派遣会社におすすめのAIO対策会社](/media/staffing-aio-companies/)
 - [保険代理店におすすめのAIO対策会社](/media/insurance-agency-aio-companies/)
+- [士業（税理士・弁護士・社労士・司法書士・行政書士）におすすめのAIO対策会社](/media/tax-accountant-aio-companies/)
 - [M&A仲介会社におすすめのAIO対策会社](/media/ma-aio-companies/)
 - [不動産売買・仲介会社におすすめのAIO対策会社](/media/real-estate-aio-companies/)
 - [不動産管理会社・賃貸仲介におすすめのAIO対策会社](/media/property-management-aio-companies/)

@@ -1,4 +1,5 @@
 ---
+redirect: /media/tax-accountant-aio-companies/
 title: 【2026年11月】社労士事務所におすすめのAIO対策（AI検索対策）会社7選・選び方
 date: 2026-11-16
 modified: 2026-11-30
