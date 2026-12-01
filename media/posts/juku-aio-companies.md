@@ -1,4 +1,5 @@
 ---
+redirect: /media/aio-taisaku-companies/
 title: 【2026年11月】学習塾・個別指導塾におすすめのAIO対策（AI検索対策）会社7選・選び方
 date: 2026-11-16
 modified: 2026-11-30
