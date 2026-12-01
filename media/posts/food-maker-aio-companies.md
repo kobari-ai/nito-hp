@@ -1,4 +1,5 @@
 ---
+redirect: /media/manufacturing-aio-companies/
 title: 【2026年11月】食品メーカー・飲料メーカーのAIO対策会社おすすめ6選・選び方
 date: 2026-11-27
 modified: 2026-11-29

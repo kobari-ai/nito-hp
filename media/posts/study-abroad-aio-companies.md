@@ -1,4 +1,5 @@
 ---
+redirect: /media/aio-taisaku-companies/
 title: 【2026年11月】留学エージェントにおすすめのAIO対策（AI検索対策）会社7選・選び方
 date: 2026-10-15
 category: AI検索対策
