@@ -6,8 +6,8 @@ category: AI検索対策
 description: 飲食店・ホテル・旅館・ジムなど店舗のAIO対策（AI検索対策）を依頼できる会社9社を比べました。Googleビジネスプロフィール・予約サイト・口コミとAIの回答の関係を業種ごとに整理し、選び方と公開料金をまとめています。
 keyword: 飲食店 aio対策
 cover_tag: 支援会社の比較
-cover_headline: 飲食店・ホテル・ジムなど店舗のAIO対策会社
-cover_sub: 予約・口コミ・店舗情報から選ぶ
+cover_headline: 店舗のAIO対策会社
+cover_sub: 飲食店・ホテル・ジムの予約と口コミから選ぶ
 cta: llmo
 ---
 

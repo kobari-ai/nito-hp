@@ -268,6 +268,8 @@ a { color: inherit; text-decoration: none; }
 .post-content th { background: var(--color-main-thin); font-weight: 700; }
 
 /* ===== 比較表（media/data/<slug>.json から描く。2026-10-06 ai-compare） ===== */
+/* <!-- table:even --> を付けた表は列を等幅に（build.py の even_tables、2026-12-01） */
+.post-content table.even { table-layout: fixed; }
 .post-content .cmp { margin: 1.2em 0 2em; table-layout: fixed; }
 .post-content .cmp th[scope="row"] { width: 7.5em; white-space: normal; }
 .post-content .cmp th, .post-content .cmp td { padding: 10px 10px; }

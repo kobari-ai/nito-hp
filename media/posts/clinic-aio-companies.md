@@ -4,9 +4,9 @@ date: 2026-11-16
 category: AI検索対策
 description: クリニック・病院、整骨院・接骨院・整体、介護施設・老人ホームのAIO対策（AI検索対策）を頼める9社を比べました。業種ごとに表示の決まりが違うため、ページに書ける事実と選び方の違いも解説します。
 keyword: クリニック aio対策
-cover_tag: 医療・介護の支援会社
-cover_headline: クリニック・整骨院・介護施設のAIO対策会社
-cover_sub: 業種の表示の決まりから選ぶ
+cover_tag: 支援会社の比較
+cover_headline: 医療・介護のAIO対策会社
+cover_sub: クリニック・整骨院・介護施設の表示の決まりから選ぶ
 cta: llmo
 ---
 
