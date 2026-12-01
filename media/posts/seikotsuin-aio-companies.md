@@ -1,4 +1,5 @@
 ---
+redirect: /media/clinic-aio-companies/
 title: 【2026年11月】整骨院・接骨院・整体におすすめのAIO対策（AI検索対策）会社7選・選び方
 date: 2026-11-30
 category: AI検索対策

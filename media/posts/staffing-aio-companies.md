@@ -1,4 +1,5 @@
 ---
+redirect: /media/recruitment-aio-companies/
 title: 【2026年11月】人材派遣会社におすすめのAIO対策（AI検索対策）会社6選・選び方
 date: 2026-11-29
 category: AI検索対策
