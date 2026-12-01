@@ -380,8 +380,7 @@ Google検索については必要ありません。Googleの公式ガイドは�
 - [クリニック・病院向けのAIO対策会社](/media/clinic-aio-companies/)
 - [整骨院・接骨院・整体におすすめのAIO対策会社](/media/seikotsuin-aio-companies/)
 - [ホテル・旅館向けのAIO対策会社](/media/hotel-aio-companies/)
-- [美容室におすすめのAIO対策会社](/media/hair-salon-aio-companies/)
-- [エステ・脱毛サロンにおすすめのAIO対策会社](/media/esthetic-salon-aio-companies/)
+- [美容クリニック・エステ・美容室におすすめのAIO対策会社](/media/beauty-clinic-aio-companies/)
 - [EC（通販）のAIO対策会社](/media/ec-aio-companies/)
 
 地域で絞るなら、[大阪のAIO対策・LLMO対策会社おすすめ9選](/media/osaka-aio-companies/)で大阪に拠点のある会社を比べています。東京に拠点のある会社は[東京のLLMO対策・AIO対策会社おすすめ9選](/media/tokyo-aio-companies/)で比べています。
