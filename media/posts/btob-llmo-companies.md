@@ -1,4 +1,5 @@
 ---
+redirect: /media/saas-aio-companies/
 title: 【2026年11月】BtoBのLLMO対策会社おすすめ6選・選び方と費用
 date: 2026-11-22
 modified: 2026-11-29
