@@ -1,4 +1,5 @@
 ---
+redirect: /media/beauty-clinic-aio-companies/
 title: 【2026年11月】美容室におすすめのAIO対策（AI検索対策）会社5選・選び方
 date: 2026-11-29
 category: AI検索対策

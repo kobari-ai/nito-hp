@@ -373,8 +373,7 @@ Google検索については必要ありません。Googleの公式ガイドは�
 - [不動産会社（売買・買取・管理・賃貸仲介）におすすめのAIO対策会社](/media/real-estate-aio-companies/)
 - [クリニック・病院・整骨院・介護施設におすすめのAIO対策会社](/media/clinic-aio-companies/)
 - [飲食店・ホテル・旅館・ジムなど店舗におすすめのAIO対策会社](/media/restaurant-aio-companies/)
-- [美容室におすすめのAIO対策会社](/media/hair-salon-aio-companies/)
-- [エステ・脱毛サロンにおすすめのAIO対策会社](/media/esthetic-salon-aio-companies/)
+- [美容クリニック・エステ・美容室におすすめのAIO対策会社](/media/beauty-clinic-aio-companies/)
 - [EC（通販）のAIO対策会社](/media/ec-aio-companies/)
 
 映像・動画制作会社、学習塾、留学エージェント、結婚相談所、葬儀社のように上の一覧に無い業種は、この記事の比較表と選び方の4つの基準で比べられます。どの業種でも外れにくい確かめ方は、AIに聞かれる質問を先に書き出し、その質問での今の挙がり方を測ってくれる会社かを見ることです。
