@@ -372,7 +372,7 @@ Google検索については必要ありません。Googleの公式ガイドは�
 - [M&A仲介会社におすすめのAIO対策会社](/media/ma-aio-companies/)
 - [不動産会社（売買・買取・管理・賃貸仲介）におすすめのAIO対策会社](/media/real-estate-aio-companies/)
 - [クリニック・病院・整骨院・介護施設におすすめのAIO対策会社](/media/clinic-aio-companies/)
-- [ホテル・旅館向けのAIO対策会社](/media/hotel-aio-companies/)
+- [飲食店・ホテル・旅館・ジムなど店舗におすすめのAIO対策会社](/media/restaurant-aio-companies/)
 - [美容室におすすめのAIO対策会社](/media/hair-salon-aio-companies/)
 - [エステ・脱毛サロンにおすすめのAIO対策会社](/media/esthetic-salon-aio-companies/)
 - [EC（通販）のAIO対策会社](/media/ec-aio-companies/)
