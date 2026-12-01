@@ -1,4 +1,5 @@
 ---
+redirect: /media/recruitment-aio-companies/
 title: 【2026年11月】採用のLLMO対策・AIO対策会社おすすめ7選・選び方と費用
 date: 2026-11-20
 category: AI検索対策

@@ -1,4 +1,5 @@
 ---
+redirect: /media/aio-taisaku-companies/
 title: 【2026年11月】結婚相談所におすすめのAIO対策（AI検索対策）会社7選・選び方
 date: 2026-11-15
 modified: 2026-11-30
