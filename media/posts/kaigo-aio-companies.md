@@ -1,4 +1,5 @@
 ---
+redirect: /media/clinic-aio-companies/
 title: 【2026年11月】介護施設（老人ホーム）向けAIO対策（AI検索対策）会社7選・おすすめと選び方
 date: 2026-11-15
 modified: 2026-11-30
