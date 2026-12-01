@@ -363,8 +363,7 @@ Google検索については必要ありません。Googleの公式ガイドは�
 業種が違えば、AIに聞かれる質問もAIが読みに行くページも同じではありません。業種が決まっていれば、業種ごとに同じ基準で比べた記事から読むと絞りやすくなります。
 
 - [BtoB SaaS企業におすすめのAIO対策会社](/media/saas-aio-companies/)
-- [製造業におすすめのAIO対策会社](/media/manufacturing-aio-companies/)
-- [食品・飲料メーカーにおすすめのAIO対策会社](/media/food-maker-aio-companies/)
+- [製造業・食品メーカーにおすすめのAIO対策会社](/media/manufacturing-aio-companies/)
 - [建設会社におすすめのAIO対策会社](/media/construction-aio-companies/)
 - [工務店・注文住宅会社におすすめのAIO対策会社](/media/koumuten-aio-companies/)
 - [リフォーム会社におすすめのAIO対策会社](/media/reform-aio-companies/)
