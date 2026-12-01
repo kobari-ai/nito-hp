@@ -250,7 +250,7 @@ def company_cards(body_html: str, slug: str) -> str:
             name = html.escape(c["name"], quote=True)
             shot = (f'<figure class="post-figure co-shot"><img src="/media/images/{slug}/co_{int(n):02d}.jpg" '
                     f'alt="{name}の公式サイトのサービスページ" width="800" height="500" loading="lazy">'
-                    f'<figcaption>出典: <a href="{html.escape(c["url"], quote=True)}" target="_blank" rel="noopener">{name}の公式サイト</a></figcaption></figure>')
+                    f'<figcaption>出典: <a href="{html.escape(c["url"], quote=True)}" target="_blank" rel="{'noopener' if 'nito-0210.com' in c['url'] else 'nofollow noopener'}">{name}の公式サイト</a></figcaption></figure>')  # 比較している他社の公式は nofollow、自社は外す（2026-12-01 希一さん）
         cls = "co-top" if shot else "co-top co-top--noshot"
         return (f'<section class="co-card">{h3}<div class="{cls}"><div class="co-info">'
                 f'<div class="co-fit"><b>向いている会社</b>{fit}</div><dl class="co-spec">{spec}</dl></div>{shot}</div>'
