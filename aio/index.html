@@ -165,6 +165,9 @@ ul,ol{list-style:none}
 .about summary::-webkit-details-marker{display:none}
 .about summary::after{content:"";width:8px;height:8px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg) translateY(-3px)}
 .about details[open] summary{display:none}
+.about__close{display:inline-flex;align-items:center;gap:12px;margin:40px auto 0;border:2px solid var(--ink);border-radius:4px;padding:14px 48px;font:inherit;font-weight:700;background:#fff;color:var(--ink);cursor:pointer}
+.about__close::after{content:"";width:8px;height:8px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(-135deg) translateY(-3px)}
+.about__closewrap{text-align:center}
 .about__more{max-width:860px;margin:8px auto 0;text-align:left}
 .about__term{background:var(--gray2);padding:18px 22px;font-size:14px;margin-top:20px;border-radius:var(--r)}
 .about__h3{font-size:24px;font-weight:800;margin-top:56px;padding-top:40px;border-top:1px solid var(--line2);text-align:center}
@@ -889,7 +892,7 @@ ul,ol{list-style:none}
   <ul class="stats">
     <li><p>AI経由のコンバージョン</p><strong><b data-to="6.7" data-dec="1">6.7</b>倍</strong><span>実際の支援事例で、支援開始から5ヶ月後</span></li>
     <li><p>新しく公開したページが引用元に</p><strong><b data-to="3">3</b>日</strong><span>士業の相続・遺言のページ</span></li>
-    <li><p>これまで分析したAI回答データ</p><strong><b data-to="30000" data-comma="1">30,000</b>回以上</strong><span>主要なAIの実際の画面から集計</span></li>
+    <li><p>これまで分析したAI回答データ</p><strong><b data-to="30000" data-comma="1">30,000</b>件以上</strong><span>主要なAIの実際の画面から集計</span></li>
   </ul>
 </section>
 
@@ -897,11 +900,11 @@ ul,ol{list-style:none}
 <section class="sec sec--dots">
   <div class="wrap">
     <h2 class="h2">テクニックだけでAIO対策は成功しない</h2>
-    <p class="lead"><span>累計3万回以上のAIの回答を分析した結果、</span><span>次のような技術的な施策だけでは、<em class="hl">AIO対策の効果は限定的</em>だと考えています。</span></p>
+    <p class="lead"><span>累計3万件以上のAIの回答を分析した結果、</span><span>次のような技術的な施策だけでは、<em class="hl">AIO対策の効果は限定的</em>だと考えています。</span></p>
     <div class="tech">
       <div class="tech__card"><div class="tech__bd"><b>対策のチェックリスト</b><p>数百項目を埋めても、AIが推薦の理由に使う情報が増えるとは限らない</p></div></div>
       <div class="tech__card"><div class="tech__bd"><b>構造化データ・llms.txt</b><p>AIに読まれやすくはなっても、選ばれる理由にはならない</p></div></div>
-      <div class="tech__card"><div class="tech__bd"><b>ドメインランクの向上</b><p>評価の高いサイトでも、質問に合う情報が無ければ回答に挙がらない</p></div></div>
+      <div class="tech__card"><div class="tech__bd"><b>ドメインランク</b><p>評価の高いサイトでも、質問に合う情報が無ければ回答に挙がらない</p></div></div>
     </div>
     <p class="tech__then"><span>AIがどの会社をどう推薦するかは、<em class="hl">質問ごと・AIごと・週ごとに変わります。</em></span>だからnitoは、AIの回答を毎日分析し、毎週ページを直す運用を続けています。</p>
   </div>
@@ -1246,6 +1249,7 @@ ul,ol{list-style:none}
 
           <p class="about__link"><a class="btn btn--light" href="https://nito-0210.com/">AIO対策の解説記事を読む</a></p>
           <p class="about__src">出典: サイバーエージェント GEOラボ「生成AI / AI Overview ユーザー利用実態調査」（2026年8月、全国15〜69歳 9,278名）</p>
+          <p class="about__closewrap"><button type="button" class="about__close" onclick="var d=this.closest('details');d.open=false;d.querySelector('summary').scrollIntoView({block:'center'})">閉じる</button></p>
         </div>
       </details>
     </div>
