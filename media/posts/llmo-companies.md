@@ -292,7 +292,7 @@ SEOとLLMO対策は打ち手が重なる部分が多いため、まとめて見�
 
 ### 業種ごとにLLMO対策会社を選ぶにはどうすればいいですか？
 
-業種によってAIに聞かれる質問も、AIが読みに行くページも変わります。業種が決まっているなら、同じ業種で比べた記事から読むと絞りやすくなります。nitoでは「[SaaS企業のAIO対策会社](/media/saas-aio-companies/)」「[製造業のAIO対策会社](/media/manufacturing-aio-companies/)」「[法律事務所のAIO対策会社](/media/law-firm-aio-companies/)」などが業種ごとの比較記事です。
+業種によってAIに聞かれる質問も、AIが読みに行くページも変わります。業種が決まっているなら、同じ業種で比べた記事から読むと絞りやすくなります。nitoでは「[SaaS企業のAIO対策会社](/media/saas-aio-companies/)」「[製造業のAIO対策会社](/media/manufacturing-aio-companies/)」「[士業（弁護士・税理士・司法書士など）のAIO対策会社](/media/tax-accountant-aio-companies/)」などが業種ごとの比較記事です。
 
 ## 出典
 

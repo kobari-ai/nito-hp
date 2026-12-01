@@ -1,4 +1,5 @@
 ---
+redirect: /media/tax-accountant-aio-companies/
 title: 【2026年11月】司法書士事務所におすすめのAIO対策（AI検索対策）会社7選・選び方
 date: 2026-11-17
 modified: 2026-11-30
@@ -99,7 +100,7 @@ AI検索対策（AIO・LLMO・GEO）を独立したサービスとして公式�
 紹介は各社の公式サイトで読み取れる範囲と、どんな司法書士事務所に合うかでまとめています。料金や契約の条件は各社の最新の案内で確認してください。相続の相談に絞った支援会社の選び方は、次の記事で扱っています。
 
 :::linkcard
-url: /media/souzoku-aio-companies/
+url: /media/tax-accountant-aio-companies/
 title: 相続の司法書士・行政書士におすすめのAIO対策（AI検索対策）会社7選・選び方
 desc: 相続の相談に絞り、面談予約と電話相談を増やす支援会社の選び方を比べています。
 :::

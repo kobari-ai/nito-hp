@@ -1,4 +1,5 @@
 ---
+redirect: /media/tax-accountant-aio-companies/
 title: 【2026年11月】相続の司法書士・行政書士におすすめのAIO対策（AI検索対策）会社7選・選び方
 date: 2026-10-14
 category: AI検索対策
