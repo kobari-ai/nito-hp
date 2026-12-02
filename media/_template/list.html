@@ -41,6 +41,44 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/media/_template/media.css">
+    <style>
+    /* 一覧のカテゴリーと業種の絞り込み（2026-12-02）。記事ページの media.css の ?v= を変えないよう、一覧だけの指定はここに置く */
+    .list-filter { max-width: 1120px; margin: 32px auto 0; padding: 0 24px; }
+    .list-filter .cat-filter { max-width: none; margin: 0; padding: 0; justify-content: flex-start; }
+    .list-filter__label { font-size: 12px; font-weight: 500; color: var(--color-text-thin); margin-bottom: 8px; }
+    .list-filter__ind { margin-top: 20px; }
+    .list-filter__ind[hidden] { display: none; }
+    /* 記事の一覧（左）とおすすめ記事（右）。taxnap.com/media/ の右の「人気記事」の型 */
+    .list-body {
+        max-width: 1120px; margin: 40px auto 0; padding: 0 24px;
+        display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 48px; align-items: start;
+    }
+    .list-body .post-list { max-width: none; margin: 0; padding: 0; grid-template-columns: repeat(2, 1fr); }
+    .list-body .list-more { margin-top: 44px; }
+    .rec { border-top: 2px solid var(--color-main); padding-top: 14px; }
+    .rec__ttl { font-size: 15px; font-weight: 700; margin-bottom: 16px; }
+    .rec-card { display: block; margin-bottom: 22px; }
+    .rec-card__thumb {
+        aspect-ratio: 1.91/1; border-radius: 4px; overflow: hidden; margin-bottom: 8px;
+        background-color: #eceff1; background-size: cover; background-position: center;
+    }
+    .rec-card__thumb svg { display: block; width: 100%; height: 100%; }
+    .rec-card__ttl { font-size: 13.5px; font-weight: 500; line-height: 1.6; }
+    .rec-card:hover .rec-card__ttl { color: var(--color-main); }
+    @media (max-width: 900px) {
+        .list-body { display: flex; flex-direction: column; gap: 32px; }
+        .list-body .rec { order: -1; width: 100%; }
+        .rec-card { display: grid; grid-template-columns: 120px 1fr; gap: 12px; align-items: center; margin-bottom: 14px; }
+        .rec-card__thumb { margin-bottom: 0; }
+    }
+    @media (max-width: 768px) {
+        .list-body .post-list { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 768px) {
+        .list-filter .cat-filter { gap: 8px; }
+        .list-filter .cat-filter a { padding: 5px 14px; }
+    }
+    </style>
 </head>
 
 <body>
@@ -62,16 +100,32 @@
         <p class="list-hero__desc">株式会社nitoのコラムです。AI検索対策（AIO）と、AIエージェント・生成AIの業務での使い方を、実際の画面と計測をもとに解説します。</p>
     </div>
 
-    <nav class="cat-filter">
+    <div class="list-filter">
+        <p class="list-filter__label">カテゴリー</p>
+        <nav class="cat-filter" id="catFilter" aria-label="カテゴリーで絞り込む">
+{{TABS}}
+        </nav>
+        <div class="list-filter__ind" id="indFilter">
+            <p class="list-filter__label">業種</p>
+            <nav class="cat-filter" aria-label="業種で絞り込む">
 {{CATEGORIES}}
-    </nav>
+            </nav>
+        </div>
+    </div>
 
-    <main class="post-list">
+    <div class="list-body">
+        <div class="list-main">
+            <main class="post-list">
 {{POSTS}}
-    </main>
-
-    <div class="list-more">
-        <button type="button" class="list-more__btn" id="loadMore">もっと見る</button>
+            </main>
+            <div class="list-more">
+                <button type="button" class="list-more__btn" id="loadMore">もっと見る</button>
+            </div>
+        </div>
+        <aside class="rec" aria-label="おすすめ記事">
+            <p class="rec__ttl">おすすめ記事</p>
+{{RECOMMENDED}}
+        </aside>
     </div>
 
     <footer class="site-footer">
@@ -86,18 +140,23 @@
     </footer>
 
     <script>
-    // 業種フィルタ ＋ もっと見る（クライアントサイド）
+    // カテゴリー（AIO・AI活用・比較）＋ AIO の中の業種の絞り込み ＋ もっと見る（クライアントサイド）
+    // 記事は全部 HTML に出しておき、表示だけ切り替える（内部リンクを減らさない）
     (function () {
         var STEP = 12;                         // 1回に表示する件数
         var cards = Array.prototype.slice.call(document.querySelectorAll('.post-list .rel-card'));
-        var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.cat-filter a'));
+        var tabs = Array.prototype.slice.call(document.querySelectorAll('#catFilter a'));
+        var filterBtns = Array.prototype.slice.call(document.querySelectorAll('#indFilter a'));
+        var filter = document.getElementById('indFilter');
         var moreBtn = document.getElementById('loadMore');
+        var currentTab = 'aio';
         var currentInd = 'all';
         var visible = STEP;
 
         function matched() {
             return cards.filter(function (c) {
-                return currentInd === 'all' || c.dataset.ind === currentInd;
+                if (c.dataset.tab !== currentTab) return false;
+                return currentTab !== 'aio' || currentInd === 'all' || c.dataset.ind === currentInd;
             });
         }
 
@@ -107,6 +166,27 @@
             list.slice(0, visible).forEach(function (c) { c.style.display = ''; });
             moreBtn.style.display = (list.length > visible) ? '' : 'none';
         }
+
+        function selectTab(key) {
+            var tab = tabs.filter(function (t) { return t.dataset.tab === key; })[0];
+            if (!tab) return false;
+            tabs.forEach(function (t) {
+                t.classList.toggle('is-active', t === tab);
+            });
+            currentTab = key;
+            filter.hidden = (key !== 'aio');
+            visible = STEP;
+            render();
+            return true;
+        }
+
+        tabs.forEach(function (tab) {
+            tab.addEventListener('click', function (e) {
+                e.preventDefault();
+                selectTab(tab.dataset.tab);
+                try { history.replaceState(null, '', tab.dataset.tab === 'aio' ? location.pathname : '#' + tab.dataset.tab); } catch (err) {}
+            });
+        });
 
         filterBtns.forEach(function (btn) {
             btn.addEventListener('click', function (e) {
@@ -124,7 +204,8 @@
             render();
         });
 
-        render();
+        // /media/#ai・/media/#compare で直接そのカテゴリーを開ける
+        if (!selectTab(location.hash.replace('#', ''))) selectTab('aio');
     })();
     </script>
 </body>

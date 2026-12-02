@@ -521,13 +521,15 @@ def eyecatch_html(meta, slug=None) -> str:
     return f'<div class="post-eyecatch post-eyecatch--svg">{eyecatch_svg(headline, sub, tag, uid)}</div>'
 
 
-def card_thumb(meta, cls="rel-card__thumb") -> str:
-    """カードのサムネイル。image指定があれば写真、なければ固定デザインSVG（サブ文言なし）。"""
+def card_thumb(meta, cls="rel-card__thumb", uid_salt="c") -> str:
+    """カードのサムネイル。image指定があれば写真、なければ固定デザインSVG（サブ文言なし）。
+    同じ記事のサムネイルを1ページに2回出すときは uid_salt を変える（SVG のグラデーションの id がぶつかり、
+    先に出た方が display:none だと後の方が灰色になる。2026-12-02 一覧のおすすめ記事）"""
     img = meta.get("image", "")
     if img:
         return f'<div class="{cls}" style="background-image:url(\'{html.escape(img)}\')"></div>'
     headline, _sub, tag = cover_texts(meta)
-    uid = hashlib.md5(f"{headline}|{tag}|c".encode()).hexdigest()[:8]
+    uid = hashlib.md5(f"{headline}|{tag}|{uid_salt}".encode()).hexdigest()[:8]
     return f'<div class="{cls} card-thumb--svg">{eyecatch_svg(headline, "", tag, uid)}</div>'
 
 
@@ -752,13 +754,64 @@ def build_article(post, posts, template: str) -> str:
     return out
 
 
-# 一覧の業種フィルタ: slug → 業種バケット。未登録の記事は「一般」（概念・ノウハウ）扱い。
+# ===== コラム一覧（/media/）の並べ方（2026-12-02 希一さん） =====
+# LP から来た人に「AI検索の話か AI活用の話か」が分かるよう、最初の画面は AIO のノウハウだけにする。
+# 比較記事（会社・ツールの N選）は一覧から消さず（内部リンクを減らさない）、別のタブに置く。
+#   aio     … AI検索対策のノウハウ（category が AI検索対策・ブランド戦略で、題が AIO の話のもの）
+#   ai      … AI活用・AIエージェント（AI検索対策に入っている ChatGPT・Gemini などの使い方・トラブルの記事もここ）
+#   compare … 会社・ツールの比較（slug が -companies / -comparison、N選・N社・N製品の題）
+LIST_TABS = [
+    ("aio", "AI検索対策（AIO）"),
+    ("ai", "AI活用・AIエージェント"),
+    ("compare", "会社・ツールの比較"),
+]
+# 題にこの語があれば AIO の話（AI検索対策の category の中で、ツールの使い方の記事と分ける）
+AIO_TITLE_RE = re.compile(
+    r"AIO|LLMO|GEO|AEO|AI検索|SEO|対策|引用|サイテーション|構造化データ|E-E-A-T|llms\.txt|クローラー"
+    r"|ゼロクリック|エンティティ|MEO|ビジネスプロフィール|推奨|選ばれ|自社が出|自社商品を載せ|商品を載せ"
+    r"|指名検索|AI経由|ブランド|間違った情報|サーチコンソール|Search Console|Bing Webmaster|広告|出方"
+)
+# 題で比較記事と見なす形（事例の N選は比較でなくノウハウ）
+COMPARE_TITLE_RE = re.compile(r"\d+(選|社|製品)")
+# 自動の振り分けを上書きする記事（slug → aio / ai / compare）
+LIST_GROUP_OVERRIDE = {
+    "ai-search-engine-comparison": "aio",  # AI検索エンジンの出方の実測。会社・ツールの比較ではない
+}
+
+
+def list_group(p) -> str:
+    slug, m = p["slug"], p["meta"]
+    if slug in LIST_GROUP_OVERRIDE:
+        return LIST_GROUP_OVERRIDE[slug]
+    if slug.endswith("-companies") or slug.endswith("-comparison"):
+        return "compare"
+    title = m.get("title", "")
+    if m.get("category") in ("AI検索対策", "ブランド戦略") and AIO_TITLE_RE.search(title):
+        if COMPARE_TITLE_RE.search(title) and "事例" not in title:
+            return "compare"
+        return "aio"
+    return "ai"
+
+
+# 一覧の右側の「おすすめ記事」（2026-12-02 希一さん「AIO対策とは？や自分でできる記事を上に」）。
+# LP から来た人が最初に読む AIO の基本と、自社でできる・費用の記事。並びはこの順。転送済みの slug は出さない
+RECOMMENDED = [
+    "aio-taisaku",
+    "ai-search-first-steps",
+    "free-ai-search",
+    "llmo-self-check",
+    "llmo-cost",
+]
+
+
+# AIO のノウハウの中の業種の絞り込み: slug → 業種。未登録の記事は「全業種共通」
 INDUSTRY_MAP = {
     "real-estate-ai-search": "不動産・建設",
     "construction-ai-search": "不動産・建設",
     "ec-ai-search": "EC・通販",
     "clinic-ai-search": "医療・美容",
     "beauty-clinic-ai-search": "医療・美容",
+    "dental-clinic-ai-search": "医療・美容",
     "restaurant-ai-search": "飲食・宿泊",
     "hotel-travel-ai-search": "飲食・宿泊",
     "cram-school-ai-search": "教育",
@@ -766,37 +819,65 @@ INDUSTRY_MAP = {
     "recruitment-agency-ai-search": "採用・人材",
     "manufacturing-ai-search": "製造・SaaS",
     "saas-ai-search": "製造・SaaS",
-    "shigyo-ai-search": "士業・その他",
-    "startup-ai-search": "士業・その他",
+    "saas-not-cited": "製造・SaaS",
+    "shigyo-ai-search": "士業・金融",
+    "tax-accountant-ai-search": "士業・金融",
+    "lawyer-ai-search": "士業・金融",
+    "insurance-finance-ai-search": "士業・金融",
+    "startup-ai-search": "全業種共通",
 }
-# フィルタボタンの表示順（存在するものだけ出す）
+# 業種ボタンの表示順（存在するものだけ出す）
 INDUSTRY_ORDER = [
-    "一般", "不動産・建設", "EC・通販", "医療・美容", "飲食・宿泊",
-    "教育", "採用・人材", "製造・SaaS", "士業・その他",
+    "全業種共通", "不動産・建設", "EC・通販", "医療・美容", "飲食・宿泊",
+    "教育", "採用・人材", "製造・SaaS", "士業・金融",
 ]
 
 
 def build_list(posts, template: str) -> str:
-    present = set(INDUSTRY_MAP.get(p["slug"], "一般") for p in posts)
+    groups = {p["slug"]: list_group(p) for p in posts}
 
+    tabs = []
+    for i, (key, label) in enumerate(LIST_TABS):
+        active = ' class="is-active"' if i == 0 else ""
+        tabs.append(f'        <a href="#{key}" data-tab="{key}"{active}>{html.escape(label)}</a>')
+
+    present = set(INDUSTRY_MAP.get(s, "全業種共通") for s, g in groups.items() if g == "aio")
     links = ['        <a href="#" data-ind="all" class="is-active">すべて</a>']
     for ind in INDUSTRY_ORDER:
         if ind in present:
             links.append(f'        <a href="#" data-ind="{html.escape(ind)}">{html.escape(ind)}</a>')
 
+    labels = {"aio": "AI検索対策", "compare": "比較"}
     cards = []
     for p in posts:
         m = p["meta"]
-        ind = INDUSTRY_MAP.get(p["slug"], "一般")
+        g = groups[p["slug"]]
+        ind = INDUSTRY_MAP.get(p["slug"], "全業種共通") if g == "aio" else ""
+        label = labels.get(g) or (m["category"] if m["category"] in ("AI活用", "AIエージェント") else "AI活用")
         cards.append(
-            f'        <a href="/media/{p["slug"]}/" class="rel-card" data-ind="{html.escape(ind)}">\n'
+            f'        <a href="/media/{p["slug"]}/" class="rel-card" data-tab="{g}" data-ind="{html.escape(ind)}">\n'
             f'            {card_thumb(m)}\n'
-            f'            <div class="rel-card__date">{m["date"].replace("-", ".")} ・ {html.escape(m["category"])}</div>\n'
+            f'            <div class="rel-card__date">{m["date"].replace("-", ".")} ・ {html.escape(label)}</div>\n'
             f'            <div class="rel-card__ttl">{html.escape(m["title"])}</div>\n'
             "        </a>"
         )
 
+    by_slug = {p["slug"]: p for p in posts}
+    recs = []
+    for slug in RECOMMENDED:
+        if slug not in by_slug:
+            continue
+        m = by_slug[slug]["meta"]
+        recs.append(
+            f'            <a href="/media/{slug}/" class="rec-card">\n'
+            f'                {card_thumb(m, cls="rec-card__thumb", uid_salt="rec")}\n'
+            f'                <div class="rec-card__ttl">{html.escape(m["title"])}</div>\n'
+            "            </a>"
+        )
+
     out = template
+    out = out.replace("{{RECOMMENDED}}", "\n".join(recs))
+    out = out.replace("{{TABS}}", "\n".join(tabs))
     out = out.replace("{{CATEGORIES}}", "\n".join(links))
     out = out.replace("{{POSTS}}", "\n".join(cards))
     return out
