@@ -447,6 +447,27 @@ _EC_KIND_BG = {
 }
 
 
+# 2行に割るときに区切ってよい所（「・」「、」閉じ括弧の後、助詞の前）。語の途中（「賃貸仲/介」「整/体」）で折らないため
+_EC_BREAK_AFTER = set("・、）」』】！？ ")
+_EC_BREAK_BEFORE = set("のでとをはがにへや（「【")
+
+
+def _ec_wrap_natural(s, fs, max_w):
+    """区切りのよい所で2行に割る（両方の行が max_w 以内で、長い方の行が一番短くなる所）。無ければ None"""
+    ascii_in = {m.start() + k for m in re.finditer(r"[A-Za-z0-9][A-Za-z0-9\-\.\+_/']*", s) for k in range(1, len(m.group()))}
+    best = None
+    for i in range(3, len(s) - 2):
+        if i in ascii_in or s[i] in _KINSOKU_START:
+            continue
+        if not (s[i - 1] in _EC_BREAK_AFTER or s[i] in _EC_BREAK_BEFORE):
+            continue
+        a, b = s[:i].strip(), s[i:].strip()
+        wa, wb = _ec_text_w(a, fs), _ec_text_w(b, fs)
+        if wa <= max_w and wb <= max_w and (best is None or max(wa, wb) < best[0]):
+            best = (max(wa, wb), [a, b])
+    return best[1] if best else None
+
+
 def _ec_fit(headline, max_w, sizes=(76, 68, 60, 52, 46), min_fs=44, one_line_min=None):
     """見出しが2行以内に収まる最大の文字の大きさ（無理なら最小で3行まで）。
     one_line_min を渡すと、その大きさ以上で1行に収まるなら1行を先に選ぶ（短い題が2行に割れて読みにくいのを防ぐ）"""
@@ -454,6 +475,12 @@ def _ec_fit(headline, max_w, sizes=(76, 68, 60, 52, 46), min_fs=44, one_line_min
         for cand in sizes:
             if cand >= one_line_min and _ec_text_w(headline, cand) <= max_w:
                 return [headline], cand
+    for cand in sizes:
+        if _ec_text_w(headline, cand) <= max_w:
+            return [headline], cand
+        nat = _ec_wrap_natural(headline, cand, max_w)
+        if nat:
+            return nat, cand
     for cand in sizes:
         wr = _ec_wrap(headline, cand, max_w)
         if len(wr) <= 2:
@@ -473,13 +500,15 @@ def _ec_pill(p, text, x, y, fs, bg, fg, stroke=None):
 
 
 def eyecatch_svg(headline, sub, tag, uid, kind="basics", label="") -> str:
-    """1200x628 のアイキャッチSVG（インライン）。kind は EYECATCH_KINDS のどれか（末尾 "-b" は背景の色違い）。
+    """1200x628 のアイキャッチSVG（インライン）。kind はイラストの名前（"compare"・"compare-3" など。頭が EYECATCH_KINDS のどれか。
+    末尾 "-b" は背景の色違い）。
     label は業種の名前か「N選」で、タグの横に出す。sub はアイキャッチには出さない（題を大きく見せるため）"""
     W, H = 1200, 628
     alt = kind.endswith("-b")
-    kind = kind[:-2] if alt else kind
+    illust = kind[:-2] if alt else kind
+    kind = illust.split("-")[0]
     if kind not in _EC_KIND_BG:
-        kind = "basics"
+        kind = illust = "basics"
     c0, c1, blob = _EC_BG[_EC_KIND_BG[kind][1 if alt else 0]]
     g, rg1, rg2, pt = f"ecg-{uid}", f"ecr1-{uid}", f"ecr2-{uid}", f"ecp-{uid}"
     p = [f'<svg viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="{html.escape(headline)}">']
@@ -499,7 +528,7 @@ def eyecatch_svg(headline, sub, tag, uid, kind="basics", label="") -> str:
     p.append(f'<path d="M700 {H} C 840 520, 980 560, 1200 430" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="2"/>')
     # 右のイラスト（白いぼかしの上に置いて背景から浮かせる）
     p.append(f'<circle cx="935" cy="320" r="270" fill="url(#{rg2})"/>')
-    p.append(f'<image href="{EYECATCH_IMG_DIR}/{kind}.svg" x="705" y="90" width="460" height="460" '
+    p.append(f'<image href="{EYECATCH_IMG_DIR}/{illust}.svg" x="705" y="90" width="460" height="460" '
              'preserveAspectRatio="xMidYMid meet"/>')
     # 左の文字: タグ（＋業種・N選）→ 題 → 短いオレンジの線 → nito
     lines, fs = _ec_fit(headline, 600, sizes=(72, 64, 58, 52, 46), min_fs=42, one_line_min=52)
@@ -545,6 +574,13 @@ def card_thumb(meta, cls="rel-card__thumb", uid_salt="c", slug="") -> str:
     img = meta.get("image", "")
     if img:
         return f'<div class="{cls}" style="background-image:url(\'{html.escape(img)}\')"></div>'
+    # gen_og.py の JPEG があれば画像で出す（SVG をそのまま縮めると文字やイラストの見え方が端末で変わる。2026-12-02 希一さん
+    # 「作った画像は PNG や JPEG の画像として載せて」）。一覧用の小さい版（og/thumb/）を優先
+    if slug:
+        for sub_dir, w, h in (("og/thumb", 640, 335), ("og", 1200, 628)):
+            if (ROOT / "images" / sub_dir / f"{slug}.jpg").exists():
+                return (f'<div class="{cls} card-thumb--img"><img src="/media/images/{sub_dir}/{slug}.jpg" alt="" '
+                        f'width="{w}" height="{h}" loading="lazy" decoding="async"></div>')
     headline, _sub, tag = cover_texts(meta)
     uid = hashlib.md5(f"{headline}|{tag}|{uid_salt}".encode()).hexdigest()[:8]
     kind, label = eyecatch_kind(slug, meta)
@@ -827,15 +863,65 @@ _KIND_PLATFORM = re.compile(r"HubSpot|Studio|WordPress|WP|MEO|Gemini|ChatGPT|AI�
 EYECATCH_KIND_OVERRIDE = {}
 
 
-# 数の多い種類は、記事ごとに2色を交互に付ける（新しい記事に同じ種類が続いても同じ絵が並ばないように）
-EYECATCH_ALT_KINDS = set(EYECATCH_KINDS) - {"measure"}
+# 前後の記事で同じイラストが続かないように（2026-12-02 希一さん「前後で出した記事が同じイラストだと似ている感じになる。
+# 時系列順にイラストがずれるように」）。種類ごとに複数のイラスト（media/images/eyecatch/<種類>.svg・<種類>-2.svg …）を持ち、
+# 記事を古い順に並べて、同じ種類の中で何本目かでイラストを順に回す。背景の色も同じ順で2色を交互にする。
+# 新しい記事を足しても古い記事の割り当ては変わらない（古い順に数えるため）。
+_EC_ASSIGN = None
+# 業種の記事の始めの絵（industry.svg=町 / -2=村 / -3=工事 / -4=街を歩く人 / -5=買い物かご）
+_EC_INDUSTRY_START = {"不動産・建設": 2, "EC・通販": 4, "飲食・宿泊": 3, "医療・美容": 0, "製造・SaaS": 1,
+                      "士業・金融": 3, "教育": 1, "採用・人材": 3}
+
+
+def _ec_pool(kind):
+    d = ROOT / "images" / "eyecatch"
+    extra = sorted((f.stem for f in d.glob(f"{kind}-*.svg")), key=lambda n: int(n.rsplit("-", 1)[1]))
+    return [kind] + extra
+
+
+def _ec_assign_all():
+    """slug → (イラスト名＋背景の色違い, label)。記事を古い順に数えて決める。1回だけ作る"""
+    global _EC_ASSIGN
+    if _EC_ASSIGN is None:
+        rows = []
+        for md in POSTS_DIR.glob("*.md"):
+            meta, _ = parse_front_matter(md.read_text(encoding="utf-8"))
+            if meta.get("redirect"):  # 転送済みは一覧に出ないので数えない（数えると一覧で隣の絵がそろうことがある）
+                continue
+            rows.append((str(meta.get("date", "")), md.stem, meta))
+        # 一覧の並び（日付の新しい順、同じ日はファイル名順。build_all）のちょうど逆順で数える。順がずれると日の境目で同じ絵が並ぶ
+        rows.sort(key=lambda r: r[1], reverse=True)
+        rows.sort(key=lambda r: r[0])
+        seen, pools, out = {}, {}, {}
+        for _d, slug, meta in rows:
+            kind, label = _eyecatch_kind(slug, meta)
+            n = seen.get(kind, 0)
+            seen[kind] = n + 1
+            pool = pools.setdefault(kind, _ec_pool(kind))
+            illust = pool[n % len(pool)]
+            if kind == "industry":
+                # 業種の記事は、同じ業種で使った絵と、1つ前の業種の記事の絵を避ける（業種のボタンで絞っても、
+                # 絞らなくても同じ絵が並ばないように）。始めの絵は業種に合うもの
+                used = seen.setdefault(("industry", label), set())
+                start = _EC_INDUSTRY_START.get(label, 0)
+                order = [pool[(start + k) % len(pool)] for k in range(len(pool))]
+                prev = seen.get("industry_prev")
+                illust = next((x for x in order if x not in used and x != prev),
+                              next((x for x in order if x != prev), order[0]))
+                used.add(illust)
+                seen["industry_prev"] = illust
+            out[slug] = (illust + ("-b" if n % 2 else ""), label)
+        _EC_ASSIGN = out
+    return _EC_ASSIGN
 
 
 def eyecatch_kind(slug, meta):
-    """記事の種類を返す（kind, label）。label は業種の名前か「N選」。数の多い種類は半分を色違い（"-b"）にする"""
-    kind, label = _eyecatch_kind(slug, meta)
-    if kind in EYECATCH_ALT_KINDS and int(hashlib.md5(slug.encode()).hexdigest(), 16) % 2:
-        kind += "-b"
+    """記事のイラストと label を返す（kind, label）。kind は "compare-3" や "tool-b" の形（eyecatch_svg が読む）。
+    label は業種の名前か「N選」"""
+    hit = _ec_assign_all().get(slug)
+    if hit:
+        return hit
+    kind, label = _eyecatch_kind(slug, meta)  # 記事のファイルが無いとき（試しの描画など）
     return kind, label
 
 
