@@ -448,23 +448,38 @@ _EC_KIND_BG = {
 
 
 # 2行に割るときに区切ってよい所（「・」「、」閉じ括弧の後、助詞の前）。語の途中（「賃貸仲/介」「整/体」）で折らないため
-_EC_BREAK_AFTER = set("・、）」』】！？ ")
+_EC_BREAK_AFTER = set("・、）」』】！？")  # スペースでは折らない（「Claude Code」「Copilot Studio」は1つの名前）
+_EC_NO_BREAK = ("生成AI",)  # 和文から英数字に変わっても切らない語
 _EC_BREAK_BEFORE = set("のでとをはがにへや（「【")
 
 
-def _ec_wrap_natural(s, fs, max_w):
-    """区切りのよい所で2行に割る（両方の行が max_w 以内で、長い方の行が一番短くなる所）。無ければ None"""
+def _ec_wrap_natural(s, fs, max_w, allow_weak=True):
+    """区切りのよい所で2行に割る（両方の行が max_w 以内で、長い方の行が一番短くなる所）。無ければ None。
+    先に「・」の後・助詞の前・和文から英数字に変わる所で探し、無いときだけ英語の語の間のスペースで割る
+    （「Claude Code」は名前なので、「Claude Code/の料金」を「Claude/Codeの料金」より先に選ぶ）"""
     ascii_in = {m.start() + k for m in re.finditer(r"[A-Za-z0-9][A-Za-z0-9\-\.\+_/']*", s) for k in range(1, len(m.group()))}
-    best = None
+    no_break = {m.start() + k for w in _EC_NO_BREAK for m in re.finditer(re.escape(w), s) for k in range(1, len(w))}
+    strong, weak = None, None
     for i in range(3, len(s) - 2):
-        if i in ascii_in or s[i] in _KINSOKU_START:
+        if i in ascii_in or i in no_break or s[i] in _KINSOKU_START:
             continue
-        if not (s[i - 1] in _EC_BREAK_AFTER or s[i] in _EC_BREAK_BEFORE):
+        to_ascii = (s[i].isascii() and s[i].isalnum() and not s[i - 1].isascii() and s[i - 1] not in "（「『【")
+        if s[i - 1] in _EC_BREAK_AFTER or s[i] in _EC_BREAK_BEFORE or to_ascii:
+            tier = "strong"
+        elif s[i - 1] == " " or s[i] == " ":
+            tier = "weak"
+        else:
             continue
-        a, b = s[:i].strip(), s[i:].strip()
-        wa, wb = _ec_text_w(a, fs), _ec_text_w(b, fs)
-        if wa <= max_w and wb <= max_w and (best is None or max(wa, wb) < best[0]):
-            best = (max(wa, wb), [a, b])
+        a_, b_ = s[:i].strip(), s[i:].strip()
+        wa, wb = _ec_text_w(a_, fs), _ec_text_w(b_, fs)
+        if wa > max_w or wb > max_w:
+            continue
+        cand = (max(wa, wb), [a_, b_])
+        if tier == "strong" and (strong is None or cand[0] < strong[0]):
+            strong = cand
+        if tier == "weak" and (weak is None or cand[0] < weak[0]):
+            weak = cand
+    best = strong or (weak if allow_weak else None)
     return best[1] if best else None
 
 
@@ -475,6 +490,14 @@ def _ec_fit(headline, max_w, sizes=(76, 68, 60, 52, 46), min_fs=44, one_line_min
         for cand in sizes:
             if cand >= one_line_min and _ec_text_w(headline, cand) <= max_w:
                 return [headline], cand
+    # 大きく出せる（58 以上）うちは、区切りのよい所で2行 → 英語の語の間のスペースで2行、の順に探す。
+    # それでも無理なときだけ1行に縮める
+    big = [c for c in sizes if c >= 58]
+    for weak in (False, True):
+        for cand in big:
+            nat = _ec_wrap_natural(headline, cand, max_w, allow_weak=weak)
+            if nat:
+                return nat, cand
     for cand in sizes:
         if _ec_text_w(headline, cand) <= max_w:
             return [headline], cand
@@ -531,7 +554,9 @@ def eyecatch_svg(headline, sub, tag, uid, kind="basics", label="") -> str:
     p.append(f'<image href="{EYECATCH_IMG_DIR}/{illust}.svg" x="705" y="90" width="460" height="460" '
              'preserveAspectRatio="xMidYMid meet"/>')
     # 左の文字: タグ（＋業種・N選）→ 題 → 短いオレンジの線 → nito
-    lines, fs = _ec_fit(headline, 600, sizes=(72, 64, 58, 52, 46), min_fs=42, one_line_min=52)
+    # 1行に収めるのは 64 以上で収まるときだけ。それより小さくなるなら、区切りのよい所で2行にして大きく見せる
+    # （2026-12-02 希一さん「おすすめの真ん中2つの字が小さすぎる」。1行に詰めて 52 になっていた）
+    lines, fs = _ec_fit(headline, 600, sizes=(72, 64, 58, 52, 46), min_fs=42, one_line_min=64)
     lh = fs * 1.32
     tag_fs = 26
     tag_h = tag_fs * 1.9
