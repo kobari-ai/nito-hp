@@ -48,31 +48,38 @@
     .list-filter__label { font-size: 12px; font-weight: 500; color: var(--color-text-thin); margin-bottom: 8px; }
     .list-filter__ind { margin-top: 20px; }
     .list-filter__ind[hidden] { display: none; }
-    /* 記事の一覧（左）とおすすめ記事（右）。taxnap.com/media/ の右の「人気記事」の型 */
-    .list-body {
-        max-width: 1120px; margin: 40px auto 0; padding: 0 24px;
-        display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 48px; align-items: start;
-    }
-    .list-body .post-list { max-width: none; margin: 0; padding: 0; grid-template-columns: repeat(2, 1fr); }
-    .list-body .list-more { margin-top: 44px; }
-    .rec { border-top: 2px solid var(--color-main); padding-top: 14px; }
-    .rec__ttl { font-size: 15px; font-weight: 700; margin-bottom: 16px; }
-    .rec-card { display: block; margin-bottom: 22px; }
+    /* 並びは webanalytics.speee.jp/media/ の型: 上におすすめ（全体で固定の5本）、下に「新着記事」の見出し→絞り込み→一覧。
+       右の縦の列だと絞り込みの結果の続きに見えた（2026-12-02 希一さん「おすすめが縦に入っているのが気持ち悪い」） */
+    .list-sec { max-width: 1120px; margin: 48px auto 0; padding: 0 24px; }
+    .list-sec__ttl { font-size: 20px; font-weight: 700; padding-bottom: 12px; border-bottom: 1px solid #e6e6e6; margin-bottom: 24px; }
+    .list-sec__ttl::after { content: ""; display: block; width: 40px; height: 3px; background: var(--color-main); margin-top: 12px; margin-bottom: -14px; }
+    .rec-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; }
+    .rec-card { display: block; }
     .rec-card__thumb {
-        aspect-ratio: 1.91/1; border-radius: 4px; overflow: hidden; margin-bottom: 8px;
+        aspect-ratio: 1.91/1; border-radius: 4px; overflow: hidden; margin-bottom: 10px;
         background-color: #eceff1; background-size: cover; background-position: center;
     }
     .rec-card__thumb svg { display: block; width: 100%; height: 100%; }
     .rec-card__ttl { font-size: 13.5px; font-weight: 500; line-height: 1.6; }
     .rec-card:hover .rec-card__ttl { color: var(--color-main); }
-    @media (max-width: 900px) {
-        .list-body { display: flex; flex-direction: column; gap: 32px; }
-        .list-body .rec { order: -1; width: 100%; }
-        .rec-card { display: grid; grid-template-columns: 120px 1fr; gap: 12px; align-items: center; margin-bottom: 14px; }
-        .rec-card__thumb { margin-bottom: 0; }
+    .list-sec .list-filter { max-width: none; margin: 0; padding: 0; }
+    .list-sec .post-list { max-width: none; margin: 32px 0 0; padding: 0; grid-template-columns: repeat(3, 1fr); }
+    .list-sec .list-more { margin-top: 44px; }
+    /* 5本が横に並ばない幅では横にスライド */
+    @media (max-width: 1024px) {
+        .rec-row {
+            display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 24px; gap: 16px;
+            margin: 0 -24px; padding: 0 24px 8px; scrollbar-width: none;
+        }
+        .rec-row::-webkit-scrollbar { display: none; }
+        .rec-card { flex: 0 0 30%; scroll-snap-align: start; }
+        .list-sec .post-list { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 768px) {
-        .list-body .post-list { grid-template-columns: 1fr; }
+        .list-sec { margin-top: 36px; }
+        .list-sec__ttl { font-size: 18px; }
+        .rec-card { flex-basis: 64%; }
+        .list-sec .post-list { grid-template-columns: 1fr; }
     }
     @media (max-width: 768px) {
         .list-filter .cat-filter { gap: 8px; }
@@ -100,16 +107,44 @@
         <p class="list-hero__desc">株式会社nitoのコラムです。AI検索対策（AIO）と、AIエージェント・生成AIの業務での使い方を、実際の画面と計測をもとに解説します。</p>
     </div>
 
-    <div class="list-filter">
-        <p class="list-filter__label">カテゴリー</p>
-        <nav class="cat-filter" id="catFilter" aria-label="カテゴリーで絞り込む">
+    <section class="list-sec" aria-labelledby="recTtl">
+        <h2 class="list-sec__ttl" id="recTtl">おすすめ記事</h2>
+        <div class="rec-row">
+            <a href="/media/aio-taisaku/" class="rec-card">
+                <div class="rec-card__thumb card-thumb--img"><img src="/media/images/og/thumb/aio-taisaku.jpg" alt="" width="640" height="335" loading="lazy" decoding="async"></div>
+                <div class="rec-card__ttl">【2026年11月】AIO対策とは？やり方の5手順とチェックリスト・費用・効果の計測方法</div>
+            </a>
+            <a href="/media/ai-search-first-steps/" class="rec-card">
+                <div class="rec-card__thumb card-thumb--img"><img src="/media/images/og/thumb/ai-search-first-steps.jpg" alt="" width="640" height="335" loading="lazy" decoding="async"></div>
+                <div class="rec-card__ttl">AI検索対策は何から始める？企業が取り組むべき5ステップ【2026年最新版】</div>
+            </a>
+            <a href="/media/free-ai-search/" class="rec-card">
+                <div class="rec-card__thumb card-thumb--img"><img src="/media/images/og/thumb/free-ai-search.jpg" alt="" width="640" height="335" loading="lazy" decoding="async"></div>
+                <div class="rec-card__ttl">無料で始めるAI検索対策。自社内でできる5つの施策【2026年最新版】</div>
+            </a>
+            <a href="/media/llmo-self-check/" class="rec-card">
+                <div class="rec-card__thumb card-thumb--img"><img src="/media/images/og/thumb/llmo-self-check.jpg" alt="" width="640" height="335" loading="lazy" decoding="async"></div>
+                <div class="rec-card__ttl">LLMO診断は自分でできる｜自社サイトのセルフチェックリスト</div>
+            </a>
+            <a href="/media/llmo-cost/" class="rec-card">
+                <div class="rec-card__thumb card-thumb--img"><img src="/media/images/og/thumb/llmo-cost.jpg" alt="" width="640" height="335" loading="lazy" decoding="async"></div>
+                <div class="rec-card__ttl">【2026年11月】AIO対策の費用相場はいくら？月額・診断・ツールの料金と見積もりの見方</div>
+            </a>
+        </div>
+    </section>
+
+    <section class="list-sec" aria-labelledby="newTtl">
+        <h2 class="list-sec__ttl" id="newTtl">新着記事</h2>
+        <div class="list-filter">
+            <p class="list-filter__label">カテゴリー</p>
+            <nav class="cat-filter" id="catFilter" aria-label="カテゴリーで絞り込む">
         <a href="#aio" data-tab="aio" class="is-active">AI検索対策（AIO）</a>
         <a href="#ai" data-tab="ai">AI活用・AIエージェント</a>
         <a href="#compare" data-tab="compare">会社・ツールの比較</a>
-        </nav>
-        <div class="list-filter__ind" id="indFilter">
-            <p class="list-filter__label">業種</p>
-            <nav class="cat-filter" aria-label="業種で絞り込む">
+            </nav>
+            <div class="list-filter__ind" id="indFilter">
+                <p class="list-filter__label">業種</p>
+                <nav class="cat-filter" aria-label="業種で絞り込む">
         <a href="#" data-ind="all" class="is-active">すべて</a>
         <a href="#" data-ind="全業種共通">全業種共通</a>
         <a href="#" data-ind="不動産・建設">不動産・建設</a>
@@ -120,13 +155,10 @@
         <a href="#" data-ind="採用・人材">採用・人材</a>
         <a href="#" data-ind="製造・SaaS">製造・SaaS</a>
         <a href="#" data-ind="士業・金融">士業・金融</a>
-            </nav>
+                </nav>
+            </div>
         </div>
-    </div>
-
-    <div class="list-body">
-        <div class="list-main">
-            <main class="post-list">
+        <main class="post-list">
         <a href="/media/ai-call-center-comparison/" class="rel-card" data-tab="compare" data-ind="">
             <div class="rel-card__thumb card-thumb--img"><img src="/media/images/og/thumb/ai-call-center-comparison.jpg" alt="" width="640" height="335" loading="lazy" decoding="async"></div>
             <div class="rel-card__date">2026.11.29 ・ 比較</div>
@@ -1507,35 +1539,11 @@
             <div class="rel-card__date">2026.07.07 ・ AI検索対策</div>
             <div class="rel-card__ttl">スタートアップのためのAI検索対策｜少人数マーケでも成果を出す進め方</div>
         </a>
-            </main>
-            <div class="list-more">
-                <button type="button" class="list-more__btn" id="loadMore">もっと見る</button>
-            </div>
+        </main>
+        <div class="list-more">
+            <button type="button" class="list-more__btn" id="loadMore">もっと見る</button>
         </div>
-        <aside class="rec" aria-label="おすすめ記事">
-            <p class="rec__ttl">おすすめ記事</p>
-            <a href="/media/aio-taisaku/" class="rec-card">
-                <div class="rec-card__thumb card-thumb--img"><img src="/media/images/og/thumb/aio-taisaku.jpg" alt="" width="640" height="335" loading="lazy" decoding="async"></div>
-                <div class="rec-card__ttl">【2026年11月】AIO対策とは？やり方の5手順とチェックリスト・費用・効果の計測方法</div>
-            </a>
-            <a href="/media/ai-search-first-steps/" class="rec-card">
-                <div class="rec-card__thumb card-thumb--img"><img src="/media/images/og/thumb/ai-search-first-steps.jpg" alt="" width="640" height="335" loading="lazy" decoding="async"></div>
-                <div class="rec-card__ttl">AI検索対策は何から始める？企業が取り組むべき5ステップ【2026年最新版】</div>
-            </a>
-            <a href="/media/free-ai-search/" class="rec-card">
-                <div class="rec-card__thumb card-thumb--img"><img src="/media/images/og/thumb/free-ai-search.jpg" alt="" width="640" height="335" loading="lazy" decoding="async"></div>
-                <div class="rec-card__ttl">無料で始めるAI検索対策。自社内でできる5つの施策【2026年最新版】</div>
-            </a>
-            <a href="/media/llmo-self-check/" class="rec-card">
-                <div class="rec-card__thumb card-thumb--img"><img src="/media/images/og/thumb/llmo-self-check.jpg" alt="" width="640" height="335" loading="lazy" decoding="async"></div>
-                <div class="rec-card__ttl">LLMO診断は自分でできる｜自社サイトのセルフチェックリスト</div>
-            </a>
-            <a href="/media/llmo-cost/" class="rec-card">
-                <div class="rec-card__thumb card-thumb--img"><img src="/media/images/og/thumb/llmo-cost.jpg" alt="" width="640" height="335" loading="lazy" decoding="async"></div>
-                <div class="rec-card__ttl">【2026年11月】AIO対策の費用相場はいくら？月額・診断・ツールの料金と見積もりの見方</div>
-            </a>
-        </aside>
-    </div>
+    </section>
 
     <footer class="site-footer">
         <a href="/" class="f-logo"><img src="/nito-logo-black.png" alt="nito"></a>
