@@ -852,6 +852,73 @@ ul,ol{list-style:none}
 .flow2__img{height:150px;padding:8px;display:grid;place-items:center}
 .flow2__img img{width:100%;height:100%;object-fit:contain;object-position:center}
 @media (max-width:960px){.fg4c{grid-template-columns:1fr}.fg4c__to{width:2px;height:24px;margin:6px auto}.fg4c__to::after{right:auto;left:50%;top:auto;bottom:-2px;transform:translateX(-50%) rotate(135deg)}}
+
+/* 12/2 夕（lp_1201_2）: 支援内容の画像・見出しの切れ目・スマホの詰め方 */
+h1,h2,h3,h4,.lead,.tech__then,.fv__points li{word-break:keep-all;overflow-wrap:anywhere}
+.ms{margin:0}
+.ms__c{font-size:14px;font-weight:700;margin:0 0 10px;line-height:1.5}
+.ms__c--r{text-align:right;margin:12px 0 0}
+.ms__st img{display:block;border-radius:10px;background:#fff;box-shadow:0 18px 44px rgba(120,60,0,.14),0 1px 4px rgba(0,0,0,.06)}
+.ms__b{width:86%}
+.ms__f{position:relative;width:62%;margin:-16% 0 0 auto}
+@media (max-width:600px){
+  .sec{padding:56px 0}
+  .h2{font-size:24px}
+  .h2::after{margin-top:18px}
+  .lead{text-align:left;margin-top:22px;font-size:15px}
+  .lead span{display:inline}
+  /* FV: 見出し → 3点 → 図 → ボタン の順で、1画面目にボタンまで入れる */
+  .fv__in{padding-top:24px;padding-bottom:28px;gap:0}
+  .fv__in>div:first-child{display:contents}
+  .fv__h1{order:1;font-size:min(27px,7.2vw)}
+  .fv__h1 mark{padding:0 4px;margin-right:0}
+  .fv__points{order:2;margin-top:14px;font-size:15px;gap:2px}
+  .fv__vis{order:3;height:auto;margin-top:18px}
+  .fvcv{padding:14px 16px 8px;border-radius:12px}
+  .fvcv svg{max-height:150px}
+  .fv__btns{order:4;margin-top:18px;gap:10px}
+  .fv__btns .btn--light{display:none}
+  .fv__note{order:5;font-size:12px;margin-top:8px}
+  /* 数字の3つ: 1枚のカードに3行 */
+  .stats{margin:0 20px 40px;padding:0;gap:0;background:#fff;border:1px solid #f0e4d6;border-radius:var(--r);box-shadow:0 8px 24px rgba(26,26,26,.06)}
+  .stats li{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:12px;padding:14px 18px;border:0;border-radius:0;box-shadow:none;border-bottom:1px solid #f3ebe1}
+  .stats li:last-child{border-bottom:0}
+  .stats p{font-size:13px;line-height:1.5}
+  .stats strong{grid-column:2;grid-row:1/3;margin:0;font-size:14px}
+  .stats strong b{font-size:34px}
+  .stats span{font-size:11.5px;margin-top:2px;line-height:1.5}
+  /* テクニックの3枚 */
+  .tech{gap:10px;margin-top:28px}
+  .tech__card{text-align:left;place-items:stretch}
+  .tech__bd{padding:16px 18px}
+  .tech__bd b{font-size:16px}
+  .tech__bd p{font-size:13.5px;margin-top:4px}
+  .tech__then{text-align:left;font-size:16px;margin-top:28px}
+  .tech__then span{font-size:15px}
+  /* 比較表: 項目名を上に、一般とnitoを横に2つ */
+  .vs-t,.vs-t thead,.vs-t tbody{display:block}
+  .vs-t{margin-top:28px}
+  .vs-t tr{display:grid;grid-template-columns:1fr 1fr;column-gap:8px}
+  .vs-t thead th:first-child{display:none}
+  .vs-t thead th{font-size:13px;padding:8px 6px;border-radius:8px !important}
+  .vs-t thead th.nito{font-size:15px}
+  .vs-t tbody th{grid-column:1/-1;width:auto;background:none;text-align:left;font-size:13.5px;padding:16px 2px 6px;border-bottom:0}
+  .vs-t tbody th small{display:inline;margin-left:4px;font-size:11px}
+  .vs-t td{padding:10px 8px;font-size:13px;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere;border-radius:8px;border-bottom:0}
+  .vs-t td.gen{background:#f4f4f4}
+  .vs-t td.nito{border:2px solid var(--brand-dark) !important;border-radius:8px !important}
+  .mk{font-size:15px}
+  /* Point */
+  .pt{margin-top:48px;gap:18px}
+  .pt__h3{font-size:21px}
+  .pt__box{padding:14px 16px;font-size:14px}
+  /* 支援内容: 番号と題を横に、文と図は全幅 */
+  .step{grid-template-columns:40px minmax(0,1fr);column-gap:10px;row-gap:14px;padding:28px 0}
+  .step-num{font-size:26px;padding-top:2px}
+  .step-visual{grid-column:1/-1 !important}
+  .step-title{font-size:19px}
+  .step-desc{font-size:14px}
+}
 </style>
 </head>
 <body>
@@ -877,11 +944,11 @@ ul,ol{list-style:none}
 <section class="fv">
   <div class="fv__in">
     <div>
-      <h1 class="fv__h1"><span><mark>コンバージョン最適化</mark>の</span><span>AIO対策・LLMO対策</span></h1>
+      <h1 class="fv__h1"><span><mark>コンバージョン最適化</mark>の</span><span>AIO対策・<wbr>LLMO対策</span></h1>
       <ul class="fv__points">
-        <li><span>すべてのプランで<em>実行まで支援</em></span></li>
-        <li><span>ページ公開後も<em>週次で運用改善</em></span></li>
-        <li><span><em>コンバージョンへの影響</em>を可視化</span></li>
+        <li><span>すべてのプランで<wbr><em>実行まで<wbr>支援</em></span></li>
+        <li><span>ページ公開後も<wbr><em>週次で<wbr>運用改善</em></span></li>
+        <li><span><em>コンバージョンへの<wbr>影響</em>を可視化</span></li>
       </ul>
       <div class="fv__btns">
         <a class="btn btn--dark" href="#cta">無料の現状分析を申し込む</a>
@@ -901,22 +968,22 @@ ul,ol{list-style:none}
 <!-- 2. テクニックだけでは成功しない -->
 <section class="sec sec--dots">
   <div class="wrap">
-    <h2 class="h2">テクニックだけでAIO対策は成功しない</h2>
-    <p class="lead"><span>累計3万件以上のAIの回答を分析した結果、</span><span>次のような技術的な施策だけでは、<em class="hl">AIO対策の効果は限定的</em>だと考えています。</span></p>
+    <h2 class="h2">テクニックだけで<wbr>AIO対策は<wbr>成功しない</h2>
+    <p class="lead"><span>累計3万件以上の<wbr>AIの<wbr>回答を<wbr>分析した<wbr>結果、</span><span>次のような技術的な施策だけでは、<em class="hl">AIO対策の<wbr>効果は<wbr>限定的</em>だと考えています。</span></p>
     <div class="tech">
       <div class="tech__card"><div class="tech__bd"><b>対策のチェックリスト</b><p>数百項目を埋めても、AIが推薦の理由に使う情報が増えるとは限らない</p></div></div>
       <div class="tech__card"><div class="tech__bd"><b>構造化データ・llms.txt</b><p>AIに読まれやすくはなっても、選ばれる理由にはならない</p></div></div>
       <div class="tech__card"><div class="tech__bd"><b>ドメインランク</b><p>評価の高いサイトでも、質問に合う情報が無ければ回答に挙がらない</p></div></div>
     </div>
-    <p class="tech__then"><span>AIがどの会社をどう推薦するかは、<em class="hl">質問ごと・AIごと・週ごとに変わります。</em></span>だからnitoは、AIの回答を毎日分析し、毎週ページを直す運用を続けています。</p>
+    <p class="tech__then"><span>AIがどの<wbr>会社をどう推薦するかは、<em class="hl">質問ごと・<wbr>AIごと・<wbr>週ごとに<wbr>変わります。</em></span>だからnitoは、<wbr>AIの<wbr>回答を<wbr>毎日分析し、<wbr>毎週ページを<wbr>直す運用を<wbr>続けています。</p>
   </div>
 </section>
 
 <!-- 3. 選ばれる理由 -->
 <section class="sec" id="reason">
   <div class="wrap">
-    <h2 class="h2"><span>提案で終わる<q>コンサル会社</q>ではなく</span><span>毎日計測・毎週改善する<em class="hl">AIO運用チーム</em></span></h2>
-    <p class="lead">分析・提案だけで終わらず、施策の実行から公開後の改善まで担当します。</p>
+    <h2 class="h2"><span>提案で<wbr>終わる<wbr><q>コンサル会社</q>ではなく</span><span>毎日計測・<wbr>毎週改善する<wbr><em class="hl">AIO運用チーム</em></span></h2>
+    <p class="lead">分析・<wbr>提案だけで<wbr>終わらず、<wbr>施策の<wbr>実行から<wbr>公開後の<wbr>改善まで<wbr>担当します。</p>
 
     <table class="vs-t">
       <thead><tr><th></th><th class="gen">一般的なAIO対策</th><th class="nito">nito</th></tr></thead>
@@ -935,7 +1002,7 @@ ul,ol{list-style:none}
         <img class="ogs__front ogs__front--body" src="/aio/img/v14/article_body.png" alt="同じ記事の本文。相談の種類ごとに、相談する人が添えやすい事情を表にしている"></figure></div>
       <div>
         <p class="pt__no">Point 01</p>
-        <h3 class="pt__h3"><em>すべてのプラン</em>で実行まで支援</h3>
+        <h3 class="pt__h3"><em>すべてのプラン</em>で実行まで<wbr>支援</h3>
         <div class="pt__body">
           <div class="pt__box pt__box--gen"><b>一般的なAIO対策</b>コンサルティングだけで月数十万円。施策実行は別途費用や工数が発生。</div>
           <div class="pt__box pt__box--nito"><b>nito</b>実行まで支援するプランだけ。ページ制作・公開・改善までnitoが担当。</div>
@@ -949,7 +1016,7 @@ ul,ol{list-style:none}
         <div class="gs__win"><p class="gs__ttl">言及率の推移</p><table class="gs__t"><thead><tr><th>質問</th><th>1週目</th><th>2週目</th><th>3週目</th><th>4週目</th><th>5週目</th><th>6週目</th></tr></thead><tbody><tr><th><i style="width:86%"></i></th><td style="background:rgb(221,241,232);color:#202124">20%</td><td style="background:rgb(198,232,215);color:#202124">34%</td><td style="background:rgb(169,220,195);color:#202124">51%</td><td style="background:rgb(142,209,177);color:#202124">67%</td><td style="background:rgb(117,199,159);color:#fff">82%</td><td style="background:rgb(95,190,144);color:#fff">95%</td></tr><tr><th><i style="width:74%"></i></th><td style="background:rgb(235,247,241);color:#202124">12%</td><td style="background:rgb(221,241,232);color:#202124">20%</td><td style="background:rgb(203,234,219);color:#202124">31%</td><td style="background:rgb(179,224,202);color:#202124">45%</td><td style="background:rgb(158,216,187);color:#202124">58%</td><td style="background:rgb(136,207,172);color:#202124">71%</td></tr><tr><th><i style="width:92%"></i></th><td style="background:rgb(196,231,214);color:#202124">35%</td><td style="background:rgb(186,227,207);color:#202124">41%</td><td style="background:rgb(166,219,193);color:#202124">53%</td><td style="background:rgb(151,213,182);color:#202124">62%</td><td style="background:rgb(129,204,167);color:#fff">75%</td><td style="background:rgb(111,197,154);color:#fff">86%</td></tr><tr><th><i style="width:80%"></i></th><td style="background:rgb(255,255,255);color:#202124">0%</td><td style="background:rgb(245,251,248);color:#202124">6%</td><td style="background:rgb(231,245,239);color:#202124">14%</td><td style="background:rgb(208,236,222);color:#202124">28%</td><td style="background:rgb(186,227,207);color:#202124">41%</td><td style="background:rgb(163,218,191);color:#202124">55%</td></tr><tr><th><i style="width:70%"></i></th><td style="background:rgb(215,239,227);color:#202124">24%</td><td style="background:rgb(211,237,225);color:#202124">26%</td><td style="background:rgb(193,230,212);color:#202124">37%</td><td style="background:rgb(174,222,199);color:#202124">48%</td><td style="background:rgb(154,214,185);color:#202124">60%</td><td style="background:rgb(141,209,175);color:#202124">68%</td></tr></tbody></table></div></figure></div>
       <div>
         <p class="pt__no">Point 02</p>
-        <h3 class="pt__h3">ページ公開後も<em>週次で運用改善</em></h3>
+        <h3 class="pt__h3">ページ公開後も<wbr><em>週次で<wbr>運用改善</em></h3>
         <div class="pt__body">
           <div class="pt__box pt__box--gen"><b>一般的なAIO対策</b>ページを納品して終了。原因がわからないまま次の施策へ。</div>
           <div class="pt__box pt__box--nito"><b>nito</b>推奨されなかった質問のページを毎週改善。主要なAIの回答を、実際の画面から毎日集計。</div>
@@ -962,7 +1029,7 @@ ul,ol{list-style:none}
       <div class="pt__img"><figure class="chart-card"><svg viewBox="0 0 560 336" role="img" aria-label="支援事例で、AI経由のコンバージョンの割合が0.9%から6.0%へ、5ヶ月で6.7倍になった推移"><defs><linearGradient id="cvgb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd9b5" stop-opacity=".35"/><stop offset="1" stop-color="#ffb877" stop-opacity=".95"/></linearGradient></defs><text x="24" y="26" font-family="Noto Sans JP, sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">AI経由のコンバージョンの割合</text><text x="24" y="48" font-family="Noto Sans JP, sans-serif" font-size="12" fill="#6b7280">実際の支援事例より</text><polygon points="24.0,280 24.0,251.4 123.2,206.8 222.4,203.6 321.6,178.2 420.8,143.2 520.0,89.1 520.0,280" fill="url(#cvgb)"/><line x1="123.2" y1="206.8" x2="123.2" y2="280" stroke="#fff" stroke-width="1" stroke-dasharray="2 3" opacity=".9"/><line x1="222.4" y1="203.6" x2="222.4" y2="280" stroke="#fff" stroke-width="1" stroke-dasharray="2 3" opacity=".9"/><line x1="321.6" y1="178.2" x2="321.6" y2="280" stroke="#fff" stroke-width="1" stroke-dasharray="2 3" opacity=".9"/><line x1="420.8" y1="143.2" x2="420.8" y2="280" stroke="#fff" stroke-width="1" stroke-dasharray="2 3" opacity=".9"/><polyline points="24.0,251.4 123.2,206.8 222.4,203.6 321.6,178.2 420.8,143.2 520.0,89.1" fill="none" stroke="#e8710a" stroke-width="2"/><circle cx="123.2" cy="206.8" r="2.2" fill="#e8710a" opacity=".55"/><circle cx="222.4" cy="203.6" r="2.2" fill="#e8710a" opacity=".55"/><circle cx="321.6" cy="178.2" r="2.2" fill="#e8710a" opacity=".55"/><circle cx="420.8" cy="143.2" r="2.2" fill="#e8710a" opacity=".55"/><circle cx="24.0" cy="251.4" r="5" fill="#1a1a1a"/><circle cx="520.0" cy="89.1" r="5" fill="#1a1a1a"/><line x1="24" y1="280" x2="528" y2="280" stroke="#d6d6d6"/><text x="24.0" y="304" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#6b7280">4月</text><text x="222.4" y="304" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#6b7280">6月</text><text x="520.0" y="304" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#6b7280">9月</text><text x="22.0" y="237.4" font-family="Montserrat, Noto Sans JP, sans-serif" font-size="15" font-weight="700" fill="#1a1a1a">0.9%</text><text x="526.0" y="75.1" text-anchor="end" font-family="Montserrat, Noto Sans JP, sans-serif" font-size="15" font-weight="700" fill="#1a1a1a">6.0%</text><text x="24" y="104.0" font-family="Montserrat, Noto Sans JP, sans-serif" font-size="52" font-weight="800" fill="#1a1a1a">6.7<tspan font-family="Noto Sans JP, sans-serif" font-size="24" font-weight="700" dx="4">倍</tspan></text></svg></figure></div>
       <div>
         <p class="pt__no">Point 03</p>
-        <h3 class="pt__h3"><em>コンバージョンへの影響</em>までレポート</h3>
+        <h3 class="pt__h3"><em>コンバージョンへの<wbr>影響</em>までレポート</h3>
         <div class="pt__body">
           <div class="pt__box pt__box--gen"><b>一般的なAIO対策</b>引用率・言及率だけを報告。コンバージョンにつながったかは不明。</div>
           <div class="pt__box pt__box--nito"><b>nito</b>AI経由のコンバージョンを計測し、月次で報告。収益につながるかを最重視。</div>
@@ -1018,8 +1085,8 @@ ul,ol{list-style:none}
 <!-- 5. 自社サイト -->
 <section class="sec">
   <div class="wrap wrap--s">
-    <h2 class="h2">自社サイトでの効果</h2>
-    <p class="lead"><span>AIO対策を始めて2ヶ月で、GoogleのAI OverviewsとAIモードに1日7,000回以上表示されるようになりました。</span><span>自分たちのサイトで試行錯誤し、効果のあった施策だけを提供します。</span></p>
+    <h2 class="h2">自社サイトでの<wbr>効果</h2>
+    <p class="lead"><span>AIO対策を<wbr>始めて<wbr>2ヶ月で、<wbr>Googleの<wbr>AI Overviewsと<wbr>AIモードに<wbr>1日7,000回以上表示されるようになりました。</span><span>自分たちの<wbr>サイトで<wbr>試行錯誤し、<wbr>効果のあった<wbr>施策だけを<wbr>提供します。</span></p>
     <div class="panel">
       <div class="panel__hd"><b>AI OverviewsとAIモードでの1日の表示回数</b><span>nito-0210.com</span></div>
       <svg viewBox="0 0 1080 300" role="img" aria-label="AI OverviewsとAIモードでの1日の表示回数の推移"><g font-family="IBM Plex Sans" font-size="12" fill="#5b6577"><line x1="56" y1="262.0" x2="1064" y2="262.0" stroke="#eceae4"/><text x="48" y="266.0" text-anchor="end">0</text><line x1="56" y1="204.0" x2="1064" y2="204.0" stroke="#eceae4"/><text x="48" y="208.0" text-anchor="end">2,000</text><line x1="56" y1="146.0" x2="1064" y2="146.0" stroke="#eceae4"/><text x="48" y="150.0" text-anchor="end">4,000</text><line x1="56" y1="88.0" x2="1064" y2="88.0" stroke="#eceae4"/><text x="48" y="92.0" text-anchor="end">6,000</text><line x1="56" y1="30.0" x2="1064" y2="30.0" stroke="#eceae4"/><text x="48" y="34.0" text-anchor="end">8,000</text><text x="56.0" y="284" text-anchor="start" font-family="Noto Sans JP">開始</text><text x="488.0" y="284" text-anchor="middle" font-family="Noto Sans JP">1ヶ月目</text><text x="920.0" y="284" text-anchor="middle" font-family="Noto Sans JP">2ヶ月目</text></g><polygon points="56.0,262 56.0,261.9 70.4,261.4 84.8,260.1 99.2,260.7 113.6,258.9 128.0,256.2 142.4,254.5 156.8,251.5 171.2,252.5 185.6,253.4 200.0,251.7 214.4,248.5 228.8,249.0 243.2,249.7 257.6,249.2 272.0,248.3 286.4,248.1 300.8,248.5 315.2,248.6 329.6,244.4 344.0,243.1 358.4,246.5 372.8,249.6 387.2,240.5 401.6,251.8 416.0,248.3 430.4,243.3 444.8,238.6 459.2,235.8 473.6,235.4 488.0,239.7 502.4,237.7 516.8,226.9 531.2,216.5 545.6,222.5 560.0,224.3 574.4,227.0 588.8,232.2 603.2,227.8 617.6,215.2 632.0,201.7 646.4,190.3 660.8,189.0 675.2,189.4 689.6,209.5 704.0,211.6 718.4,197.5 732.8,200.5 747.2,186.1 761.6,191.2 776.0,204.8 790.4,209.1 804.8,208.9 819.2,197.4 833.6,207.0 848.0,201.1 862.4,185.2 876.8,173.0 891.2,182.9 905.6,173.3 920.0,138.9 934.4,116.1 948.8,111.7 963.2,92.6 977.6,93.5 992.0,114.4 1006.4,125.3 1020.8,112.3 1035.2,82.7 1049.6,65.7 1064.0,40.5 1064.0,262" fill="#ff9f43" opacity=".18"/><polyline points="56.0,261.9 70.4,261.4 84.8,260.1 99.2,260.7 113.6,258.9 128.0,256.2 142.4,254.5 156.8,251.5 171.2,252.5 185.6,253.4 200.0,251.7 214.4,248.5 228.8,249.0 243.2,249.7 257.6,249.2 272.0,248.3 286.4,248.1 300.8,248.5 315.2,248.6 329.6,244.4 344.0,243.1 358.4,246.5 372.8,249.6 387.2,240.5 401.6,251.8 416.0,248.3 430.4,243.3 444.8,238.6 459.2,235.8 473.6,235.4 488.0,239.7 502.4,237.7 516.8,226.9 531.2,216.5 545.6,222.5 560.0,224.3 574.4,227.0 588.8,232.2 603.2,227.8 617.6,215.2 632.0,201.7 646.4,190.3 660.8,189.0 675.2,189.4 689.6,209.5 704.0,211.6 718.4,197.5 732.8,200.5 747.2,186.1 761.6,191.2 776.0,204.8 790.4,209.1 804.8,208.9 819.2,197.4 833.6,207.0 848.0,201.1 862.4,185.2 876.8,173.0 891.2,182.9 905.6,173.3 920.0,138.9 934.4,116.1 948.8,111.7 963.2,92.6 977.6,93.5 992.0,114.4 1006.4,125.3 1020.8,112.3 1035.2,82.7 1049.6,65.7 1064.0,40.5" fill="none" stroke="#e07a1f" stroke-width="2"/><circle cx="1064.0" cy="40.5" r="4" fill="#e07a1f"/><text x="1054.0" y="44.5" text-anchor="end" font-family="Noto Sans JP" font-size="14" font-weight="700" fill="#1a1a1a">1日 7,637回</text></svg>
@@ -1032,7 +1099,7 @@ ul,ol{list-style:none}
 <section class="sec sec--gray" id="service">
   <div class="wrap">
     <h2 class="h2">支援内容</h2>
-    <p class="lead">1ヶ月目に今の状態と目指す状態を決め、2ヶ月目から運用します。</p>
+    <p class="lead">1ヶ月目に<wbr>今の<wbr>状態と<wbr>目指す状態を<wbr>決め、<wbr>2ヶ月目から<wbr>運用します。</p>
     <div style="margin-top:56px">
             <div class="steps">
                 <div class="step">
@@ -1041,24 +1108,12 @@ ul,ol{list-style:none}
                         <h3 class="step-title">根拠分析<span class="step-tag inline">1ヶ月目</span></h3>
                         <p class="step-desc">AIの回答と、引用元のページの記述を照らし合わせます。今どう紹介されているか、競合が推薦される理由は何かを明らかにします。</p>
                     </div>
-                    <div class="step-visual"><div class="fg fg1">
-  <div class="fg1__chat"><p class="fg-k">AIの回答</p><p class="fg-ub">中小企業の事業承継で、手数料が分かりやすいM&amp;A仲介会社を教えて</p>
-    <p class="fg1__a"><b>2. A社</b><br><span class="u">着手金0円・成功報酬のみ</span><i class="n">1</i>で、<span class="u">売上1〜10億円規模の会社</span><i class="n">2</i>の承継に強い仲介会社です。<span class="u">全国の金融機関と提携</span><i class="n">3</i>しており、<span class="u">最短3ヶ月で成約</span><i class="n">4</i>した事例もあります。</p></div>
-  <div class="fg-web fg1__web">
-    <div class="fg-tab"><i></i><i></i><i></i><span>M&amp;A仲介｜<span class="u">着手金0円・成功報酬のみ</span><i class="n">1</i></span></div>
-    <div class="fg-url">a-sha.example/service</div>
-    <div class="fg-nav"><b>A社</b><span>サービス</span><span>料金</span><span>成約事例</span></div>
-    <div class="fg1__hero"><p class="h">中小企業の事業承継を、着手金0円で</p><p><span class="u">売上1〜10億円の会社</span><i class="n">2</i>の事業承継を専門に支援。<span class="u">全国の金融機関と提携</span><i class="n">3</i>し、買い手の候補を広く探します。</p></div>
-    <p class="fg1__h2">成約事例</p>
-    <div class="fg1__cards"><div>製造業<small>売上5億円</small><span class="u">最短3ヶ月で成約</span><i class="n">4</i></div><div>建設業<small>売上3億円</small>6ヶ月で成約</div></div>
-  </div>
-  <p class="fg-lgd"><i></i>回答の言い回しと、ページの記述が一致した箇所（①〜④）</p>
-</div></div>
+                    <div class="step-visual"><figure class="dk"><img src="/aio/img/v14/konkyo_mosaic.png" alt="根拠分析の資料の例。AIの紹介文と、引用元のページの記述を照らし合わせている（社名などは伏せています）"></figure></div>
                 </div>
                 <div class="step">
                     <span class="step-num">02</span>
                     <div class="step-main">
-                        <h3 class="step-title">強みの言語化<span class="step-tag inline">1ヶ月目</span></h3>
+                        <h3 class="step-title">強みの<wbr>言語化<span class="step-tag inline">1ヶ月目</span></h3>
                         <p class="step-desc">ヒアリングで、誰に・何を打ち出すかと、狙う質問を決めます。AIが推薦の理由に使える形で、強みを資料にまとめます。</p>
                     </div>
                     <div class="step-visual"><div class="fg fg2">
@@ -1071,7 +1126,7 @@ ul,ol{list-style:none}
                 <div class="step">
                     <span class="step-num">03</span>
                     <div class="step-main">
-                        <h3 class="step-title">既存ページの改善<span class="step-tag inline">2ヶ月目〜</span></h3>
+                        <h3 class="step-title">既存ページの<wbr>改善<span class="step-tag inline">2ヶ月目〜</span></h3>
                         <p class="step-desc">AIに最も引用されているページから、足りない情報と書き方を直します。公開は権限に応じてnitoが行います。</p>
                     </div>
                     <div class="step-visual"><div class="fg fg3">
@@ -1091,38 +1146,27 @@ ul,ol{list-style:none}
                 <div class="step">
                     <span class="step-num">04</span>
                     <div class="step-main">
-                        <h3 class="step-title">AIO対策記事の制作・運用<span class="step-tag inline">2ヶ月目〜</span></h3>
+                        <h3 class="step-title">AIO対策記事の<wbr>制作・<wbr>運用<span class="step-tag inline">2ヶ月目〜</span></h3>
                         <p class="step-desc">AIへの質問をそのまま題にした記事を制作・公開します。公開後は実際の回答画面を見て、引用や紹介のされ方に合わせて直します。</p>
                     </div>
-                    <div class="step-visual"><div class="fg fg4c">
-  <div class="fg4c__pub"><b>記事を公開</b><span>AIへの質問をそのまま題にした記事</span></div>
-  <div class="fg4c__to"></div>
-  <div class="fg4c__loop"><p class="fg4c__lb">公開後の改善（毎週）</p>
-    <div class="fg4c__box"><b>実際の回答画面で計測</b><span>引用・名前・紹介内容を確認</span></div>
-    <div class="fg4c__cyc"><i class="dn"></i><i class="up"></i></div>
-    <div class="fg4c__box"><b>不足している情報を追記</b><span>狙った紹介になるまで直す</span></div>
-  </div>
-</div></div>
+                    <div class="step-visual"><figure class="ogs">
+        <img class="ogs__back" src="/aio/img/v14/og_a.jpg" alt="nitoのコラム記事「保険代理店のAIO対策会社」のアイキャッチ">
+        <img class="ogs__front ogs__front--body" src="/aio/img/v14/article_body.png" alt="同じ記事の本文。相談の種類ごとに、相談する人が添えやすい事情を表にしている"></figure></div>
                 </div>
                 <div class="step">
                     <span class="step-num">05</span>
                     <div class="step-main">
-                        <h3 class="step-title">計測とレポート<span class="step-tag inline">全期間</span></h3>
+                        <h3 class="step-title">計測と<wbr>レポート<span class="step-tag inline">全期間</span></h3>
                         <p class="step-desc">主要なAIの回答を毎日計測し、引用率・言及率・紹介内容と、AI経由のコンバージョンを月次で報告します。翌月に直すページもここで決めます。</p>
                     </div>
-                    <div class="step-visual"><div class="fg fg5">
-  <div class="r"><p class="m">引用率</p><div><b>AIにページが読まれているか</b><small>回答の引用元・参照先に、自社のページが入った割合</small></div></div>
-  <div class="r"><p class="m">言及率</p><div><b>回答に名前が出ているか</b><small>対象の質問の回答に、自社の名前が出た割合と順位</small></div></div>
-  <div class="r"><p class="m">紹介内容</p><div><b>狙った紹介文になっているか</b><small>強みの言語化で定めた紹介と、実際の紹介文の差</small></div></div>
-  <div class="r kgi"><p class="m">AI経由の成果</p><div><b>AIで認知・検討した方からの問い合わせや購入</b><small>問い合わせ・購入時のアンケートで計測</small></div></div>
-</div></div>
+                    <div class="step-visual"><figure class="ms"><p class="ms__c">質問ごと・AIごとの順位推移</p><div class="ms__st"><img class="ms__b" src="/aio/img/v14/sheet_rank.png" alt="計測シートの順位推移。質問ごと・AIごとに、自社の順位を毎日記録している（質問の文は伏せています）"><img class="ms__f" src="/aio/img/v14/sheet_score.png" alt="計測シートのスコア推移。質問ごとの独自のスコアを週ごとに記録している"></div><p class="ms__c ms__c--r">独自のスコア推移</p></figure></div>
                 </div>
             </div>
     </div>
 
     <aside class="why-api">
       <div class="why-api__bd">
-        <h4>APIではなく、回答画面から直接計測する理由</h4>
+        <h4>APIではなく、<wbr>回答画面から<wbr>直接計測する理由</h4>
         <p>AIの回答は、ユーザーが実際に使うチャット画面と、APIで取得した場合とで<strong class="ul">回答内容が大きく異なります</strong>。APIで回答を集める計測ツールでは、計測では改善したように見えても、<strong class="ul">実際には効果が上がっていない</strong>こともあります。nitoは、ユーザーが実際に使うチャット画面で質問し、回答を1つずつ集計しています。</p>
         <small>出典: arXiv 2609.18729（2026年9月）。ChatGPTで同じ質問に対し、APIと画面で出典として表示されたドメインの重なりの平均。</small>
       </div>
@@ -1163,7 +1207,7 @@ ul,ol{list-style:none}
                         <div class="mini-row strong">B社<small>導入事例が多く、料金も明確</small></div>
                         <div class="mini-row">A社<small>名前だけ</small></div>
                     </div></div>
-                        <h3 class="problem-title">理由なく名前だけ並ぶ</h3>
+                        <h3 class="problem-title">理由なく<wbr>名前だけ並ぶ</h3>
                         <p class="problem-desc">他社は理由つきで推薦され、自社は「他にも◯◯がおすすめです」と名前が並ぶだけの状態です。</p><p class="problem-nito"><b>nitoの対応</b>AIが推薦の理由に使える強みと根拠を、ページに書き足します。</p>
                 </div>
             </div>
@@ -1174,7 +1218,7 @@ ul,ol{list-style:none}
 <!-- 7.5 AIがおすすめを選ぶ仕組み（今の /aio/） -->
 <section class="sec sec--gray" id="mechanism">
   <div class="wrap">
-    <h2 class="h2">AIがおすすめを選ぶ仕組み</h2>
+    <h2 class="h2">AIがおすすめを<wbr>選ぶ仕組み</h2>
     <div style="margin-top:56px">
             <div class="mech">
                 <div class="mech-col">
@@ -1206,7 +1250,7 @@ ul,ol{list-style:none}
 <!-- 8. 流れと料金 -->
 <section class="sec sec--dots" id="flow">
   <div class="wrap">
-    <h2 class="h2">支援の流れ</h2>
+    <h2 class="h2">支援の<wbr>流れ</h2>
     <ol class="flow2">
       <li><p class="flow2__hd">無料の現状分析</p><div class="flow2__img"><img src="/aio/img/v14/report_02.png" alt="無料の現状分析のレポートの例（質問の文は伏せています）"></div><p class="flow2__t"><b>01</b>自社が今どう紹介されているかを、レポートでお送りします</p></li>
       <li><p class="flow2__hd">狙う質問と強みの決定</p><div class="flow2__img"><img src="/aio/img/v14/strength_doc_masked.jpg" alt="強みを言語化した資料の例"></div><p class="flow2__t"><b>02</b>ヒアリングで、誰に・何を打ち出すかと狙う質問を決めます<small>1ヶ月目</small></p></li>
@@ -1224,7 +1268,7 @@ ul,ol{list-style:none}
 <section class="sec">
   <div class="wrap wrap--s">
     <div class="about">
-      <h2 class="h2">AIO対策とは<small>（LLMO対策・GEO対策）</small></h2>
+      <h2 class="h2">AIO対策とは<wbr><small>（LLMO対策・<wbr>GEO対策）</small></h2>
       <p class="about__first">AIO対策は、ChatGPTやGemini、GoogleのAI OverviewsとAIモードの回答の中で、自社が推薦され、正しく紹介される状態を目指す取り組みです。</p>
       <details>
         <summary>すべて見る</summary>
@@ -1232,14 +1276,14 @@ ul,ol{list-style:none}
           <p>AIは質問を受けると検索を重ねて複数のページを比較し、推薦の理由を説明できる会社を回答に挙げます。検索順位が高いページでも、理由として使える情報が無ければ回答には挙がりません。</p>
           <p class="about__term">AIO＝AIによる検索結果（AI Overviews など）への対策、LLMO＝大規模言語モデル（ChatGPT など）への対策、GEO＝生成エンジンへの対策。呼び方は違いますが、AIの回答の中で推薦される状態を目指す点は同じです。</p>
 
-          <h3 class="about__h3">AIO対策が必要な理由</h3>
+          <h3 class="about__h3">AIO対策が<wbr>必要な理由</h3>
           <div class="why">
-            <div class="why__c"><div class="why__fig"><svg viewBox="0 0 250 138" role="img" aria-label="情報収集にAI検索を使う人の割合。2025年5月は21.3%、2026年8月は52.3%"><text x="2" y="15" font-family="Noto Sans JP, sans-serif" font-size="13" font-weight="700" fill="#1a1a1a">情報収集にAI検索を使う人</text><line x1="72" y1="24" x2="72" y2="112" stroke="#bbb"/><text x="64" y="51" text-anchor="end" font-family="Noto Sans JP, sans-serif" font-size="12" fill="#1a1a1a">2025年5月</text><rect x="72" y="30" width="45.3" height="32" rx="3" fill="#cfd3da"/><text x="123.3" y="53" font-family="Montserrat, Noto Sans JP, sans-serif" font-size="20" font-weight="800" fill="#555">21.3%</text><text x="64" y="95" text-anchor="end" font-family="Noto Sans JP, sans-serif" font-size="12" fill="#1a1a1a">2026年8月</text><rect x="72" y="74" width="111.1" height="32" rx="3" fill="#e8710a"/><text x="189.1" y="97" font-family="Montserrat, Noto Sans JP, sans-serif" font-size="20" font-weight="800" fill="#e8710a">52.3%</text><text x="2" y="133" font-family="Noto Sans JP, sans-serif" font-size="10" fill="#6b7280">出典: サイバーエージェント GEOラボ</text></svg></div><div><h4>AIに相談してから問い合わせ先を決める人が増えている</h4><p>情報収集にAI検索を使う人は52.3%。2025年5月の21.3%から2倍以上に増えました。</p></div></div>
-            <div class="why__c"><div class="why__fig why__fig--shot"><img src="/aio/img/v14/board_answer_aimode.png" alt="AIモードの回答で2社だけが紹介され、自社の名前が無い例（デモのデータ）"></div><div><h4>AIの回答に挙がらない会社は比較の候補に入らない</h4><p>AIは質問に合う会社を数社に絞って紹介します。</p></div></div>
-            <div class="why__c"><div class="why__fig"><svg viewBox="0 0 250 160" role="img" aria-label="同じ期間で、GA4で計測したAI経由は0.007%、アンケートで分かった実際のAI経由は26.7%"><text x="60" y="13" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="11.5" font-weight="700" fill="#1a1a1a">GA4で計測した</text><text x="60" y="28" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="11.5" font-weight="700" fill="#1a1a1a">AI経由</text><circle cx="60" cy="100" r="44" fill="none" stroke="#e6e8ec" stroke-width="16"/><circle cx="60" cy="100" r="44" fill="none" stroke="#6b7280" stroke-width="16" stroke-dasharray="1.20 276.46" transform="rotate(-90 60 100)"/><text x="60" y="107" text-anchor="middle" font-family="Montserrat, Noto Sans JP, sans-serif" font-size="18" font-weight="800" fill="#6b7280">0.007<tspan font-family="Noto Sans JP, sans-serif" font-size="11" dx="1">%</tspan></text><text x="190" y="13" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="11.5" font-weight="700" fill="#1a1a1a">アンケートで分かった</text><text x="190" y="28" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="11.5" font-weight="700" fill="#1a1a1a">実際のAI経由</text><circle cx="190" cy="100" r="44" fill="none" stroke="#e6e8ec" stroke-width="16"/><circle cx="190" cy="100" r="44" fill="none" stroke="#e8710a" stroke-width="16" stroke-dasharray="73.81 276.46" transform="rotate(-90 190 100)"/><text x="190" y="107" text-anchor="middle" font-family="Montserrat, Noto Sans JP, sans-serif" font-size="22" font-weight="800" fill="#e8710a">26.7<tspan font-family="Noto Sans JP, sans-serif" font-size="11" dx="1">%</tspan></text></svg></div><div><h4>いつもの計測では見えにくいAI経由の成果</h4><p>あるSaaS企業ではアンケートで26.7%がAI検索で知ったと答えた一方、GA4で見えたAI経由は0.007%でした。</p></div></div>
+            <div class="why__c"><div class="why__fig"><svg viewBox="0 0 250 138" role="img" aria-label="情報収集にAI検索を使う人の割合。2025年5月は21.3%、2026年8月は52.3%"><text x="2" y="15" font-family="Noto Sans JP, sans-serif" font-size="13" font-weight="700" fill="#1a1a1a">情報収集にAI検索を使う人</text><line x1="72" y1="24" x2="72" y2="112" stroke="#bbb"/><text x="64" y="51" text-anchor="end" font-family="Noto Sans JP, sans-serif" font-size="12" fill="#1a1a1a">2025年5月</text><rect x="72" y="30" width="45.3" height="32" rx="3" fill="#cfd3da"/><text x="123.3" y="53" font-family="Montserrat, Noto Sans JP, sans-serif" font-size="20" font-weight="800" fill="#555">21.3%</text><text x="64" y="95" text-anchor="end" font-family="Noto Sans JP, sans-serif" font-size="12" fill="#1a1a1a">2026年8月</text><rect x="72" y="74" width="111.1" height="32" rx="3" fill="#e8710a"/><text x="189.1" y="97" font-family="Montserrat, Noto Sans JP, sans-serif" font-size="20" font-weight="800" fill="#e8710a">52.3%</text><text x="2" y="133" font-family="Noto Sans JP, sans-serif" font-size="10" fill="#6b7280">出典: サイバーエージェント GEOラボ</text></svg></div><div><h4>AIに<wbr>相談してから<wbr>問い合わせ先を<wbr>決める人が<wbr>増えている</h4><p>情報収集にAI検索を使う人は52.3%。2025年5月の21.3%から2倍以上に増えました。</p></div></div>
+            <div class="why__c"><div class="why__fig why__fig--shot"><img src="/aio/img/v14/board_answer_aimode.png" alt="AIモードの回答で2社だけが紹介され、自社の名前が無い例（デモのデータ）"></div><div><h4>AIの<wbr>回答に<wbr>挙がらない会社は<wbr>比較の<wbr>候補に<wbr>入らない</h4><p>AIは質問に合う会社を数社に絞って紹介します。</p></div></div>
+            <div class="why__c"><div class="why__fig"><svg viewBox="0 0 250 160" role="img" aria-label="同じ期間で、GA4で計測したAI経由は0.007%、アンケートで分かった実際のAI経由は26.7%"><text x="60" y="13" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="11.5" font-weight="700" fill="#1a1a1a">GA4で計測した</text><text x="60" y="28" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="11.5" font-weight="700" fill="#1a1a1a">AI経由</text><circle cx="60" cy="100" r="44" fill="none" stroke="#e6e8ec" stroke-width="16"/><circle cx="60" cy="100" r="44" fill="none" stroke="#6b7280" stroke-width="16" stroke-dasharray="1.20 276.46" transform="rotate(-90 60 100)"/><text x="60" y="107" text-anchor="middle" font-family="Montserrat, Noto Sans JP, sans-serif" font-size="18" font-weight="800" fill="#6b7280">0.007<tspan font-family="Noto Sans JP, sans-serif" font-size="11" dx="1">%</tspan></text><text x="190" y="13" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="11.5" font-weight="700" fill="#1a1a1a">アンケートで分かった</text><text x="190" y="28" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="11.5" font-weight="700" fill="#1a1a1a">実際のAI経由</text><circle cx="190" cy="100" r="44" fill="none" stroke="#e6e8ec" stroke-width="16"/><circle cx="190" cy="100" r="44" fill="none" stroke="#e8710a" stroke-width="16" stroke-dasharray="73.81 276.46" transform="rotate(-90 190 100)"/><text x="190" y="107" text-anchor="middle" font-family="Montserrat, Noto Sans JP, sans-serif" font-size="22" font-weight="800" fill="#e8710a">26.7<tspan font-family="Noto Sans JP, sans-serif" font-size="11" dx="1">%</tspan></text></svg></div><div><h4>いつもの計測では<wbr>見えにくいAI経由の<wbr>成果</h4><p>あるSaaS企業ではアンケートで26.7%がAI検索で知ったと答えた一方、GA4で見えたAI経由は0.007%でした。</p></div></div>
           </div>
 
-          <h3 class="about__h3">SEOとの違い</h3>
+          <h3 class="about__h3">SEOとの<wbr>違い</h3>
           <div class="vs2">
             <div><h4>SEO</h4>
               <div class="vs2__fig"><div class="l">経費精算システム おすすめ 比較10選<small>example.com</small></div><div class="l">【2026年】経費精算システムの選び方<small>example.jp</small></div><div class="l">経費精算ならB精算｜公式<small>b-seisan.example</small></div></div>
@@ -1276,10 +1320,10 @@ ul,ol{list-style:none}
 <!-- 11. CTA -->
 <section class="sec cta" id="cta">
   <div class="cta__in">
-    <h2 class="cta__h2">まずは無料の現状分析から</h2>
+    <h2 class="cta__h2">まずは無料の<wbr>現状分析から</h2>
     <p class="cta__lead">自社が4つのAIでどう紹介されているかを、無料で分析します。</p>
     <div class="cta__boxes">
-      <div class="cta__box"><h3>無料の現状分析</h3><p>狙いたい質問で、自社が今どう紹介されているかをレポートでお送りします。</p><a class="btn btn--dark" href="https://nito-0210.com/contact.html">無料の現状分析を申し込む</a></div>
+      <div class="cta__box"><h3>無料の<wbr>現状分析</h3><p>狙いたい質問で、自社が今どう紹介されているかをレポートでお送りします。</p><a class="btn btn--dark" href="https://nito-0210.com/contact.html">無料の現状分析を申し込む</a></div>
       <div class="cta__box"><h3>相談する</h3><p>進め方・料金の考え方・SEOとの組み合わせについてお答えします。</p><a class="btn btn--light" href="https://nito-0210.com/contact.html">相談を申し込む</a></div>
     </div>
   </div>
