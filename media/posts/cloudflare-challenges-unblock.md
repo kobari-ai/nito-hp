@@ -5,7 +5,7 @@ modified: 2026-11-10
 category: AI検索対策
 description: ChatGPTやClaudeで出る「challenges.cloudflare.comのブロックを解除してください」の原因と対処。障害か手元の設定かの見分け方を、公式ドキュメントと検査ツールの実測で確かめました。
 cover_tag: 使い方
-cover_headline: challenges.cloudflare.comのブロック解除
+cover_headline: Cloudflareのブロック解除
 cover_sub: 障害か手元かの見分け方と対処
 ---
 

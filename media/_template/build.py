@@ -373,7 +373,7 @@ def _ec_text_w(s, fs):
 
 
 # 行頭に置きたくない文字（句読点・閉じ括弧・小書き・長音など）
-_KINSOKU_START = set("、。，．・）」』】〉》〕｝）】！？!?：；ーぁぃぅぇぉっゃゅょゎ…")
+_KINSOKU_START = set("、。，．・）」』】〉》〕｝）】！？!?：；ーぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ…")
 
 
 # 英数字の並び（GPT-6・LLMO・3.5 など）は1語として扱い、途中で改行しない
@@ -425,84 +425,129 @@ def _ec_wrap(s, fs, max_w):
     return lines
 
 
-def eyecatch_svg(headline, sub, tag, uid) -> str:
-    """1200x628のブランドアイキャッチSVG（インライン）。sub=""ならサブ文言は描画しない。"""
-    W, H, cx = 1200, 628, 600
-    inner_w = 1000  # 見出しに使える最大幅（枠内padを考慮）
-    # 見出しが2行以内に収まる最大フォントサイズを選ぶ（無理なら最小で3行まで）
-    lines, fs = None, 44
-    for cand in (76, 68, 60, 52, 46):
-        wr = _ec_wrap(headline, cand, inner_w)
+# 記事のアイキャッチ（2026-12-02 希一さん「単色はみづらい。Speee のように、単色でない背景やフリーのイラストに文字を重ねる形に」）。
+# 淡いグラデーションの背景にぼかしの円・点の網・曲線を重ね、右に記事の種類ごとのイラスト、左に題を置く。
+# イラストは unDraw（商用可・加工可・クレジット不要）を nito のオレンジに塗り替えたもの（media/images/eyecatch/<種類>.svg）。
+# 種類は eyecatch_kind が題から決める。数の多い種類は背景の色を記事ごとに2つで交互にする。
+EYECATCH_KINDS = ["basics", "strategy", "platform", "howto", "measure", "cost", "industry", "compare", "trouble", "tool", "biz"]
+EYECATCH_IMG_DIR = "/media/images/eyecatch"
+_FAM = "'Noto Sans JP',sans-serif"
+# 背景（上から下へのグラデーション2色・ぼかしの円の色）
+_EC_BG = {
+    "warm":  ("#fffaf4", "#fde6cf", "#f6a55c"),
+    "peach": ("#fff6ef", "#fbd8c0", "#f08a4b"),
+    "sand":  ("#faf8f5", "#ece4d9", "#e0a96d"),
+    "mist":  ("#f6f8fb", "#e2e9f2", "#f2a35e"),
+}
+# 種類ごとの背景（2つ目は色違い）
+_EC_KIND_BG = {
+    "basics": ("warm", "peach"), "strategy": ("mist", "sand"), "platform": ("peach", "mist"), "howto": ("sand", "warm"),
+    "measure": ("mist", "warm"), "cost": ("warm", "sand"), "industry": ("sand", "peach"), "compare": ("peach", "warm"),
+    "trouble": ("mist", "peach"), "tool": ("warm", "mist"), "biz": ("sand", "mist"),
+}
+
+
+# 2行に割るときに区切ってよい所（「・」「、」閉じ括弧の後、助詞の前）。語の途中（「賃貸仲/介」「整/体」）で折らないため
+_EC_BREAK_AFTER = set("・、）」』】！？ ")
+_EC_BREAK_BEFORE = set("のでとをはがにへや（「【")
+
+
+def _ec_wrap_natural(s, fs, max_w):
+    """区切りのよい所で2行に割る（両方の行が max_w 以内で、長い方の行が一番短くなる所）。無ければ None"""
+    ascii_in = {m.start() + k for m in re.finditer(r"[A-Za-z0-9][A-Za-z0-9\-\.\+_/']*", s) for k in range(1, len(m.group()))}
+    best = None
+    for i in range(3, len(s) - 2):
+        if i in ascii_in or s[i] in _KINSOKU_START:
+            continue
+        if not (s[i - 1] in _EC_BREAK_AFTER or s[i] in _EC_BREAK_BEFORE):
+            continue
+        a, b = s[:i].strip(), s[i:].strip()
+        wa, wb = _ec_text_w(a, fs), _ec_text_w(b, fs)
+        if wa <= max_w and wb <= max_w and (best is None or max(wa, wb) < best[0]):
+            best = (max(wa, wb), [a, b])
+    return best[1] if best else None
+
+
+def _ec_fit(headline, max_w, sizes=(76, 68, 60, 52, 46), min_fs=44, one_line_min=None):
+    """見出しが2行以内に収まる最大の文字の大きさ（無理なら最小で3行まで）。
+    one_line_min を渡すと、その大きさ以上で1行に収まるなら1行を先に選ぶ（短い題が2行に割れて読みにくいのを防ぐ）"""
+    if one_line_min:
+        for cand in sizes:
+            if cand >= one_line_min and _ec_text_w(headline, cand) <= max_w:
+                return [headline], cand
+    for cand in sizes:
+        if _ec_text_w(headline, cand) <= max_w:
+            return [headline], cand
+        nat = _ec_wrap_natural(headline, cand, max_w)
+        if nat:
+            return nat, cand
+    for cand in sizes:
+        wr = _ec_wrap(headline, cand, max_w)
         if len(wr) <= 2:
-            lines, fs = wr, cand
-            break
-    if lines is None:
-        fs = 44
-        lines = _ec_wrap(headline, fs, inner_w)[:3]
-    lh = fs * 1.34
+            return wr, cand
+    return _ec_wrap(headline, min_fs, max_w)[:3], min_fs
 
-    tag_fs, sub_fs, brand_fs = 27, 34, 34
-    sub_lines = _ec_wrap(sub, sub_fs, 940) if sub else []
 
-    # 縦方向レイアウト（全体を中央寄せ）
-    tb = 54          # タグバッジ高さ
-    g1, g2, g3 = 30, 30, 36
-    pu = 20          # 見出し下線までの余白
-    head_h = len(lines) * lh
-    sub_h = len(sub_lines) * (sub_fs * 1.4)
-    total = tb + g1 + head_h + pu + ((g2 + sub_h) if sub_lines else 0) + g3 + brand_fs
-    y = (H - total) / 2
+def _ec_pill(p, text, x, y, fs, bg, fg, stroke=None):
+    """左寄せの吹き出し。幅を返す"""
+    h = fs * 1.9
+    w = _ec_text_w(text, fs) + fs * 1.7
+    st = f' stroke="{stroke}" stroke-width="2.5"' if stroke else ""
+    p.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{h/2:.1f}" fill="{bg}"{st}/>')
+    p.append(f'<text x="{x + w/2:.1f}" y="{y + h/2 + fs*0.36:.1f}" text-anchor="middle" font-family="{_FAM}" '
+             f'font-weight="700" font-size="{fs}" fill="{fg}">{html.escape(text)}</text>')
+    return w
 
-    p = []
-    gid = f"ecg-{uid}"
-    p.append(f'<svg viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" role="img" '
-             f'aria-label="{html.escape(headline)}">')
-    p.append(f'<defs><linearGradient id="{gid}" x1="0" y1="0" x2="1" y2="1">'
-             '<stop offset="0" stop-color="#ff9f43"/>'
-             '<stop offset="0.55" stop-color="#e67e22"/>'
-             '<stop offset="1" stop-color="#cf6a12"/></linearGradient></defs>')
-    p.append(f'<rect width="{W}" height="{H}" fill="url(#{gid})"/>')
-    p.append(f'<rect x="40" y="40" width="{W-80}" height="{H-80}" rx="8" fill="none" '
-             'stroke="#ffffff" stroke-opacity="0.55" stroke-width="3"/>')
 
-    fam = "'Noto Sans JP',sans-serif"
-    # タグバッジ
-    tw = _ec_text_w(tag, tag_fs) + 56
-    p.append(f'<rect x="{cx - tw/2:.1f}" y="{y:.1f}" width="{tw:.1f}" height="{tb}" '
-             f'rx="{tb/2}" fill="#333333"/>')
-    p.append(f'<text x="{cx}" y="{y + tb/2 + tag_fs*0.35:.1f}" text-anchor="middle" '
-             f'font-family="{fam}" font-weight="700" font-size="{tag_fs}" fill="#ffffff">'
-             f'{html.escape(tag)}</text>')
-    y += tb + g1
-
-    # 見出し
-    longest = 0.0
+def eyecatch_svg(headline, sub, tag, uid, kind="basics", label="") -> str:
+    """1200x628 のアイキャッチSVG（インライン）。kind はイラストの名前（"compare"・"compare-3" など。頭が EYECATCH_KINDS のどれか。
+    末尾 "-b" は背景の色違い）。
+    label は業種の名前か「N選」で、タグの横に出す。sub はアイキャッチには出さない（題を大きく見せるため）"""
+    W, H = 1200, 628
+    alt = kind.endswith("-b")
+    illust = kind[:-2] if alt else kind
+    kind = illust.split("-")[0]
+    if kind not in _EC_KIND_BG:
+        kind = illust = "basics"
+    c0, c1, blob = _EC_BG[_EC_KIND_BG[kind][1 if alt else 0]]
+    g, rg1, rg2, pt = f"ecg-{uid}", f"ecr1-{uid}", f"ecr2-{uid}", f"ecp-{uid}"
+    p = [f'<svg viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="{html.escape(headline)}">']
+    p.append('<defs>'
+             f'<linearGradient id="{g}" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="{c0}"/><stop offset="1" stop-color="{c1}"/></linearGradient>'
+             f'<radialGradient id="{rg1}"><stop offset="0" stop-color="{blob}" stop-opacity="0.42"/><stop offset="1" stop-color="{blob}" stop-opacity="0"/></radialGradient>'
+             f'<radialGradient id="{rg2}"><stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>'
+             f'<pattern id="{pt}" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="{blob}" fill-opacity="0.35"/></pattern>'
+             '</defs>')
+    p.append(f'<rect width="{W}" height="{H}" fill="url(#{g})"/>')
+    # ぼかしの円（右上の色、左下の白）と、右側の点の網・曲線
+    p.append(f'<circle cx="1010" cy="120" r="360" fill="url(#{rg1})"/>')
+    p.append(f'<circle cx="160" cy="560" r="300" fill="url(#{rg2})"/>')
+    p.append(f'<circle cx="560" cy="660" r="260" fill="url(#{rg1})" opacity="0.6"/>')
+    p.append(f'<rect x="700" y="0" width="500" height="{H}" fill="url(#{pt})" opacity="0.8"/>')
+    p.append(f'<path d="M640 {H} C 760 470, 900 520, 1200 360" fill="none" stroke="{blob}" stroke-opacity="0.35" stroke-width="3"/>')
+    p.append(f'<path d="M700 {H} C 840 520, 980 560, 1200 430" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="2"/>')
+    # 右のイラスト（白いぼかしの上に置いて背景から浮かせる）
+    p.append(f'<circle cx="935" cy="320" r="270" fill="url(#{rg2})"/>')
+    p.append(f'<image href="{EYECATCH_IMG_DIR}/{illust}.svg" x="705" y="90" width="460" height="460" '
+             'preserveAspectRatio="xMidYMid meet"/>')
+    # 左の文字: タグ（＋業種・N選）→ 題 → 短いオレンジの線 → nito
+    lines, fs = _ec_fit(headline, 600, sizes=(72, 64, 58, 52, 46), min_fs=42, one_line_min=52)
+    lh = fs * 1.32
+    tag_fs = 26
+    tag_h = tag_fs * 1.9
+    total = tag_h + 34 + len(lines) * lh + 26 + 8
+    x0, y = 72, (H - total) / 2 - 12
+    w = _ec_pill(p, tag, x0, y, tag_fs, "#e67e22", "#ffffff")
+    if label:
+        _ec_pill(p, label, x0 + w + 12, y, tag_fs, "#ffffff", "#cf6a12", stroke="#e67e22")
+    y += tag_h + 34
     for i, ln in enumerate(lines):
-        by = y + fs * 0.82 + i * lh
-        p.append(f'<text x="{cx}" y="{by:.1f}" text-anchor="middle" font-family="{fam}" '
-                 f'font-weight="700" font-size="{fs}" fill="#ffffff">{html.escape(ln)}</text>')
-        longest = max(longest, _ec_text_w(ln, fs))
-    y += head_h
-    uw = min(longest, inner_w)
-    p.append(f'<line x1="{cx - uw/2:.1f}" y1="{y + 4:.1f}" x2="{cx + uw/2:.1f}" y2="{y + 4:.1f}" '
-             'stroke="#ffffff" stroke-opacity="0.85" stroke-width="4"/>')
-    y += pu
-
-    # サブ文言（任意）
-    if sub_lines:
-        y += g2
-        for i, ln in enumerate(sub_lines):
-            by = y + sub_fs * 0.82 + i * (sub_fs * 1.4)
-            p.append(f'<text x="{cx}" y="{by:.1f}" text-anchor="middle" font-family="{fam}" '
-                     f'font-weight="700" font-size="{sub_fs}" fill="#ffffff">{html.escape(ln)}</text>')
-        y += sub_h
-
-    # ブランド
-    y += g3
-    p.append(f'<text x="{cx}" y="{y + brand_fs*0.82:.1f}" text-anchor="middle" font-family="{fam}" '
-             f'font-weight="700" font-size="{brand_fs}" fill="#ffffff" opacity="0.92" '
-             'letter-spacing="3">nito</text>')
-
+        p.append(f'<text x="{x0}" y="{y + fs*0.86 + i*lh:.1f}" font-family="{_FAM}" font-weight="700" '
+                 f'font-size="{fs}" fill="#2b2b2b">{html.escape(ln)}</text>')
+    y += len(lines) * lh + 26
+    p.append(f'<rect x="{x0}" y="{y:.1f}" width="72" height="8" rx="4" fill="#e67e22"/>')
+    p.append(f'<text x="{x0}" y="{H - 52}" font-family="{_FAM}" font-weight="700" font-size="30" '
+             'fill="#2b2b2b" letter-spacing="3">nito</text>')
     p.append('</svg>')
     return "".join(p)
 
@@ -518,19 +563,28 @@ def eyecatch_html(meta, slug=None) -> str:
                 f'width="1200" height="628" fetchpriority="high"></div>')
     headline, sub, tag = cover_texts(meta)
     uid = hashlib.md5(f"{headline}|{tag}".encode()).hexdigest()[:8]
-    return f'<div class="post-eyecatch post-eyecatch--svg">{eyecatch_svg(headline, sub, tag, uid)}</div>'
+    kind, label = eyecatch_kind(slug or "", meta)
+    return f'<div class="post-eyecatch post-eyecatch--svg">{eyecatch_svg(headline, sub, tag, uid, kind, label)}</div>'
 
 
-def card_thumb(meta, cls="rel-card__thumb", uid_salt="c") -> str:
+def card_thumb(meta, cls="rel-card__thumb", uid_salt="c", slug="") -> str:
     """カードのサムネイル。image指定があれば写真、なければ固定デザインSVG（サブ文言なし）。
     同じ記事のサムネイルを1ページに2回出すときは uid_salt を変える（SVG のグラデーションの id がぶつかり、
     先に出た方が display:none だと後の方が灰色になる。2026-12-02 一覧のおすすめ記事）"""
     img = meta.get("image", "")
     if img:
         return f'<div class="{cls}" style="background-image:url(\'{html.escape(img)}\')"></div>'
+    # gen_og.py の JPEG があれば画像で出す（SVG をそのまま縮めると文字やイラストの見え方が端末で変わる。2026-12-02 希一さん
+    # 「作った画像は PNG や JPEG の画像として載せて」）。一覧用の小さい版（og/thumb/）を優先
+    if slug:
+        for sub_dir, w, h in (("og/thumb", 640, 335), ("og", 1200, 628)):
+            if (ROOT / "images" / sub_dir / f"{slug}.jpg").exists():
+                return (f'<div class="{cls} card-thumb--img"><img src="/media/images/{sub_dir}/{slug}.jpg" alt="" '
+                        f'width="{w}" height="{h}" loading="lazy" decoding="async"></div>')
     headline, _sub, tag = cover_texts(meta)
     uid = hashlib.md5(f"{headline}|{tag}|{uid_salt}".encode()).hexdigest()[:8]
-    return f'<div class="{cls} card-thumb--svg">{eyecatch_svg(headline, "", tag, uid)}</div>'
+    kind, label = eyecatch_kind(slug, meta)
+    return f'<div class="{cls} card-thumb--svg">{eyecatch_svg(headline, "", tag, uid, kind, label)}</div>'
 
 
 
@@ -592,7 +646,7 @@ def related_cards(current_slug, posts) -> str:
         m = p["meta"]
         cards.append(
             f'            <a href="/media/{p["slug"]}/" class="rel-card">\n'
-            f'                {card_thumb(m)}\n'
+            f'                {card_thumb(m, slug=p["slug"])}\n'
             f'                <div class="rel-card__date">{m["date"].replace("-", ".")}</div>\n'
             f'                <div class="rel-card__ttl">{html.escape(m["title"])}</div>\n'
             "            </a>"
@@ -793,6 +847,114 @@ def list_group(p) -> str:
     return "ai"
 
 
+# アイキャッチの種類（eyecatch_svg の kind）。見るのは cover_headline（無ければ題の頭。【年月】を除き、最初の｜？。まで）
+_KIND_TROUBLE = re.compile(r"原因|対処|直し方|できない|使えない|エラー|消し方|消す方法|止め方|止まる|消えた|戻し方|オフにする"
+                           r"|無効化|削除する方法|英語になる|英語で答える")
+_KIND_COST = re.compile(r"費用|料金|価格|相場|いくら|補助金")
+_KIND_MEASURE = re.compile(r"測定|計測|確認方法|チェック|見方|診断|測り方|表示を見る")
+_KIND_HOWTO = re.compile(r"やり方|始め|手順|作り方|書き方|使い方|方法|設定|進め方|入れ方|頼み方|施策|載せる|選び方|出稿|許可|FAQ")
+_KIND_BIZ = re.compile(r"導入|社内|管理者|法人|会社|企業|ガイドライン|漏洩|シャドーAI|事例|業務|研修|ライセンス|Enterprise"
+                       r"|Business|Team|チーム|割り当て|定着|稟議|請求書|領収書|インボイス|契約")
+_KIND_BASICS = re.compile(r"とは|意味|読み方|違い")
+# 媒体・道具ごとの対策（HubSpot・Studio・MEO・ChatGPT・Gemini・AIモードなど）
+_KIND_PLATFORM = re.compile(r"HubSpot|Studio|WordPress|WP|MEO|Gemini|ChatGPT|AIモード|Bing|ビジネスプロフィール|Perplexity"
+                            r"|AI Overview|構造化データ|llms|クローラー")
+# 自動の判定を上書きする記事（slug → kind）
+EYECATCH_KIND_OVERRIDE = {}
+
+
+# 前後の記事で同じイラストが続かないように（2026-12-02 希一さん「前後で出した記事が同じイラストだと似ている感じになる。
+# 時系列順にイラストがずれるように」）。種類ごとに複数のイラスト（media/images/eyecatch/<種類>.svg・<種類>-2.svg …）を持ち、
+# 記事を古い順に並べて、同じ種類の中で何本目かでイラストを順に回す。背景の色も同じ順で2色を交互にする。
+# 新しい記事を足しても古い記事の割り当ては変わらない（古い順に数えるため）。
+_EC_ASSIGN = None
+# 業種の記事の始めの絵（industry.svg=町 / -2=村 / -3=工事 / -4=街を歩く人 / -5=買い物かご）
+_EC_INDUSTRY_START = {"不動産・建設": 2, "EC・通販": 4, "飲食・宿泊": 3, "医療・美容": 0, "製造・SaaS": 1,
+                      "士業・金融": 3, "教育": 1, "採用・人材": 3}
+
+
+def _ec_pool(kind):
+    d = ROOT / "images" / "eyecatch"
+    extra = sorted((f.stem for f in d.glob(f"{kind}-*.svg")), key=lambda n: int(n.rsplit("-", 1)[1]))
+    return [kind] + extra
+
+
+def _ec_assign_all():
+    """slug → (イラスト名＋背景の色違い, label)。記事を古い順に数えて決める。1回だけ作る"""
+    global _EC_ASSIGN
+    if _EC_ASSIGN is None:
+        rows = []
+        for md in POSTS_DIR.glob("*.md"):
+            meta, _ = parse_front_matter(md.read_text(encoding="utf-8"))
+            if meta.get("redirect"):  # 転送済みは一覧に出ないので数えない（数えると一覧で隣の絵がそろうことがある）
+                continue
+            rows.append((str(meta.get("date", "")), md.stem, meta))
+        # 一覧の並び（日付の新しい順、同じ日はファイル名順。build_all）のちょうど逆順で数える。順がずれると日の境目で同じ絵が並ぶ
+        rows.sort(key=lambda r: r[1], reverse=True)
+        rows.sort(key=lambda r: r[0])
+        seen, pools, out = {}, {}, {}
+        for _d, slug, meta in rows:
+            kind, label = _eyecatch_kind(slug, meta)
+            n = seen.get(kind, 0)
+            seen[kind] = n + 1
+            pool = pools.setdefault(kind, _ec_pool(kind))
+            illust = pool[n % len(pool)]
+            if kind == "industry":
+                # 業種の記事は、同じ業種で使った絵と、1つ前の業種の記事の絵を避ける（業種のボタンで絞っても、
+                # 絞らなくても同じ絵が並ばないように）。始めの絵は業種に合うもの
+                used = seen.setdefault(("industry", label), set())
+                start = _EC_INDUSTRY_START.get(label, 0)
+                order = [pool[(start + k) % len(pool)] for k in range(len(pool))]
+                prev = seen.get("industry_prev")
+                illust = next((x for x in order if x not in used and x != prev),
+                              next((x for x in order if x != prev), order[0]))
+                used.add(illust)
+                seen["industry_prev"] = illust
+            out[slug] = (illust + ("-b" if n % 2 else ""), label)
+        _EC_ASSIGN = out
+    return _EC_ASSIGN
+
+
+def eyecatch_kind(slug, meta):
+    """記事のイラストと label を返す（kind, label）。kind は "compare-3" や "tool-b" の形（eyecatch_svg が読む）。
+    label は業種の名前か「N選」"""
+    hit = _ec_assign_all().get(slug)
+    if hit:
+        return hit
+    kind, label = _eyecatch_kind(slug, meta)  # 記事のファイルが無いとき（試しの描画など）
+    return kind, label
+
+
+def _eyecatch_kind(slug, meta):
+    if slug in EYECATCH_KIND_OVERRIDE:
+        return EYECATCH_KIND_OVERRIDE[slug], ""
+    title = meta.get("title", "")
+    # アイキャッチに出す見出し（cover_headline）で決める。無い記事だけ題の頭で決める
+    head = meta.get("cover_headline") or re.split(r"[｜？?。]", re.sub(r"^【[^】]*】", "", title))[0]
+    group = list_group({"slug": slug, "meta": meta})
+    if group == "compare":
+        m = re.search(r"(\d+)(選|社|製品)", title)
+        return "compare", (m.group(1) + "選") if m else ""
+    ind = INDUSTRY_MAP.get(slug)
+    if ind and ind != "全業種共通":
+        return "industry", ind
+    if _KIND_TROUBLE.search(head):
+        return "trouble", ""
+    if _KIND_COST.search(head):
+        return "cost", ""
+    if _KIND_MEASURE.search(head):
+        return "measure", ""
+    if group == "ai":
+        return ("biz" if _KIND_BIZ.search(head) else "tool"), ""
+    if _KIND_HOWTO.search(head):
+        return "howto", ""
+    if _KIND_BASICS.search(head):
+        return "basics", ""
+    if _KIND_PLATFORM.search(head):
+        return "platform", ""
+    return "strategy", ""
+
+
 # 一覧の右側の「おすすめ記事」（2026-12-02 希一さん「AIO対策とは？や自分でできる記事を上に」）。
 # LP から来た人が最初に読む AIO の基本と、自社でできる・費用の記事。並びはこの順。転送済みの slug は出さない
 RECOMMENDED = [
@@ -856,7 +1018,7 @@ def build_list(posts, template: str) -> str:
         label = labels.get(g) or (m["category"] if m["category"] in ("AI活用", "AIエージェント") else "AI活用")
         cards.append(
             f'        <a href="/media/{p["slug"]}/" class="rel-card" data-tab="{g}" data-ind="{html.escape(ind)}">\n'
-            f'            {card_thumb(m)}\n'
+            f'            {card_thumb(m, slug=p["slug"])}\n'
             f'            <div class="rel-card__date">{m["date"].replace("-", ".")} ・ {html.escape(label)}</div>\n'
             f'            <div class="rel-card__ttl">{html.escape(m["title"])}</div>\n'
             "        </a>"
@@ -870,7 +1032,7 @@ def build_list(posts, template: str) -> str:
         m = by_slug[slug]["meta"]
         recs.append(
             f'            <a href="/media/{slug}/" class="rec-card">\n'
-            f'                {card_thumb(m, cls="rec-card__thumb", uid_salt="rec")}\n'
+            f'                {card_thumb(m, cls="rec-card__thumb", uid_salt="rec", slug=slug)}\n'
             f'                <div class="rec-card__ttl">{html.escape(m["title"])}</div>\n'
             "            </a>"
         )

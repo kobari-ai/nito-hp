@@ -87,6 +87,8 @@ a { color: inherit; text-decoration: none; }
    1200x628(1.91:1)のviewBox固定SVGを埋め込むだけ。端末幅・文字数に依らず
    比率が崩れず、文字も一様に拡大縮小される。 */
 .post-eyecatch--svg { background: none; padding: 0; }
+/* 一覧・関連記事のサムネイル（gen_og.py の JPEG）。枠いっぱいに出す */
+.card-thumb--img img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .post-eyecatch--svg svg,
 .card-thumb--svg svg {
     display: block; width: 100%; height: 100%; border-radius: 4px;
