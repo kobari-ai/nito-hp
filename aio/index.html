@@ -939,6 +939,68 @@ h1,h2,h3,h4,.lead,.tech__then,.fv__points li{word-break:keep-all;overflow-wrap:a
   .vs-t thead th.gen,.vs-t td.gen,.vs-t thead th.nito,.vs-t td.nito{border-radius:8px !important}
   .vs-t td{text-align:center}
 }
+
+/* 12/3 lp_1202: 数字は2つ／Point 03 の図を FV と同じに／Search Console のスマホ用の図／支援の流れを下へ続く形に／役立ち記事を外へ（横スワイプ） */
+.stats--two{grid-template-columns:repeat(2,1fr);max-width:860px}
+.stats--two p span{display:block;font-size:inherit;color:inherit;margin:0;line-height:inherit}
+.stats--two .st-man{display:none}
+@media (max-width:600px){.stats--two .st-man{display:flex}.stats--two .st-num{display:none}.stats--b .st-man{display:none}.stats--b .st-num{display:flex}}
+.ptcv .cv-sp,.gsc-sp{display:none}
+.ptcv{border:0;border-radius:16px;padding:30px 30px 22px;box-shadow:0 18px 44px rgba(120,60,0,.14),0 1px 4px rgba(0,0,0,.06)}
+.ptcv svg{display:block;width:100%;height:auto}
+.sec--arts{padding-top:0}
+.h2--s{font-size:26px}
+.arts{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+.art{display:block;background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 8px 24px rgba(26,26,26,.07);color:var(--ink,#1a1a1a);text-decoration:none;height:100%}
+.art img{display:block;width:100%;height:auto;aspect-ratio:640/335;object-fit:cover}
+.art span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:12px 14px 16px;font-size:13.5px;font-weight:700;line-height:1.6}
+.art:hover span{color:var(--brand-ink)}
+.arts__dots{display:none}
+.arts__more{margin-top:24px;text-align:right;font-size:14px;font-weight:700}
+.arts__more a{color:var(--brand-ink);text-decoration:none}
+.arts__more a::after{content:" →"}
+@media (max-width:960px){
+  .arts{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:28px -20px 0;padding:4px 20px 18px;scroll-padding:0 20px;scrollbar-width:none}
+  .arts::-webkit-scrollbar{display:none}
+  .arts li{flex:0 0 78%;scroll-snap-align:start}
+  .arts__dots{display:flex;justify-content:center;gap:6px;margin-top:6px}
+  .arts__dots i{width:6px;height:6px;border-radius:3px;background:#ddd;transition:width .2s}
+  .arts__dots i.on{width:22px;background:var(--brand-dark)}
+  .arts__more{text-align:center;margin-top:16px}
+  /* 支援の流れ: 下向きの矢羽を重ね、下に行くほど色を濃く */
+  .flow2{gap:0;margin-top:36px}
+  .flow2 li{position:relative;padding:22px 16px 52px;margin-top:-32px;clip-path:polygon(0 0,100% 0,100% calc(100% - 32px),50% 100%,0 calc(100% - 32px))}
+  .flow2 li:first-child{margin-top:0;border-radius:12px 12px 0 0}
+  .flow2 li:not(:first-child){padding-top:50px}
+  .flow2 li:nth-child(1){background:#fff1e2;z-index:4}
+  .flow2 li:nth-child(2){background:#ffe0bf;z-index:3}
+  .flow2 li:nth-child(3){background:#ffca94;z-index:2}
+  .flow2 li:nth-child(4){background:#f8a95f;z-index:1;clip-path:none;padding-bottom:24px;border-radius:0 0 12px 12px}
+  .flow2__hd,.flow2 li:first-child .flow2__hd,.flow2 li:nth-child(n) .flow2__hd{background:none;color:var(--ink,#1a1a1a);clip-path:none;padding:0;text-align:center;font-size:17px}
+  .flow2__img{margin:14px 0 0;height:150px}
+  .flow2__t{margin:12px 2px 0;font-size:14px;line-height:1.7}
+  .flow2__t b{display:inline;margin-right:8px;color:var(--ink,#1a1a1a)}
+  .flow2__t small{background:#fff;margin-left:4px}
+}
+@media (max-width:600px){
+  .ptcv svg:not(.cv-sp){display:none}
+  .ptcv .cv-sp{display:block;width:100%;height:auto}
+  .ptcv{padding:18px 18px 12px;border-radius:12px}
+  .gsc-pc{display:none}.gsc-sp{display:block}
+  .panel{padding:24px 14px 18px}
+  .panel__hd{padding:0 4px}
+  .stats--two{margin:0 20px 40px;padding:0;grid-template-columns:1fr}
+  .stats--two li{grid-template-columns:1fr auto;padding:16px 18px}
+  .stats--two p{font-size:14px;line-height:1.55}
+  .stats--two strong b{font-size:40px}
+  /* 案B: 左右に分けて、文字を上・数字を下 */
+  .stats--b{grid-template-columns:1fr 1fr}
+  .stats--b li{display:block;border-bottom:0;padding:16px 12px 14px;text-align:center}
+  .stats--b li+li{border-left:1px solid #f3ebe1}
+  .stats--b p{font-size:12.5px;line-height:1.55}
+  .stats--b strong{justify-content:center;flex-wrap:wrap;margin-top:6px;font-size:13px;gap:2px}
+  .stats--b strong b{font-size:34px}
+}
 </style>
 </head>
 <body>
@@ -978,10 +1040,9 @@ h1,h2,h3,h4,.lead,.tech__then,.fv__points li{word-break:keep-all;overflow-wrap:a
     </div>
     <div class="fv__vis"><figure class="fvcv"><svg viewBox="0 0 520 358" role="img" aria-label="支援開始から5ヶ月後に、AI経由のコンバージョンが6.7倍になった推移"><text x="0" y="22" font-family="Noto Sans JP, sans-serif" font-size="19" font-weight="800" fill="#1a1a1a">AI経由のコンバージョンの推移</text><text x="516" y="118" text-anchor="end" font-family="Montserrat, Noto Sans JP, sans-serif" font-size="92" font-weight="800" fill="#e8710a">6.7<tspan font-family="Noto Sans JP, sans-serif" font-size="36" dx="6">倍</tspan></text><polygon points="6.0,300 6.0,278.2 105.2,244.4 204.4,241.9 303.6,222.6 402.8,196.0 502.0,154.8 502.0,300" fill="#e8710a" opacity=".14"/><polyline points="6.0,278.2 105.2,244.4 204.4,241.9 303.6,222.6 402.8,196.0 502.0,154.8" fill="none" stroke="#e8710a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="502.0" cy="154.8" r="8" fill="#e8710a"/><circle cx="502.0" cy="154.8" r="3.5" fill="#fff"/><line x1="0" y1="300" x2="520" y2="300" stroke="#d6d6d6" stroke-width="1.5"/><text x="6" y="326" font-family="Noto Sans JP, sans-serif" font-size="14" fill="#6b7280">支援開始</text><text x="516" y="326" text-anchor="end" font-family="Noto Sans JP, sans-serif" font-size="14" font-weight="700" fill="#1a1a1a">5ヶ月後</text></svg><svg class="cv-sp" viewBox="0 0 320 224" role="img" aria-label="支援開始から5ヶ月後に、AI経由のコンバージョンが6.7倍になった推移"><text x="160.0" y="17" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="16" font-weight="800" fill="#1a1a1a">AI経由のコンバージョン</text><text x="318" y="86" text-anchor="end" font-family="Montserrat, Noto Sans JP, sans-serif" font-size="64" font-weight="800" fill="#e8710a">6.7<tspan font-family="Noto Sans JP, sans-serif" font-size="24" dx="4">倍</tspan></text><polygon points="4.0,192 4.0,179.2 64.8,159.4 125.6,157.9 186.4,146.6 247.2,131.0 308.0,106.8 308.0,192" fill="#e8710a" opacity=".14"/><polyline points="4.0,179.2 64.8,159.4 125.6,157.9 186.4,146.6 247.2,131.0 308.0,106.8" fill="none" stroke="#e8710a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="308.0" cy="106.8" r="6.5" fill="#e8710a"/><circle cx="308.0" cy="106.8" r="3" fill="#fff"/><line x1="0" y1="192" x2="320" y2="192" stroke="#d6d6d6" stroke-width="1.5"/><text x="4" y="216" font-family="Noto Sans JP, sans-serif" font-size="14" fill="#6b7280">支援開始</text><text x="318" y="216" text-anchor="end" font-family="Noto Sans JP, sans-serif" font-size="15" font-weight="800" fill="#1a1a1a">5ヶ月後</text></svg></figure></div>
   </div>
-  <ul class="stats">
-    <li><p>AI経由のコンバージョン</p><strong><b data-to="6.7" data-dec="1">6.7</b>倍</strong><span>実際の支援事例で、支援開始から5ヶ月後</span></li>
-    <li><p>新しく公開したページが引用元に</p><strong><b data-to="3">3</b>日</strong><span>士業の相続・遺言のページ</span></li>
-    <li><p>これまで分析したAI回答データ</p><strong><b data-to="30000" data-comma="1">30,000</b>件以上</strong><span>主要なAIの実際の画面から集計</span></li>
+  <ul class="stats stats--two stats--b">
+    <li><p><span>制作したページが</span><span>AIの引用元になるまで</span></p><strong><b data-to="3">3</b>日</strong></li>
+    <li><p><span>これまで分析した</span><span>AI回答データの合計</span></p><strong class="st-man"><b data-to="3">3</b>万件以上</strong><strong class="st-num"><b data-to="30000" data-comma="1">30,000</b>件以上</strong></li>
   </ul>
 </section>
 
@@ -1046,7 +1107,7 @@ h1,h2,h3,h4,.lead,.tech__then,.fv__points li{word-break:keep-all;overflow-wrap:a
     </div>
 
     <div class="pt" id="pt3">
-      <div class="pt__img"><figure class="chart-card"><svg viewBox="0 0 560 336" role="img" aria-label="支援事例で、AI経由のコンバージョンの割合が0.9%から6.0%へ、5ヶ月で6.7倍になった推移"><defs><linearGradient id="cvgb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd9b5" stop-opacity=".35"/><stop offset="1" stop-color="#ffb877" stop-opacity=".95"/></linearGradient></defs><text x="24" y="26" font-family="Noto Sans JP, sans-serif" font-size="16" font-weight="700" fill="#1a1a1a">AI経由のコンバージョンの割合</text><text x="24" y="48" font-family="Noto Sans JP, sans-serif" font-size="12" fill="#6b7280">実際の支援事例より</text><polygon points="24.0,280 24.0,251.4 123.2,206.8 222.4,203.6 321.6,178.2 420.8,143.2 520.0,89.1 520.0,280" fill="url(#cvgb)"/><line x1="123.2" y1="206.8" x2="123.2" y2="280" stroke="#fff" stroke-width="1" stroke-dasharray="2 3" opacity=".9"/><line x1="222.4" y1="203.6" x2="222.4" y2="280" stroke="#fff" stroke-width="1" stroke-dasharray="2 3" opacity=".9"/><line x1="321.6" y1="178.2" x2="321.6" y2="280" stroke="#fff" stroke-width="1" stroke-dasharray="2 3" opacity=".9"/><line x1="420.8" y1="143.2" x2="420.8" y2="280" stroke="#fff" stroke-width="1" stroke-dasharray="2 3" opacity=".9"/><polyline points="24.0,251.4 123.2,206.8 222.4,203.6 321.6,178.2 420.8,143.2 520.0,89.1" fill="none" stroke="#e8710a" stroke-width="2"/><circle cx="123.2" cy="206.8" r="2.2" fill="#e8710a" opacity=".55"/><circle cx="222.4" cy="203.6" r="2.2" fill="#e8710a" opacity=".55"/><circle cx="321.6" cy="178.2" r="2.2" fill="#e8710a" opacity=".55"/><circle cx="420.8" cy="143.2" r="2.2" fill="#e8710a" opacity=".55"/><circle cx="24.0" cy="251.4" r="5" fill="#1a1a1a"/><circle cx="520.0" cy="89.1" r="5" fill="#1a1a1a"/><line x1="24" y1="280" x2="528" y2="280" stroke="#d6d6d6"/><text x="24.0" y="304" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#6b7280">4月</text><text x="222.4" y="304" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#6b7280">6月</text><text x="520.0" y="304" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#6b7280">9月</text><text x="22.0" y="237.4" font-family="Montserrat, Noto Sans JP, sans-serif" font-size="15" font-weight="700" fill="#1a1a1a">0.9%</text><text x="526.0" y="75.1" text-anchor="end" font-family="Montserrat, Noto Sans JP, sans-serif" font-size="15" font-weight="700" fill="#1a1a1a">6.0%</text><text x="24" y="104.0" font-family="Montserrat, Noto Sans JP, sans-serif" font-size="52" font-weight="800" fill="#1a1a1a">6.7<tspan font-family="Noto Sans JP, sans-serif" font-size="24" font-weight="700" dx="4">倍</tspan></text></svg></figure></div>
+      <div class="pt__img"><figure class="chart-card ptcv"><svg viewBox="0 0 520 358" role="img" aria-label="支援開始から5ヶ月後に、AI経由のコンバージョンが6.7倍になった推移"><text x="0" y="22" font-family="Noto Sans JP, sans-serif" font-size="19" font-weight="800" fill="#1a1a1a">AI経由のコンバージョンの推移</text><text x="516" y="118" text-anchor="end" font-family="Montserrat, Noto Sans JP, sans-serif" font-size="92" font-weight="800" fill="#e8710a">6.7<tspan font-family="Noto Sans JP, sans-serif" font-size="36" dx="6">倍</tspan></text><polygon points="6.0,300 6.0,278.2 105.2,244.4 204.4,241.9 303.6,222.6 402.8,196.0 502.0,154.8 502.0,300" fill="#e8710a" opacity=".14"/><polyline points="6.0,278.2 105.2,244.4 204.4,241.9 303.6,222.6 402.8,196.0 502.0,154.8" fill="none" stroke="#e8710a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="502.0" cy="154.8" r="8" fill="#e8710a"/><circle cx="502.0" cy="154.8" r="3.5" fill="#fff"/><line x1="0" y1="300" x2="520" y2="300" stroke="#d6d6d6" stroke-width="1.5"/><text x="6" y="326" font-family="Noto Sans JP, sans-serif" font-size="14" fill="#6b7280">支援開始</text><text x="516" y="326" text-anchor="end" font-family="Noto Sans JP, sans-serif" font-size="14" font-weight="700" fill="#1a1a1a">5ヶ月後</text></svg><svg class="cv-sp" viewBox="0 0 320 224" role="img" aria-label="支援開始から5ヶ月後に、AI経由のコンバージョンが6.7倍になった推移"><text x="160.0" y="17" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="16" font-weight="800" fill="#1a1a1a">AI経由のコンバージョン</text><text x="318" y="86" text-anchor="end" font-family="Montserrat, Noto Sans JP, sans-serif" font-size="64" font-weight="800" fill="#e8710a">6.7<tspan font-family="Noto Sans JP, sans-serif" font-size="24" dx="4">倍</tspan></text><polygon points="4.0,192 4.0,179.2 64.8,159.4 125.6,157.9 186.4,146.6 247.2,131.0 308.0,106.8 308.0,192" fill="#e8710a" opacity=".14"/><polyline points="4.0,179.2 64.8,159.4 125.6,157.9 186.4,146.6 247.2,131.0 308.0,106.8" fill="none" stroke="#e8710a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="308.0" cy="106.8" r="6.5" fill="#e8710a"/><circle cx="308.0" cy="106.8" r="3" fill="#fff"/><line x1="0" y1="192" x2="320" y2="192" stroke="#d6d6d6" stroke-width="1.5"/><text x="4" y="216" font-family="Noto Sans JP, sans-serif" font-size="14" fill="#6b7280">支援開始</text><text x="318" y="216" text-anchor="end" font-family="Noto Sans JP, sans-serif" font-size="15" font-weight="800" fill="#1a1a1a">5ヶ月後</text></svg></figure></div>
       <div>
         <p class="pt__no">Point 03</p>
         <h3 class="pt__h3"><em>コンバージョンへの<wbr>影響</em>までレポート</h3>
@@ -1108,8 +1169,8 @@ h1,h2,h3,h4,.lead,.tech__then,.fv__points li{word-break:keep-all;overflow-wrap:a
     <h2 class="h2">自社サイトでの<wbr>効果</h2>
     <p class="lead"><span>AIO対策を<wbr>始めて<wbr>2ヶ月で、<wbr>Googleの<wbr>AI Overviewsと<wbr>AIモードに<wbr>1日7,000回以上表示されるようになりました。</span><span>自分たちの<wbr>サイトで<wbr>試行錯誤し、<wbr>効果のあった<wbr>施策だけを<wbr>提供します。</span></p>
     <div class="panel">
-      <div class="panel__hd"><b>AI OverviewsとAIモードでの1日の表示回数</b><span>nito-0210.com</span></div>
-      <svg viewBox="0 0 1080 300" role="img" aria-label="AI OverviewsとAIモードでの1日の表示回数の推移"><g font-family="IBM Plex Sans" font-size="12" fill="#5b6577"><line x1="56" y1="262.0" x2="1064" y2="262.0" stroke="#eceae4"/><text x="48" y="266.0" text-anchor="end">0</text><line x1="56" y1="204.0" x2="1064" y2="204.0" stroke="#eceae4"/><text x="48" y="208.0" text-anchor="end">2,000</text><line x1="56" y1="146.0" x2="1064" y2="146.0" stroke="#eceae4"/><text x="48" y="150.0" text-anchor="end">4,000</text><line x1="56" y1="88.0" x2="1064" y2="88.0" stroke="#eceae4"/><text x="48" y="92.0" text-anchor="end">6,000</text><line x1="56" y1="30.0" x2="1064" y2="30.0" stroke="#eceae4"/><text x="48" y="34.0" text-anchor="end">8,000</text><text x="56.0" y="284" text-anchor="start" font-family="Noto Sans JP">開始</text><text x="488.0" y="284" text-anchor="middle" font-family="Noto Sans JP">1ヶ月目</text><text x="920.0" y="284" text-anchor="middle" font-family="Noto Sans JP">2ヶ月目</text></g><polygon points="56.0,262 56.0,261.9 70.4,261.4 84.8,260.1 99.2,260.7 113.6,258.9 128.0,256.2 142.4,254.5 156.8,251.5 171.2,252.5 185.6,253.4 200.0,251.7 214.4,248.5 228.8,249.0 243.2,249.7 257.6,249.2 272.0,248.3 286.4,248.1 300.8,248.5 315.2,248.6 329.6,244.4 344.0,243.1 358.4,246.5 372.8,249.6 387.2,240.5 401.6,251.8 416.0,248.3 430.4,243.3 444.8,238.6 459.2,235.8 473.6,235.4 488.0,239.7 502.4,237.7 516.8,226.9 531.2,216.5 545.6,222.5 560.0,224.3 574.4,227.0 588.8,232.2 603.2,227.8 617.6,215.2 632.0,201.7 646.4,190.3 660.8,189.0 675.2,189.4 689.6,209.5 704.0,211.6 718.4,197.5 732.8,200.5 747.2,186.1 761.6,191.2 776.0,204.8 790.4,209.1 804.8,208.9 819.2,197.4 833.6,207.0 848.0,201.1 862.4,185.2 876.8,173.0 891.2,182.9 905.6,173.3 920.0,138.9 934.4,116.1 948.8,111.7 963.2,92.6 977.6,93.5 992.0,114.4 1006.4,125.3 1020.8,112.3 1035.2,82.7 1049.6,65.7 1064.0,40.5 1064.0,262" fill="#ff9f43" opacity=".18"/><polyline points="56.0,261.9 70.4,261.4 84.8,260.1 99.2,260.7 113.6,258.9 128.0,256.2 142.4,254.5 156.8,251.5 171.2,252.5 185.6,253.4 200.0,251.7 214.4,248.5 228.8,249.0 243.2,249.7 257.6,249.2 272.0,248.3 286.4,248.1 300.8,248.5 315.2,248.6 329.6,244.4 344.0,243.1 358.4,246.5 372.8,249.6 387.2,240.5 401.6,251.8 416.0,248.3 430.4,243.3 444.8,238.6 459.2,235.8 473.6,235.4 488.0,239.7 502.4,237.7 516.8,226.9 531.2,216.5 545.6,222.5 560.0,224.3 574.4,227.0 588.8,232.2 603.2,227.8 617.6,215.2 632.0,201.7 646.4,190.3 660.8,189.0 675.2,189.4 689.6,209.5 704.0,211.6 718.4,197.5 732.8,200.5 747.2,186.1 761.6,191.2 776.0,204.8 790.4,209.1 804.8,208.9 819.2,197.4 833.6,207.0 848.0,201.1 862.4,185.2 876.8,173.0 891.2,182.9 905.6,173.3 920.0,138.9 934.4,116.1 948.8,111.7 963.2,92.6 977.6,93.5 992.0,114.4 1006.4,125.3 1020.8,112.3 1035.2,82.7 1049.6,65.7 1064.0,40.5" fill="none" stroke="#e07a1f" stroke-width="2"/><circle cx="1064.0" cy="40.5" r="4" fill="#e07a1f"/><text x="1054.0" y="44.5" text-anchor="end" font-family="Noto Sans JP" font-size="14" font-weight="700" fill="#1a1a1a">1日 7,637回</text></svg>
+      <div class="panel__hd"><b>AI OverviewsとAIモードでの1日の表示回数</b></div>
+      <svg class="gsc-pc" viewBox="0 0 1080 300" role="img" aria-label="AI OverviewsとAIモードでの1日の表示回数の推移"><g font-family="IBM Plex Sans" font-size="12" fill="#5b6577"><line x1="56" y1="262.0" x2="1064" y2="262.0" stroke="#eceae4"/><text x="48" y="266.0" text-anchor="end">0</text><line x1="56" y1="204.0" x2="1064" y2="204.0" stroke="#eceae4"/><text x="48" y="208.0" text-anchor="end">2,000</text><line x1="56" y1="146.0" x2="1064" y2="146.0" stroke="#eceae4"/><text x="48" y="150.0" text-anchor="end">4,000</text><line x1="56" y1="88.0" x2="1064" y2="88.0" stroke="#eceae4"/><text x="48" y="92.0" text-anchor="end">6,000</text><line x1="56" y1="30.0" x2="1064" y2="30.0" stroke="#eceae4"/><text x="48" y="34.0" text-anchor="end">8,000</text><text x="56.0" y="284" text-anchor="start" font-family="Noto Sans JP">開始</text><text x="488.0" y="284" text-anchor="middle" font-family="Noto Sans JP">1ヶ月目</text><text x="920.0" y="284" text-anchor="middle" font-family="Noto Sans JP">2ヶ月目</text></g><polygon points="56.0,262 56.0,261.9 70.4,261.4 84.8,260.1 99.2,260.7 113.6,258.9 128.0,256.2 142.4,254.5 156.8,251.5 171.2,252.5 185.6,253.4 200.0,251.7 214.4,248.5 228.8,249.0 243.2,249.7 257.6,249.2 272.0,248.3 286.4,248.1 300.8,248.5 315.2,248.6 329.6,244.4 344.0,243.1 358.4,246.5 372.8,249.6 387.2,240.5 401.6,251.8 416.0,248.3 430.4,243.3 444.8,238.6 459.2,235.8 473.6,235.4 488.0,239.7 502.4,237.7 516.8,226.9 531.2,216.5 545.6,222.5 560.0,224.3 574.4,227.0 588.8,232.2 603.2,227.8 617.6,215.2 632.0,201.7 646.4,190.3 660.8,189.0 675.2,189.4 689.6,209.5 704.0,211.6 718.4,197.5 732.8,200.5 747.2,186.1 761.6,191.2 776.0,204.8 790.4,209.1 804.8,208.9 819.2,197.4 833.6,207.0 848.0,201.1 862.4,185.2 876.8,173.0 891.2,182.9 905.6,173.3 920.0,138.9 934.4,116.1 948.8,111.7 963.2,92.6 977.6,93.5 992.0,114.4 1006.4,125.3 1020.8,112.3 1035.2,82.7 1049.6,65.7 1064.0,40.5 1064.0,262" fill="#ff9f43" opacity=".18"/><polyline points="56.0,261.9 70.4,261.4 84.8,260.1 99.2,260.7 113.6,258.9 128.0,256.2 142.4,254.5 156.8,251.5 171.2,252.5 185.6,253.4 200.0,251.7 214.4,248.5 228.8,249.0 243.2,249.7 257.6,249.2 272.0,248.3 286.4,248.1 300.8,248.5 315.2,248.6 329.6,244.4 344.0,243.1 358.4,246.5 372.8,249.6 387.2,240.5 401.6,251.8 416.0,248.3 430.4,243.3 444.8,238.6 459.2,235.8 473.6,235.4 488.0,239.7 502.4,237.7 516.8,226.9 531.2,216.5 545.6,222.5 560.0,224.3 574.4,227.0 588.8,232.2 603.2,227.8 617.6,215.2 632.0,201.7 646.4,190.3 660.8,189.0 675.2,189.4 689.6,209.5 704.0,211.6 718.4,197.5 732.8,200.5 747.2,186.1 761.6,191.2 776.0,204.8 790.4,209.1 804.8,208.9 819.2,197.4 833.6,207.0 848.0,201.1 862.4,185.2 876.8,173.0 891.2,182.9 905.6,173.3 920.0,138.9 934.4,116.1 948.8,111.7 963.2,92.6 977.6,93.5 992.0,114.4 1006.4,125.3 1020.8,112.3 1035.2,82.7 1049.6,65.7 1064.0,40.5" fill="none" stroke="#e07a1f" stroke-width="2"/><circle cx="1064.0" cy="40.5" r="4" fill="#e07a1f"/><text x="1054.0" y="44.5" text-anchor="end" font-family="Noto Sans JP" font-size="14" font-weight="700" fill="#1a1a1a">1日 7,637回</text></svg><svg class="gsc-sp" viewBox="0 0 330 300" role="img" aria-label="AI OverviewsとAIモードでの1日の表示回数の推移"><g font-family="IBM Plex Sans" font-size="11" fill="#5b6577"><line x1="40" y1="266.0" x2="322" y2="266.0" stroke="#eceae4"/><text x="32" y="270.0" text-anchor="end">0</text><line x1="40" y1="148.0" x2="322" y2="148.0" stroke="#eceae4"/><text x="32" y="152.0" text-anchor="end">4,000</text><line x1="40" y1="30.0" x2="322" y2="30.0" stroke="#eceae4"/><text x="32" y="34.0" text-anchor="end">8,000</text><text x="40.0" y="287" text-anchor="start" font-family="Noto Sans JP">開始</text><text x="160.9" y="287" text-anchor="middle" font-family="Noto Sans JP">1ヶ月目</text><text x="281.7" y="287" text-anchor="middle" font-family="Noto Sans JP">2ヶ月目</text></g><polygon points="40.0,266 40.0,265.9 44.0,265.4 48.1,264.1 52.1,264.6 56.1,262.8 60.1,260.1 64.2,258.3 68.2,255.3 72.2,256.3 76.3,257.3 80.3,255.5 84.3,252.3 88.3,252.8 92.4,253.5 96.4,253.0 100.4,252.1 104.5,251.9 108.5,252.3 112.5,252.4 116.5,248.1 120.6,246.7 124.6,250.2 128.6,253.3 132.7,244.1 136.7,255.6 140.7,252.0 144.7,247.0 148.8,242.2 152.8,239.4 156.8,238.9 160.9,243.3 164.9,241.2 168.9,230.2 172.9,219.7 177.0,225.8 181.0,227.7 185.0,230.4 189.1,235.7 193.1,231.2 197.1,218.4 201.1,204.6 205.2,193.0 209.2,191.7 213.2,192.1 217.3,212.6 221.3,214.8 225.3,200.4 229.3,203.4 233.4,188.8 237.4,194.0 241.4,207.8 245.5,212.2 249.5,212.0 253.5,200.3 257.5,210.1 261.6,204.0 265.6,187.8 269.6,175.5 273.7,185.6 277.7,175.7 281.7,140.8 285.7,117.6 289.8,113.1 293.8,93.7 297.8,94.6 301.9,115.8 305.9,126.9 309.9,113.8 313.9,83.6 318.0,66.3 322.0,40.7 322.0,266" fill="#ff9f43" opacity=".18"/><polyline points="40.0,265.9 44.0,265.4 48.1,264.1 52.1,264.6 56.1,262.8 60.1,260.1 64.2,258.3 68.2,255.3 72.2,256.3 76.3,257.3 80.3,255.5 84.3,252.3 88.3,252.8 92.4,253.5 96.4,253.0 100.4,252.1 104.5,251.9 108.5,252.3 112.5,252.4 116.5,248.1 120.6,246.7 124.6,250.2 128.6,253.3 132.7,244.1 136.7,255.6 140.7,252.0 144.7,247.0 148.8,242.2 152.8,239.4 156.8,238.9 160.9,243.3 164.9,241.2 168.9,230.2 172.9,219.7 177.0,225.8 181.0,227.7 185.0,230.4 189.1,235.7 193.1,231.2 197.1,218.4 201.1,204.6 205.2,193.0 209.2,191.7 213.2,192.1 217.3,212.6 221.3,214.8 225.3,200.4 229.3,203.4 233.4,188.8 237.4,194.0 241.4,207.8 245.5,212.2 249.5,212.0 253.5,200.3 257.5,210.1 261.6,204.0 265.6,187.8 269.6,175.5 273.7,185.6 277.7,175.7 281.7,140.8 285.7,117.6 289.8,113.1 293.8,93.7 297.8,94.6 301.9,115.8 305.9,126.9 309.9,113.8 313.9,83.6 318.0,66.3 322.0,40.7" fill="none" stroke="#e07a1f" stroke-width="2"/><circle cx="322.0" cy="40.7" r="4" fill="#e07a1f"/><text x="312.0" y="44.7" text-anchor="end" font-family="Noto Sans JP" font-size="13" font-weight="700" fill="#1a1a1a">1日 7,637回</text></svg>
     </div>
     <p class="note">出典: nito-0210.comのGoogle Search Console「検索結果の生成AI」レポート（AI OverviewsとAIモードでの表示回数、日次）。</p>
   </div>
@@ -1128,7 +1189,7 @@ h1,h2,h3,h4,.lead,.tech__then,.fv__points li{word-break:keep-all;overflow-wrap:a
                         <h3 class="step-title">根拠分析<span class="step-tag inline">1ヶ月目</span></h3>
                         <p class="step-desc">AIの回答と、引用元のページの記述を照らし合わせます。今どう紹介されているか、競合が推薦される理由は何かを明らかにします。</p>
                     </div>
-                    <div class="step-visual"><figure class="dk"><img src="/aio/img/v14/konkyo_mosaic.png" alt="根拠分析の資料の例。AIの紹介文と、引用元のページの記述を照らし合わせている（社名などは伏せています）"></figure></div>
+                    <div class="step-visual"><figure class="dk"><img src="/aio/img/v14/konkyo_nito.png" alt="根拠分析の資料の例。GoogleのAI Overviewsがnitoを紹介した文と、引用元になったnitoのページの記述を照らし合わせている"></figure></div>
                 </div>
                 <div class="step">
                     <span class="step-num">02</span>
@@ -1313,12 +1374,27 @@ h1,h2,h3,h4,.lead,.tech__then,.fv__points li{word-break:keep-all;overflow-wrap:a
               <dl><dt>目指す状態</dt><dd>AIの回答の中で推薦される</dd><dt>見る数字</dt><dd>言及率・引用率・AI経由のCV</dd><dt>読み手</dt><dd>回答を作るAIと、その回答を読む人</dd></dl></div>
           </div>
 
-          <p class="about__link"><a class="btn btn--light" href="https://nito-0210.com/media/aio-taisaku/">AIO対策の解説記事を読む</a></p>
           <p class="about__src">出典: サイバーエージェント GEOラボ「生成AI / AI Overview ユーザー利用実態調査」（2026年8月、全国15〜69歳 9,278名）</p>
           <p class="about__closewrap"><button type="button" class="about__close" onclick="var d=this.closest('details');d.open=false;d.querySelector('summary').scrollIntoView({block:'center'})">閉じる</button></p>
         </div>
       </details>
     </div>
+  </div>
+</section>
+
+<!-- 9'. AIO対策の役立ち記事（12/3 lp_1202、希一さん「とは の折りたたみの中でなく外に」。スマホは横にスワイプ＝StockSun の資料の並べ方） -->
+<section class="sec sec--arts">
+  <div class="wrap">
+    <h2 class="h2 h2--s">AIO対策の<wbr>役立ち記事</h2>
+    <ul class="arts">
+        <li><a class="art" href="https://nito-0210.com/media/aio-taisaku/"><img src="/media/images/og/thumb/aio-taisaku.jpg" alt="" loading="lazy" width="640" height="335"><span>【2026年11月】AIO対策とは？やり方の5手順とチェックリスト・費用・効果の計測方法</span></a></li>
+        <li><a class="art" href="https://nito-0210.com/media/ai-search-first-steps/"><img src="/media/images/og/thumb/ai-search-first-steps.jpg" alt="" loading="lazy" width="640" height="335"><span>AI検索対策は何から始める？企業が取り組むべき5ステップ【2026年最新版】</span></a></li>
+        <li><a class="art" href="https://nito-0210.com/media/free-ai-search/"><img src="/media/images/og/thumb/free-ai-search.jpg" alt="" loading="lazy" width="640" height="335"><span>無料で始めるAI検索対策。自社内でできる5つの施策【2026年最新版】</span></a></li>
+        <li><a class="art" href="https://nito-0210.com/media/llmo-self-check/"><img src="/media/images/og/thumb/llmo-self-check.jpg" alt="" loading="lazy" width="640" height="335"><span>LLMO診断は自分でできる｜自社サイトのセルフチェックリスト</span></a></li>
+        <li><a class="art" href="https://nito-0210.com/media/llmo-cost/"><img src="/media/images/og/thumb/llmo-cost.jpg" alt="" loading="lazy" width="640" height="335"><span>【2026年11月】AIO対策の費用相場はいくら？月額・診断・ツールの料金と見積もりの見方</span></a></li>
+    </ul>
+    <p class="arts__dots" aria-hidden="true"><i class=on></i><i></i><i></i><i></i><i></i></p>
+    <p class="arts__more"><a href="https://nito-0210.com/media/#aio">記事をすべて見る</a></p>
   </div>
 </section>
 
@@ -1375,6 +1451,10 @@ h1,h2,h3,h4,.lead,.tech__then,.fv__points li{word-break:keep-all;overflow-wrap:a
 const els=document.querySelectorAll('.tech__card,.pt,.step,.flow2 li,.why-api,.rcase,.cta__box');
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px'});
 els.forEach(e=>{const sib=[...e.parentElement.children].indexOf(e);e.style.transitionDelay=(sib%4)*80+'ms';e.classList.add('rv');io.observe(e)});})();
+</script>
+<script>
+(()=>{const t=document.querySelector('.arts'),ds=document.querySelectorAll('.arts__dots i');if(!t||!ds.length)return;
+t.addEventListener('scroll',()=>{const w=t.firstElementChild.getBoundingClientRect().width+14;const i=Math.min(ds.length-1,Math.round(t.scrollLeft/w));ds.forEach((d,k)=>d.classList.toggle('on',k===i))},{passive:true});})();
 </script>
 </body>
 </html>
