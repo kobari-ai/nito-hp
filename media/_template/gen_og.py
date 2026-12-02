@@ -27,7 +27,8 @@ def page_html(svg: str) -> str:
 
 def render(post, out: Path):
     headline, sub, tag = B.cover_texts(post["meta"])
-    svg = B.eyecatch_svg(headline, sub, tag, "og")
+    kind, label = B.eyecatch_kind(post["slug"], post["meta"])
+    svg = B.eyecatch_svg(headline, sub, tag, "og", kind, label)
     with tempfile.TemporaryDirectory() as d:
         html_path = Path(d) / "og.html"
         html_path.write_text(page_html(svg), encoding="utf-8")
