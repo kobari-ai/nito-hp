@@ -53,15 +53,30 @@
     .list-sec { max-width: 1120px; margin: 48px auto 0; padding: 0 24px; }
     .list-sec__ttl { font-size: 20px; font-weight: 700; padding-bottom: 12px; border-bottom: 1px solid #e6e6e6; margin-bottom: 24px; }
     .list-sec__ttl::after { content: ""; display: block; width: 40px; height: 3px; background: var(--color-main); margin-top: 12px; margin-bottom: -14px; }
-    .rec-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; }
-    .rec-card { display: block; }
+    /* おすすめは1行に3本まで（5本横並びだと字が小さすぎた。2026-12-02 希一さん） */
+    .rec-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+    /* 記事は白いカードにして浮かせる（Speee の一覧のカード: 角丸12px・影・マウスを乗せると少し大きくなる） */
+    .rec-card, .list-sec .rel-card {
+        display: block; background: #fff; border-radius: 12px; overflow: hidden;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, .08), 0 4px 6px -4px rgba(0, 0, 0, .08);
+        transition: transform .15s ease, box-shadow .15s ease;
+    }
+    .rec-card:hover, .list-sec .rel-card:hover {
+        transform: scale(1.03);
+        box-shadow: 0 14px 22px -4px rgba(0, 0, 0, .12), 0 6px 8px -4px rgba(0, 0, 0, .08);
+    }
     .rec-card__thumb {
-        aspect-ratio: 1.91/1; border-radius: 4px; overflow: hidden; margin-bottom: 10px;
+        aspect-ratio: 1.91/1; overflow: hidden;
         background-color: #eceff1; background-size: cover; background-position: center;
     }
     .rec-card__thumb svg { display: block; width: 100%; height: 100%; }
-    .rec-card__ttl { font-size: 13.5px; font-weight: 500; line-height: 1.6; }
+    .rec-card__ttl { font-size: 14px; font-weight: 500; line-height: 1.6; padding: 14px 18px 18px; }
     .rec-card:hover .rec-card__ttl { color: var(--color-main); }
+    .list-sec .rel-card__thumb { border-radius: 0; margin-bottom: 0; }
+    .list-sec .rel-card:hover .rel-card__thumb { opacity: 1; }
+    .list-sec .rel-card__date { padding: 14px 18px 0; }
+    .list-sec .rel-card__ttl { padding: 0 18px 18px; }
+    .list-sec .post-list { gap: 28px 24px; }
     .list-sec .list-filter { max-width: none; margin: 0; padding: 0; }
     .list-sec .post-list { max-width: none; margin: 32px 0 0; padding: 0; grid-template-columns: repeat(3, 1fr); }
     .list-sec .list-more { margin-top: 44px; }
@@ -72,13 +87,15 @@
             margin: 0 -24px; padding: 0 24px 8px; scrollbar-width: none;
         }
         .rec-row::-webkit-scrollbar { display: none; }
-        .rec-card { flex: 0 0 30%; scroll-snap-align: start; }
+        .rec-row { padding-top: 4px; padding-bottom: 20px; }
+        .rec-card { flex: 0 0 42%; scroll-snap-align: start; }
+        .rec-card:hover { transform: none; }
         .list-sec .post-list { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 768px) {
         .list-sec { margin-top: 36px; }
         .list-sec__ttl { font-size: 18px; }
-        .rec-card { flex-basis: 64%; }
+        .rec-card { flex-basis: 78%; }
         .list-sec .post-list { grid-template-columns: 1fr; }
     }
     @media (max-width: 768px) {
