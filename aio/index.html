@@ -1066,6 +1066,25 @@ h1,h2,h3,h4,.lead,.tech__then,.fv__points li{word-break:keep-all;overflow-wrap:a
   .flow2 li:nth-child(3) .flow2__hd{background:#ffc185}
   .flow2 li:nth-child(4) .flow2__hd{background:#f8a95f}
 }
+
+/* ===== 12/4 デザイン案 2回目: 希一さんが採った 4・6・9・10 だけ（1〜3・5・7・8 は今のまま） ===== */
+/* 4. 事例の業種の札: 塗りの札→薄い色の札（カクトク） */
+.case-tag{background:#fff0e0;color:var(--brand-ink);border-radius:4px;padding:5px 12px;font-size:12.5px}
+/* 6. ボタン: 文字は中央・少し大きく、主は色の影、副は色の枠線（カクトク）。矢印は今の丸の中の矢印のまま（希一さん「→ の文字はダサい」） */
+.btn{justify-content:center;gap:14px;height:60px;padding:0 28px;font-size:16px}
+.btn--dark,.price .btn{box-shadow:0 6px 18px rgba(232,113,10,.28)}
+.btn--light{border:1.5px solid var(--brand-dark);color:var(--brand-dark)}
+/* 9. 最後の CTA: 箱を細い枠・小さめの角に（矢印は今のまま） */
+.cta__box{box-shadow:none;border:1px solid #fff;border-radius:8px}
+/* 10. スマホの追従ボタン（カクトクの右下の「プロに相談する」）。FV を過ぎると下に出て、最後の CTA で消える */
+.fixcta{display:none}
+@media (max-width:960px){
+  .btn{height:56px;font-size:15px}
+  .fixcta{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;height:56px;border-radius:4px;background:#e8710a;color:#fff;font-weight:700;font-size:15px;align-items:center;justify-content:center;gap:14px;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.2);transform:translateY(160%);transition:transform .25s}
+  .fixcta::after{content:"";width:22px;height:22px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M3 6h6M6.5 3.5 9 6 6.5 8.5' fill='none' stroke='%231a1a1a' stroke-width='1.6'/%3E%3C/svg%3E") center/12px no-repeat;flex:none}
+  .fixcta.on{transform:none}
+  .ft__copy{padding-bottom:84px}
+}
 </style>
 </head>
 <body>
@@ -1474,6 +1493,8 @@ h1,h2,h3,h4,.lead,.tech__then,.fv__points li{word-break:keep-all;overflow-wrap:a
   </div>
 </section>
 
+<a class="fixcta" href="#cta">無料の現状分析を申し込む</a>
+<script>(()=>{const b=document.querySelector(".fixcta"),fv=document.querySelector(".fv"),c=document.getElementById("cta");let past=false,atCta=false;const set=()=>b.classList.toggle("on",past&&!atCta);new IntersectionObserver(e=>{past=!e[e.length-1].isIntersecting;set()}).observe(fv);new IntersectionObserver(e=>{atCta=e[e.length-1].isIntersecting;set()}).observe(c);})();</script>
 <footer class="ft">
   <div class="ft__in">
     <img src="/nito-logo-black.png" alt="nito">
