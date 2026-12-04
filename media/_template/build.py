@@ -262,6 +262,7 @@ def company_cards(body_html: str, slug: str) -> str:
 def stack_tables(body_html: str) -> str:
     """Markdown の表に列名（data-label）を付け、スマホでは行ごとのまとまりに組み替えられるようにする。
     2026-10-17 希一さん: 表が画面幅を超えてページ全体が右にずれる・1列目が1行3文字で折れる。横スクロールにしない。
+    2026-12-04 希一さん: 列が4つ以上の表だけはスマホで横スクロールに変えた（大手の比較メディア7本は全部横スクロール）。
     クラス付きの表（比較表 .cmp など）は触らない。"""
     def repl(m):
         tbl = m.group(0)
@@ -277,6 +278,10 @@ def stack_tables(body_html: str) -> str:
                 return f'<td data-label="{html.escape(heads[i], quote=True)}"{cm.group(1)}>'
             return re.sub(r"<td([^>]*)>", cell, rm.group(0))
         tbl = re.sub(r"<tr>.*?</tr>", row, tbl, flags=re.S)
+        if len(heads) >= 4:
+            # 2026-12-04 希一さん: 列が4つ以上の比較表は、スマホで横スクロール（1列目を固定）。会社どうしを縦に比べられるように。3列以下は行ごとのまとまりのまま
+            tbl = tbl.replace("<table>", '<table class="stack wide">', 1)
+            return '<p class="tbl-hint">表は横にスクロールできます →</p><div class="tbl tbl--wide">' + tbl + "</div>"
         tbl = tbl.replace("<table>", '<table class="stack">', 1)
         return '<div class="tbl">' + tbl + "</div>"
     return re.sub(r"<table>.*?</table>", repl, body_html, flags=re.S)
@@ -286,8 +291,8 @@ def even_tables(body_html: str) -> str:
     """md で表の直前に <!-- table:even --> を置いた表だけ、PC で列を等幅にする。
     2026-12-01 希一さん: 比較表の右端の列だけ細く、1行6文字で折れて読みにくい。
     自動の幅は中身の長い列に寄るので、会社の比較表のように列の重みが同じ表に使う。スマホの組み替えは変えない"""
-    return re.sub(r'<!-- table:even -->\s*<div class="tbl"><table class="stack">',
-                  '<div class="tbl"><table class="stack even">', body_html)
+    return re.sub(r'<!-- table:even -->\s*((?:<p class="tbl-hint">[^<]*</p>)?<div class="tbl(?: tbl--wide)?"><table class="stack(?: wide)?)">',
+                  r'\1 even">', body_html)
 
 
 def add_heading_ids_and_toc(body_html: str):
