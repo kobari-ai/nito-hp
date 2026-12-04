@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 学習塾のAI検索対策。保護者の「うちの子に合う塾は？」に答える
 date: 2026-07-16
 category: AI検索対策

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 建設・リフォーム会社のAI検索対策。高額だからこそ「検証」される
 date: 2026-07-16
 category: AI検索対策

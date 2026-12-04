@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 製造業・BtoBメーカーのAI検索対策。スペックをAIに読ませる
 date: 2026-07-16
 category: AI検索対策

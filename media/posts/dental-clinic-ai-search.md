@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 歯科医院のAI検索対策。4媒体の実測でわかった選ばれる条件
 date: 2026-08-01
 category: AI検索対策

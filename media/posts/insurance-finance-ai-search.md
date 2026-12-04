@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 保険・金融のAI検索対策。規制下で信頼される情報の出し方
 date: 2026-07-28
 category: AI検索対策

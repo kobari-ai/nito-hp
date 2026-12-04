@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 飲食店のAI検索対策。「条件を重ねた相談」に答えられる店になる
 date: 2026-07-16
 category: AI検索対策
