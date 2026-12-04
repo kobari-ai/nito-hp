@@ -32,7 +32,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/media/_template/media.css?v=390c66f2">
+    <link rel="stylesheet" href="/media/_template/media.css?v=dd406872">
 </head>
 
 <body>
@@ -115,7 +115,7 @@ b.addEventListener('click',function(){var o=t.classList.toggle('is-open');b.text
 <p>どちらで動いているかは、認証の方法で決まります。<code>claude</code> を起動して <code>/login</code> でclaude.aiのアカウントに入れば定額プラン、環境変数 <code>ANTHROPIC_API_KEY</code> が設定されていればAPIキーで認証されて従量課金です。ProやMaxに加入していてもこの環境変数があるとAPIキーが優先される、と公式ヘルプに明記されています。<strong>プランに入ったのにコンソールの残高が減っている</strong>というときは、まずここを疑います。</p>
 <h2 id="s2">プラン別の料金とClaude Codeで使える範囲</h2>
 <p>日本向けの料金ページ（claude.com/ja/pricing）は「Prices include 10% JCT」と書かれており、米国向けの$20・$100・$200に消費税10%が乗った金額が表示されます。2026年9月18日時点の表示で、MaxとUltraの金額は10月31日に確かめました。</p>
-<div class="tbl"><table class="stack">
+<p class="tbl-hint">表は横にスクロールできます →</p><div class="tbl tbl--wide"><table class="stack wide">
 <thead>
 <tr>
 <th>プラン</th>
@@ -209,7 +209,7 @@ b.addEventListener('click',function(){var o=t.classList.toggle('is-open');b.text
 <p>3つ目の使用クレジットは、claude.aiの「設定＞使用状況」（Settings &gt; Usage）でオン・オフを切り替え、月間の支出上限も設定できます。Claude Code側からは <code>/usage-credits</code> で同じ画面が開く仕組みです。Pro・Maxで支出上限に達すると、Claude Codeが上限を引き上げるか聞いてくるので、CLIを離れずに続けられます。</p>
 <h2 id="s5">API従量課金の料金</h2>
 <p>APIキーで使う場合はモデルごとの単価に使ったトークン量を掛けた金額が請求されます。2026年10月31日時点の主なモデルの単価（100万トークンあたり）です。</p>
-<div class="tbl"><table class="stack">
+<p class="tbl-hint">表は横にスクロールできます →</p><div class="tbl tbl--wide"><table class="stack wide">
 <thead>
 <tr>
 <th>モデル</th>

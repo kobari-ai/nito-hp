@@ -32,7 +32,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/media/_template/media.css?v=390c66f2">
+    <link rel="stylesheet" href="/media/_template/media.css?v=dd406872">
 </head>
 
 <body>
@@ -133,7 +133,7 @@ b.addEventListener('click',function(){var o=t.classList.toggle('is-open');b.text
 
 <h2 id="s3">Azure OpenAIの3つの課金の型</h2>
 <p>料金ページが挙げる課金の型は、従量のStandard、処理能力を確保するProvisioned（PTU）、まとめて流すBatchの3つです。これに、急がない処理を安くするFlex（プレビュー）と、応答を速くするPriorityが加わりますが、どれも使えるモデルが限られます。</p>
-<div class="tbl"><table class="stack">
+<p class="tbl-hint">表は横にスクロールできます →</p><div class="tbl tbl--wide"><table class="stack wide">
 <thead>
 <tr>
 <th>課金の型</th>
@@ -184,7 +184,7 @@ b.addEventListener('click',function(){var o=t.classList.toggle('is-open');b.text
 
 <h2 id="s4">GPT-6系のモデル別の料金</h2>
 <p>2026年11月2日にMicrosoftの小売価格のAPIで、東日本のリージョン・日本円の条件で取った単価です。料金ページの表は読み込み後に金額を入れる作りのため、同じ元データを直接引きました。料金ページの表示は小数点2桁のため、Terraの入力は158.24円と1銭ずれます。Microsoftの円表示は米ドルの単価を前月末のロンドン市場の為替で換算したもので、今月は1ドル158.23円。<strong>表の単価は税抜きで、Azureの請求書では小計に請求先の国の税が加わります。</strong> 日本の請求元は日本マイクロソフトなので、稟議の金額は消費税を足して出してください。円の換算は月ごとに変わり、前の世代のモデルで出した見積もりは今の表と合わないため、稟議には取り直した単価を使ってください。</p>
-<div class="tbl"><table class="stack">
+<p class="tbl-hint">表は横にスクロールできます →</p><div class="tbl tbl--wide"><table class="stack wide">
 <thead>
 <tr>
 <th>モデル（グローバル標準）</th>
@@ -271,7 +271,7 @@ b.addEventListener('click',function(){var o=t.classList.toggle('is-open');b.text
 </tbody>
 </table></div>
 <p>この前提で月の入力は500回×20日×3,000で3,000万トークン、出力は600万トークンになり、これに単価を掛けた額が月額です。金額はすべて税抜きです。</p>
-<div class="tbl"><table class="stack">
+<p class="tbl-hint">表は横にスクロールできます →</p><div class="tbl tbl--wide"><table class="stack wide">
 <thead>
 <tr>
 <th>モデル</th>
@@ -314,7 +314,7 @@ b.addEventListener('click',function(){var o=t.classList.toggle('is-open');b.text
 <p><strong>PTUと比べると、どちらの規模でも従量のほうが安くなります。</strong> グローバルの15PTUを時間課金で1か月（730時間）動かすと約173万円、月の予約でも約62万円です。PTUは応答の速さを揃えたい大量の本番で、従量の代金がこの金額に近づいてから検討する型です。</p>
 <h2 id="s6">OpenAIのAPIやChatGPTとの比べ方</h2>
 <p>同じOpenAIのモデルを会社で使う手段は3つに分かれます。2026年11月2日のOpenAIのAPIの料金ページでは、GPT-6.1 Terraが入力1ドル・出力5ドル、GPT-6 Astraが10ドル・50ドルで、Azureのグローバル標準と同じ単価でした。</p>
-<div class="tbl"><table class="stack">
+<p class="tbl-hint">表は横にスクロールできます →</p><div class="tbl tbl--wide"><table class="stack wide">
 <thead>
 <tr>
 <th>比べる点</th>

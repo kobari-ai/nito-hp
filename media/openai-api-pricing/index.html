@@ -32,7 +32,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/media/_template/media.css?v=390c66f2">
+    <link rel="stylesheet" href="/media/_template/media.css?v=dd406872">
 </head>
 
 <body>
@@ -119,7 +119,7 @@ b.addEventListener('click',function(){var o=t.classList.toggle('is-open');b.text
 <p>Responses APIやChat Completions APIなど、呼び出すAPIの種類ごとの別料金はありません。どのAPIで呼んでも、選んだモデルの入力と出力の単価で数えられます。</p>
 <h2 id="s2">ChatGPTの料金プランとの違い</h2>
 <p>よく混同されるのが、社員が画面で使うChatGPTの月額とAPIの料金です。</p>
-<div class="tbl"><table class="stack">
+<p class="tbl-hint">表は横にスクロールできます →</p><div class="tbl tbl--wide"><table class="stack wide">
 <thead>
 <tr>
 <th>比べる点</th>
@@ -174,7 +174,7 @@ b.addEventListener('click',function(){var o=t.classList.toggle('is-open');b.text
 
 <h2 id="s3">モデル別のOpenAI API料金</h2>
 <p>OpenAIの料金ページの、通常の処理（Standard）の単価です。金額は100万トークンあたりの米ドルで、入力が27万2,000トークン以下の要求の値です。</p>
-<div class="tbl"><table class="stack">
+<p class="tbl-hint">表は横にスクロールできます →</p><div class="tbl tbl--wide"><table class="stack wide">
 <thead>
 <tr>
 <th>モデル</th>
@@ -238,7 +238,7 @@ b.addEventListener('click',function(){var o=t.classList.toggle('is-open');b.text
 <p>文字起こしのgpt-transcribeは1分0.0045ドル、画像を作るgpt-image-2.5は画像の入力8ドル・出力30ドルです。電話の自動応答のように音声を扱う仕組みは、テキストだけの仕組みより1件あたりの単価が1桁上がる点に注意が要ります。</p>
 <h2 id="s4">処理の速さで変わる課金の型</h2>
 <p>同じモデルでも、答えを返す速さの段階で単価が変わります。リクエストの<code>service_tier</code>の指定で選び、指定しなければStandardです。</p>
-<div class="tbl"><table class="stack">
+<p class="tbl-hint">表は横にスクロールできます →</p><div class="tbl tbl--wide"><table class="stack wide">
 <thead>
 <tr>
 <th>段階</th>
@@ -358,7 +358,7 @@ b.addEventListener('click',function(){var o=t.classList.toggle('is-open');b.text
 </tbody>
 </table></div>
 <p>この前提で月の入力は300件×20日×4,000で2,400万トークン、出力は300万トークンです。式は「月の入力トークン÷100万×入力の単価＋月の出力トークン÷100万×出力の単価」で、キャッシュの書き込みと読み取りは数えず、入力はすべて通常の単価で数えています。円は三菱UFJ銀行の2026年11月2日の公表仲値（1ドル157.80円）で換算し、消費税10%を足した額も並べました。</p>
-<div class="tbl"><table class="stack">
+<p class="tbl-hint">表は横にスクロールできます →</p><div class="tbl tbl--wide"><table class="stack wide">
 <thead>
 <tr>
 <th>モデル</th>
