@@ -1297,11 +1297,21 @@ def main():
     def bust(html_text: str) -> str:
         return html_text.replace('/media/_template/media.css"', f'/media/_template/media.css?v={css_ver}"')
 
-    for p in posts:
+    # noindex: true の記事（2026-12-04 希一さん。表示がずっとほぼ0の記事を検索から外す）:
+    # ページは残して robots noindex を付け、一覧・トップ・sitemap・ほかの記事の関連記事には載せない。
+    # 本文中のリンクは残るので follow にする。戻すときは front matter の1行を消すだけ
+    hidden = {p["slug"] for p in posts if p["meta"].get("noindex", "").lower() == "true"}
+    all_posts = posts
+    posts = [p for p in all_posts if p["slug"] not in hidden]
+
+    for p in all_posts:
         out_dir = ROOT / p["slug"]
         out_dir.mkdir(exist_ok=True)
-        (out_dir / "index.html").write_text(bust(build_article(p, posts, article_tpl)), encoding="utf-8")
-        print(f"✔ media/{p['slug']}/index.html")
+        page = bust(build_article(p, posts if p["slug"] not in hidden else all_posts, article_tpl))
+        if p["slug"] in hidden:
+            page = page.replace('<meta name="viewport"', '<meta name="robots" content="noindex, follow">\n    <meta name="viewport"', 1)
+        (out_dir / "index.html").write_text(page, encoding="utf-8")
+        print(f"✔ media/{p['slug']}/index.html" + ("（noindex）" if p["slug"] in hidden else ""))
 
     (ROOT / "index.html").write_text(bust(build_list(posts, list_tpl)), encoding="utf-8")
     print("✔ media/index.html （一覧）")
@@ -1316,14 +1326,14 @@ def main():
     generate_sitemap(posts)
 
     # mdが削除された記事のディレクトリを掃除（非公開化に対応）
-    keep = {p["slug"] for p in posts} | {s for s, _ in redirects} | {"_template", "posts", "images"}
+    keep = {p["slug"] for p in all_posts} | {s for s, _ in redirects} | {"_template", "posts", "images"}
     for d in ROOT.iterdir():
         if d.is_dir() and d.name not in keep and (d / "index.html").exists():
             import shutil
             shutil.rmtree(d)
             print(f"✘ media/{d.name}/ を削除（対応するmdなし）")
 
-    print(f"\n完了: {len(posts)}記事")
+    print(f"\n完了: {len(posts)}記事（noindex {len(hidden)}本は別）")
 
     if errors:
         sys.exit(1)

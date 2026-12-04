@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 採用のAI検索対策。候補者が来る前に消える「サイレント辞退」を防ぐ
 date: 2026-07-16
 category: AI検索対策

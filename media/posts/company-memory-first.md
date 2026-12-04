@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: AIエージェントを作る前に会社の記憶を作った話
 date: 2026-09-15
 category: AIエージェント

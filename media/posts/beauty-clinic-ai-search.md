@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 美容クリニックのAI検索対策。盛らずに「中立情報」で選ばれる
 date: 2026-07-16
 category: AI検索対策

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: スタートアップのためのAI検索対策｜少人数マーケでも成果を出す進め方
 date: 2026-07-07
 category: AI検索対策

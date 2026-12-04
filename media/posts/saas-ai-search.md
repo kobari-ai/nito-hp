@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: SaaS企業のためのAI検索対策｜独自機能をAIにどう伝えるか
 date: 2026-07-07
 category: AI検索対策
