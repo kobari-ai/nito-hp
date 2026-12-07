@@ -121,7 +121,7 @@ desc: 名古屋の各社の見積もりを並べる前に、費用の内訳と�
 
 :::linkcard
 url: /media/aio-taisaku-companies/
-title: AIO対策会社20選の支援範囲と費用
+title: AIO対策会社21選の支援範囲と費用
 desc: 東海以外の会社も含めて比較したい場合の一覧です。
 :::
 

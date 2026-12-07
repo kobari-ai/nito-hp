@@ -1,27 +1,28 @@
 ---
-title: 【2026年11月】AIO対策会社・サービスおすすめ20選｜比較表と費用・選び方
+title: 【2026年12月】AIO対策会社・サービスおすすめ21選｜比較表と費用・選び方
 date: 2026-11-14
+modified: 2026-12-07
 category: AI検索対策
-description: AIO対策の会社・サービスおすすめ20選を比較表で紹介。診断だけか、記事の制作やサイトへの実装まで頼めるかの支援範囲で分け、費用の目安と失敗しない選び方、SEO・LLMOとの違いもまとめました。
+description: AIO対策の会社・サービスおすすめ21選を比較表で紹介。診断だけか、記事の制作やサイトへの実装まで頼めるかの支援範囲で分け、費用の目安と失敗しない選び方、SEO・LLMOとの違いもまとめました。
 keyword: aio対策 会社
 cover_tag: 支援会社の比較
-cover_headline: AIO対策会社20選
+cover_headline: AIO対策会社21選
 cover_sub: 支援範囲で選ぶ依頼先
 ---
 
 AIO対策の会社は診断のみを依頼するのか、記事の制作やサイトへの実装まで依頼するのかで選ぶのが確実です。**社内に執筆や更新の担当者がいなければ実装まで請け負う会社、担当者がいれば方針の策定と計測に強い会社、まず現状の数値を把握したいなら計測ツールが向いています。**
 
-AIO対策を支援する株式会社nitoが書いている記事のため、1番目に自社を掲載し、残りの19社は各社の公式サイトで確認した情報をもとに比較しました。
+AIO対策を支援する株式会社nitoが書いている記事のため、1番目に自社を掲載し、残りの20社は各社の公式サイトで確認した情報をもとに比較しました。
 
 :::takeaways
 - AIO対策の会社は**記事の制作や実装まで・方針と提案まで・計測ツール**の3つに分かれる
 - 比較する観点は**記事の制作や実装まで依頼できるか・計測の条件・問い合わせや購入まで計測するか**の3つ
-- 公開されている料金は計測ツールが月5万円前後から、伴走型のコンサルティングが月20万円前後から。**6ヶ月の総額**で比較する
+- 公開されている料金は計測ツールが月5万円前後から、伴走型のコンサルティングが月20万円前後から（社内で進める前提なら月5.5万円から）。**6ヶ月の総額**で比較する
 :::
 
-## AIO対策会社おすすめ20選の比較表
+## AIO対策会社おすすめ21選の比較表
 
-掲載の順序は記事の制作や実装まで請け負う会社、方針と提案が中心の会社、計測ツールを軸にする会社の順です。料金は公式サイトに掲載された表記のみを記載し、記載がないものは「公式に記載なし」としています。
+掲載の順序は記事の制作や実装まで請け負う会社、方針と提案が中心の会社、計測ツールを軸にする会社の順で、2026年12月に追加した1社は末尾に載せています。料金は公式サイトに掲載された表記のみを記載し、記載がないものは「公式に記載なし」としています。
 
 <!-- table:even -->
 | 会社 | 依頼できる範囲 | 特徴 | 料金（公式の表記） |
@@ -46,12 +47,13 @@ AIO対策を支援する株式会社nitoが書いている記事のため、1番
 | 株式会社メディアリーチ | 計測・施策の提示・レビュー（実行代行は追加オプション） | 自社開発ツールDolphinX AIOで日次計測 | 見積もり（DolphinX AIOの導入が前提）。同社の比較記事に診断30万円〜・月30万円の記載 |
 | 株式会社アドカル | 単発の診断と改善の提案 | 1回の診断から開始可能。GA4のAI流入と問い合わせの変化も定点観測 | 診断20万円、継続の支援月20万円〜 |
 | 株式会社Faber Company | 計測ツールが中心（コンサルティングも別に提供） | AI検索からの流入と問い合わせや購入（CV）も確認可能 | ミエルカGEO月4万9,800円（税抜）〜、初期費用別 |
+| AtoZ Design | 現状分析・設計からサイト制作・内製化支援まで | 業種に合わせてページを設計し、AI検索の質問に答えるサイトを制作。内製化まで支援 | 初期分析・設計11万円、月5.5万円〜（6か月〜、税込） |
 
 公開されている金額はいずれも最小構成の料金です。比較する際は対象のAI・質問の数・制作の本数を統一して見積もりを依頼してください。
 
 ### この記事の選定基準
 
-前提の条件はAIO・LLMO・AI検索対策を独立したサービスとして公式サイトで案内していることです。この条件を満たす会社のうち、主要なAIへの「AIO対策の会社でおすすめを教えて」という質問の回答に繰り返し登場した会社と、他社の比較記事で取り上げられる頻度が高い会社から、nito以外の19社を選定しています。料金と実績の確認日は2026年11月14日〜20日です。
+前提の条件はAIO・LLMO・AI検索対策を独立したサービスとして公式サイトで案内していることです。この条件を満たす会社のうち、主要なAIへの「AIO対策の会社でおすすめを教えて」という質問の回答に繰り返し登場した会社と、他社の比較記事で取り上げられる頻度が高い会社から、nito以外の19社を選定しています。料金と実績の確認日は2026年11月14日〜20日です。同じ前提の条件を満たすAtoZ Designを2026年12月に追加し、12月7日に公式サイトで確認しました。
 
 ## 自社に合うAIO対策会社はどのタイプ？
 
@@ -62,7 +64,7 @@ AIO対策を支援する株式会社nitoが書いている記事のため、1番
 | 自社の状況 | 合うタイプ | この記事の会社の例 |
 |---|---|---|
 | 社内に記事の執筆者がいない | 記事の制作と運用まで請け負う会社 | nito・メディアグロース |
-| サイトの更新担当者もいない | サイトへの実装まで請け負う会社 | ニュートラルワークス・TechSuite・ジオコード・デジタルアイデンティティ・クーミル |
+| サイトの更新担当者もいない | サイトへの実装まで請け負う会社 | ニュートラルワークス・TechSuite・ジオコード・デジタルアイデンティティ・クーミル・AtoZ Design（ホームページの作り直しと合わせる場合） |
 | SEOをすでに外部に依頼しており、AIでの表示も同じ会社に任せたい | SEOとセットで対応する会社 | ナイル・ジオコード・メディアグロース |
 | 制作の体制はあり、方針と優先順位を外部から取り入れたい | 方針と提案が中心の会社 | LANY・Speee・Hakuhodo DY ONE・メディアリーチ |
 | まず1回、現状の表示と課題を把握したい | 単発の診断に対応する会社 | クーミル（15万円〜）・アドカル（20万円）・QUEUE（無料）・シード（無料のレポート） |
@@ -70,7 +72,7 @@ AIO対策を支援する株式会社nitoが書いている記事のため、1番
 
 **方針と提案が中心の会社に依頼する場合は、実行支援のオプションまで含めて見積もりを依頼してください。** レポートを受け取っても、ページを制作する担当者がいなければAIの回答は変わりません。
 
-## AIO対策会社20社の特徴
+## AIO対策会社21社の特徴
 
 ### 1. 株式会社nito
 
@@ -201,11 +203,17 @@ Speeeが担うのは修正方針の策定と構造化データの実装要件の
 
 ツールの画面ではChatGPTやGeminiなどで自社がどう表示されているかと、AI検索経由の流入・問い合わせ・購入（CV）をサービスごとに確認します。母体のミエルカSEOは1,900社以上に導入されており、GEO対策のコンサルティングは別契約のサービスです。**月数万円の予算で自社の表示状況を数値化したい会社**の候補です。
 
+### 21. AtoZ Design
+
+**AtoZ Design**: 岡山のホームページ制作事務所で、全国の中小企業や店舗を対象に、LLMO・AIO対策を前提にしたホームページの制作・リニューアルと、AI検索に向けたコンサルティングを行っています。業種や強み、誰に向けたサービスかを掘り下げてどのページに何を載せるかを決める設計から始め、見出しを質問・本文をその答えにする形でページを整えます。
+
+料金は公式サイトに税込で掲載されており、初期分析・設計が11万円（初回のみ）、社内で施策を進められるようにする内製化コンサルティングが月5.5万円（6か月〜）、オフサイトの提案まで含むフルコンサルティングが月11万円（6か月〜）、新しく作るLLMO対応のホームページ制作が22万円から（5ページ）です。制作を依頼した会社向けには、更新の代行とLLMO・AIO・SEO対策を含む丸投げ運用支援（月3.3万円・年間契約）もあります。GA4でAIからのアクセスと問い合わせの数も確認します。飲食店・美容室・不動産などの取引先のサイトがAIによる概要やAIモードで紹介された例を、確認した時点の結果として公式サイトに載せています。**ホームページの作り直しと合わせてAI検索に対応し、ゆくゆくは社内で運用したい中小企業や店舗**の候補です。
+
 ## 失敗しないAIO対策会社の選び方
 
 AIO対策の会社は成果の定義・計測の条件・作業の担当・他社との役割分担・6ヶ月の総額の5つを契約前に確認すると、選定の失敗を防げます。
 
-- **成果の定義を先に決める。** 問い合わせや購入に直結する質問を特定し、フォームの「何で知ったか」の回答まで集計する会社を選定する。公式サイトでAI経由の流入・問い合わせ・CVの計測を明記しているのは、掲載20社のうちnito・ナイル・LANY・PLAN-B・CINC・Speee・アドカル・メディアグロース・クーミル・ウィルゲート・ニュートラルワークス・Faber Companyの12社
+- **成果の定義を先に決める。** 問い合わせや購入に直結する質問を特定し、フォームの「何で知ったか」の回答まで集計する会社を選定する。公式サイトでAI経由の流入・問い合わせ・CVの計測を明記しているのは、掲載21社のうちnito・ナイル・LANY・PLAN-B・CINC・Speee・アドカル・メディアグロース・クーミル・ウィルゲート・ニュートラルワークス・Faber Company・AtoZ Designの13社
 - **改善率の計測条件を確認する。** どのAIに・どの質問を・何回入力した数値かを説明できない会社では、契約後の報告も検証できない
 - **作業の担当を書面にする。** 記事・既存ページの修正・構造化データの実装を誰が行うかを、見積もりの段階で書面にしてもらう
 - **他社との役割を分ける。** すでに別の会社にSEOやサイトの運用を依頼しているなら、役割を分担できるかを確認する
@@ -230,15 +238,16 @@ desc: 効果測定の指標・質問の設計・GA4での確認方法と、外�
 
 ## AIO対策を会社に依頼する費用の目安は？
 
-公式サイトに金額を掲載している会社では、計測ツールが月5万円前後から、伴走型のコンサルティングが月20万円前後からです。記事の制作やサイトへの実装は、範囲に応じて別途見積もる会社が少なくありません。**依頼する実行の範囲・対象のAIと質問の数・SEOとセットかどうかで金額は変わります。**
+公式サイトに金額を掲載している会社では、計測ツールが月5万円前後から、伴走型のコンサルティングが月20万円前後からです。社内で施策を進める前提の指導やコンサルティングでは、月5.5万円・月11万円の例もあります（AtoZ Design）。記事の制作やサイトへの実装は、範囲に応じて別途見積もる会社が少なくありません。**依頼する実行の範囲・対象のAIと質問の数・SEOとセットかどうかで金額は変わります。**
 
 | 依頼する範囲 | 公式の金額の例 |
 |---|---|
 | 計測ツール | ミエルカGEO 月4万9,800円（税抜）〜、初期費用別（Faber Company） |
 | 単発の診断・調査 | LLMO・AIO診断 15万円〜（クーミル）、LLMO診断 20万円（アドカル）、初期包括調査 40万円〜（TechSuite）、生成AIブランド認識調査 90万円〜（PLAN-B） |
-| 伴走型のコンサルティング | 月20万円〜（メディアグロース・アドカル）、LLMO単体 月30万円〜（ナイル）、月40万円〜（TechSuite）、月45万円〜（ウィルゲート）、月70万円〜（PLAN-B） |
+| 伴走型のコンサルティング | 月11万円・6か月〜（AtoZ Design、税込）、月20万円〜（メディアグロース・アドカル）、LLMO単体 月30万円〜（ナイル）、月40万円〜（TechSuite）、月45万円〜（ウィルゲート）、月70万円〜（PLAN-B） |
 | 調査から実装まで | 30万円（税別）〜・契約6ヶ月〜（ニュートラルワークス）、月30万円〜・3ヶ月〜（バクリ）、月約60万円〜・6ヶ月〜（デジタルアイデンティティ）、実行代行のAIsearchmap BPO 月19万8,000円（税別、CINC） |
 | SEOとセット | 月60万円〜（ナイル） |
+| 社内で進めるための指導 | 初期分析・設計11万円＋月5.5万円（6か月〜）（AtoZ Design、税込） |
 
 最低契約期間がある場合は総額で比較します。月額30万円なら6ヶ月で180万円、60万円なら360万円です。質問の設計・事実や数値の提供・ページの更新といった作業を社内で担えるほど、依頼する範囲を絞って費用を抑えられます。
 
@@ -285,13 +294,13 @@ Googleは公式ガイドで、生成AI向けの最適化もGoogle検索の観点
 
 :::linkcard
 url: /media/aio-taisaku/
-title: AIO対策とは？やり方の5手順と公式の情報・費用・効果の測り方
+title: 【2026年11月】AIO対策とは？やり方の5手順とチェックリスト・費用・効果の計測方法
 desc: AIO対策の定義と、支援会社が進める施策の手順を解説しています。
 :::
 
 :::linkcard
 url: /media/llmo-companies/
-title: LLMO対策の会社おすすめ20選・比較表と費用相場・選び方
+title: LLMO対策の会社おすすめ21選・比較表と費用相場・選び方
 desc: LLMO対策を支援する会社を比較表で並べ、費用の目安と選定の基準を整理しています。
 :::
 
@@ -338,7 +347,7 @@ desc: AI検索対策の会社10社を、依頼できる範囲と費用の観点�
 
 ### AIO対策を会社に依頼すると費用はいくらかかりますか？
 
-公式サイトに金額を掲載している会社では、計測ツールが月5万円前後から、伴走型のコンサルティングが月20万円前後からです。記事の制作や実装は範囲に応じて別途見積もる会社が少なくありません。多くの会社は個別の見積もりで、最低契約期間は3〜6ヶ月が中心となっています。
+公式サイトに金額を掲載している会社では、計測ツールが月5万円前後から、伴走型のコンサルティングが月20万円前後からです。社内で施策を進める前提の指導やコンサルティングでは、月5.5万円・月11万円の例もあります（AtoZ Design）。記事の制作や実装は範囲に応じて別途見積もる会社が少なくありません。多くの会社は個別の見積もりで、最低契約期間は3〜6ヶ月が中心となっています。
 
 ### AIO対策の効果はどれくらいで出ますか？
 
@@ -394,6 +403,7 @@ Google検索に限れば、どちらも必須ではありません。Googleの�
 
 - Google 検索セントラル「[Google 検索の生成 AI 機能向けにウェブサイトを最適化する](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=ja)」（2026年11月14日確認）
 - 各社の公式サイトのサービスページ（2026年11月14日〜20日確認）: [nito AIO対策・LLMO対策のコンサルティングと実行支援](/aio/)・<a href="https://n-works.link/ai-sarch-optimization" rel="nofollow noopener" target="_blank">ニュートラルワークス LLMO対策</a>・<a href="https://ai-search.techsuite.co.jp/" rel="nofollow noopener" target="_blank">AI検索パートナーズ</a>・<a href="https://www.geo-code.co.jp/seo/" rel="nofollow noopener" target="_blank">ジオコード SEO・AIO・LLMO</a>・<a href="https://www.cinc-j.co.jp/service/analytics/geoconsulting/" rel="nofollow noopener" target="_blank">CINC AI検索最適化コンサルティング</a>・<a href="https://www.seohacks.net/service/llmo-consulting/" rel="nofollow noopener" target="_blank">ナイル LLMOコンサルティング</a>・<a href="https://www.bakuri.co.jp/service/ai-countermeasures_llmo-consulting/" rel="nofollow noopener" target="_blank">バクリ AIO対策・LLMOコンサルティング</a>・<a href="https://media-growth.co.jp/llmo-service/" rel="nofollow noopener" target="_blank">メディアグロース LLMO対策</a>・<a href="https://www.plan-b.co.jp/solution/seo/llmo-consulting/" rel="nofollow noopener" target="_blank">PLAN-B LLMOコンサルティング</a>・<a href="https://www.seedinc.jp/aio/" rel="nofollow noopener" target="_blank">シード AIO対策</a>・<a href="https://umoren.ai/" rel="nofollow noopener" target="_blank">umoren.ai</a>・<a href="https://digitalidentity.co.jp/service/seo/aio/" rel="nofollow noopener" target="_blank">デジタルアイデンティティ LLMO/AIO対策</a>・<a href="https://digitalidentity.co.jp/service/forte-ai/llmo-dco/" rel="nofollow noopener" target="_blank">同 LLMO調査サービス</a>・<a href="https://coomil.co.jp/service/aio/" rel="nofollow noopener" target="_blank">クーミル LLMO・AIO対策コンサルティング</a>・<a href="https://www.willgate.co.jp/promonista/servicelist/aio/" rel="nofollow noopener" target="_blank">ウィルゲート AIO・LLMO対策コンサルティング</a>・<a href="https://www.lany.co.jp/service/digitalmarketing/llmo" rel="nofollow noopener" target="_blank">LANY LLMOコンサルティング</a>・<a href="https://webanalytics.speee.jp/aeo/" rel="nofollow noopener" target="_blank">Speee AEOコンサルティング</a>・<a href="https://www.hakuhodody-one.co.jp/service/marketing/full-funnel/owned-media/aio/" rel="nofollow noopener" target="_blank">Hakuhodo DY ONE AIOコンサルティング</a>・<a href="https://mediareach.co.jp/seo-consulting/llmo-service" rel="nofollow noopener" target="_blank">メディアリーチ LLMOコンサルティング</a>・<a href="https://genai.adcal-inc.com/llmo" rel="nofollow noopener" target="_blank">アドカル LLMOコンサルティング</a>・<a href="https://mieru-ca.com/geo/" rel="nofollow noopener" target="_blank">ミエルカGEO</a>
+- AtoZ Designの公式サイト（2026年12月7日確認）: <a href="https://atoz-design.jp/" rel="nofollow noopener" target="_blank">AtoZ Design</a>・<a href="https://atoz-design.jp/service/llmo/" rel="nofollow noopener" target="_blank">AtoZ Design LLMO・AIO対策コンサルティング</a>
 - メディアリーチの診断と月額の料金: <a href="https://mediareach.co.jp/blog/llmo-company" rel="nofollow noopener" target="_blank">LLMO対策会社おすすめ19社比較</a>（メディアリーチ）
 - Speeeの事例の数字: <a href="https://webanalytics.speee.jp/media/article/llmo-consulting-vendor/" rel="nofollow noopener" target="_blank">LLMOコンサル・AIOコンサル おすすめ14選</a>（Speee Marketing Insights）
 - AIの回答の記録: nitoが2026年11月11日〜14日に主要なAIへ「AIO対策の会社でおすすめを教えて」と質問した回答

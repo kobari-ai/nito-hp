@@ -120,7 +120,7 @@ AIの回答に社名が出た回数は、成果に向かう途中の数字にす
 
 :::linkcard
 url: /media/aio-taisaku-companies/
-title: AIO対策会社おすすめ20選・全国の比較表
+title: AIO対策会社おすすめ21選・全国の比較表
 desc: 九州以外の会社も含めた20社の支援範囲と費用をまとめています。
 :::
 

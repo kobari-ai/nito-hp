@@ -40,7 +40,7 @@ desc: 企業が自社で進めるAIO対策の手順を、公式の情報とあ�
 
 :::linkcard
 url: /media/aio-taisaku-companies/
-title: AIO対策会社・サービスおすすめ20選｜比較表と費用・選び方
+title: AIO対策会社・サービスおすすめ21選｜比較表と費用・選び方
 desc: AIO対策の会社20社を比較表で並べ、選定の基準と費用、SEOとの違いを整理しています。
 :::
 
@@ -191,7 +191,7 @@ desc: 依頼する範囲ごとの月額の目安と、見積もりの金額が�
 
 :::linkcard
 url: /media/llmo-companies/
-title: LLMO対策の会社おすすめ20選・比較表と費用相場・選び方
+title: LLMO対策の会社おすすめ21選・比較表と費用相場・選び方
 desc: LLMO対策を支援する20社の特徴と料金を、比較表と選定の基準で整理しています。
 :::
 
