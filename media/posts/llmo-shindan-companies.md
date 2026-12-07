@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 【2026年11月】LLMO診断・AIO診断の無料サービス10選・分かることと選び方
 date: 2026-11-22
 category: AI検索対策
