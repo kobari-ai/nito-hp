@@ -119,7 +119,7 @@ AIの回答に名前が挙がった回数や引用された回数は、成果に
 
 :::linkcard
 url: /media/aio-taisaku-companies/
-title: 全国のAIO対策会社20選・比較表と費用
+title: 全国のAIO対策会社21選・比較表と費用
 desc: 大阪以外の会社も含め、20社の支援範囲と費用を一覧にしています。
 :::
 

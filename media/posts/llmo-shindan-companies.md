@@ -176,7 +176,7 @@ desc: GoogleのAIによる概要に自社が表示・引用されているかを
 
 :::linkcard
 url: /media/llmo-companies/
-title: LLMO対策の会社おすすめ20選・比較表と費用相場・選び方
+title: LLMO対策の会社おすすめ21選・比較表と費用相場・選び方
 desc: 診断のあとに支援の依頼先を、費用と対応範囲で比べた記事です。
 :::
 

@@ -203,7 +203,7 @@ desc: 月額・診断・ツールの料金の内訳と、見積もりで確認�
 
 :::linkcard
 url: /media/aio-taisaku-companies/
-title: AIO対策会社おすすめ20選の比較表
+title: AIO対策会社おすすめ21選の比較表
 desc: 東京以外の会社も含めた20社を、支援範囲と費用で比較しています。
 :::
 
