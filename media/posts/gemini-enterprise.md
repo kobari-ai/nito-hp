@@ -155,7 +155,7 @@ Microsoft側で対になるのはCopilot Studioで、払い方の考え方が違
 | 払い方 | 1人ごとのシート（ほかに従量課金制） | テナントで買うクレジット（1パック月29,985円で25,000） |
 | 社内向けのエージェント | Frontline以外のエディションで作れる（Standardは1日1件、Plusは1日10件まで） | M365 Copilotのライセンスがあれば追加費用なし |
 
-詳細は「[Copilot Studioの料金](/media/copilot-studio/)」に、土台をどちらにするかは「[CopilotとGeminiの違い](/media/copilot-vs-gemini/)」にまとめました。**社員の大半がMicrosoft 365で働いているなら、Gemini Enterpriseは土台の外から足す道具になります。**
+詳細は「[Copilot Studioの料金](/media/copilot-studio/)」に、土台をどちらにするかは「[CopilotとGeminiの違い](/media/copilot-vs-chatgpt/)」にまとめました。**社員の大半がMicrosoft 365で働いているなら、Gemini Enterpriseは土台の外から足す道具になります。**
 
 ## 入れる前に決めること
 
