@@ -193,10 +193,6 @@ Claude in Chromeの管理者ヘルプには権限モードの設定がありま�
 
 ## よくある質問
 
-### Claude in Chromeは無料で使えますか？
-
-無料プランでは使えません。Pro・Max・Ultra・Team・Enterpriseのどれかに入っていれば、追加の料金なしで使えます。
-
 ### Claude in ChromeはEdgeでも使えますか？
 
 ヘルプではGoogle Chrome以外のChromium系のブラウザとスマホは対象外です。Claude Codeからつなぐ場合だけ、EdgeやBraveなどでも動くと説明書に書かれています。

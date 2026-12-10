@@ -156,10 +156,6 @@ Enterpriseだけの最低席数は公式に書かれていません。料金ペ�
 
 使えます。料金ページの比較表で、SAML SSOとドメイン認証はBusinessとEnterpriseの両方にチェックが付いています。Businessで使えないのは、社員の追加と削除を同期するSCIMです。
 
-### Q. ChatGPT BusinessからEnterpriseに移るとデータはどうなりますか？
-
-BusinessのFAQには、既存のワークスペースとそのデータを維持したままEnterpriseにアップグレードできるとあります。手続きは営業に問い合わせて進めます。
-
 ### Q. ChatGPT EnterpriseでAPIは使えますか？
 
 別の契約です。Enterpriseのワークスペースに入っても、APIプラットフォームの組織には自動で入りません。APIはAPIの組織の管理者に追加してもらい、料金も別にかかります。

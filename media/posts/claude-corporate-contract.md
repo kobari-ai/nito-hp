@@ -145,10 +145,6 @@ Enterpriseの今の席は1種類で、ウェブ・デスクトップ・モバイ
 
 Teamは2人から150人まで、セルフサービスのEnterpriseは20席から、営業担当経由のEnterpriseは50席からです。AWS MarketplaceのEnterpriseは20席からです。
 
-### Claudeは請求書払いで契約できますか？
-
-営業担当経由のEnterpriseならできます。AWS MarketplaceのEnterpriseはAWSの請求書で払います。TeamとセルフサービスのEnterpriseは料金ページの比較表で「いいえ」です。
-
 ### Claudeの法人契約は日本円で払えますか？
 
 セルフサービスのEnterpriseは米ドルだけです。営業担当経由は複数の通貨に対応しますが、日本円を選べるかは公式のページに書かれていません。消費税の額は適格請求書に円で表示されます。

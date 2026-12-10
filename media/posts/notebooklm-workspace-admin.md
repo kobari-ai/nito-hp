@@ -162,10 +162,6 @@ Google Cloudのドキュメント「[Gemini Notebook Enterprise とは](https://
 
 使えます。Business StarterからEnterprise Plusまでの多くのエディションにコアサービスとして含まれ、Business Baseなどでは追加サービスの扱いです。今の名前はGemini Notebookです。
 
-### NotebookLMを管理コンソールで有効にするには？
-
-［生成AI］［Gemini Notebook］［サービスのステータス］で［オン（すべてのユーザー）］を選び、［保存］を押します。Geminiの「設定」の管理者権限が要ります。
-
 ### NotebookLMを一部の社員だけに使わせられますか？
 
 できます。左側で組織部門を選んでオンにするか、部署をまたぐならアクセスグループを使います。会社全体はオフのままでも構いません。
@@ -178,17 +174,9 @@ Google Cloudのドキュメント「[Gemini Notebook Enterprise とは](https://
 
 フィードバックを送らない限り学習には使われません。Business Starter以上のコアサービスでは、人のレビュアーが内容を見ることもないとヘルプに書かれています。
 
-### 管理者はNotebookLMの利用状況を確認できますか？
-
-2026年9月3日から順次、［レポート］［監査と調査］［Gemini Notebookのログイベント］で操作の記録を検索できるようになりました。監査と調査の管理者権限が要ります。
-
 ### WorkspaceのNotebookLMの上限は？
 
 Business Starterはノートブック100件・1冊にソース50件・チャット1日50回です。Business StandardとBusiness Plusは500件・300件・1日500回に増えます。
-
-### NotebookLM Enterpriseとの違いは？
-
-WorkspaceのGemini Notebookは管理コンソールで管理し、EnterpriseはGoogle Cloudのプロジェクトで管理します。Enterpriseは外部のIdPでのログインやWord・Excelのファイルのソースにも対応しています。
 
 ## 出典
 

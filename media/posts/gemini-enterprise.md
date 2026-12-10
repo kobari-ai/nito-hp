@@ -171,25 +171,13 @@ Workspaceの組織では、管理コンソールの［生成 AI］［Gemini Ente
 
 ## よくある質問
 
-### Gemini Enterpriseの料金はいくらですか？
-
-Businessエディションのページは、1シートあたり月額21ドルからと表示しています（2026年10月26日）。Standard・Plusの金額は公式の公開ページに無く、Google Cloudコンソールから買うか、営業担当者に問い合わせて確かめます。
-
 ### Gemini Enterpriseは無料で試せますか？
 
 BusinessとPlusに30日間の無料の試用があり、Businessは仕事用のメールアドレスで始められます。
 
-### Gemini Enterpriseは別契約ですか？
-
-別の契約です。Workspaceの管理者ヘルプは、Google Workspaceのサブスクリプションに含まれず、ライセンスを買う必要があると書いています。
-
 ### Gemini EnterpriseとGeminiの違いは？
 
 WorkspaceのプランについてくるGeminiはGmailやドキュメントの中で働き、プランの料金に込みです。Gemini Enterpriseは別の契約で、Microsoft 365やSalesforceなどWorkspaceの外のデータも横断し、作ったエージェントを配って管理します。
-
-### Gemini EnterpriseはM365とつながる？
-
-つなげます。OneDrive・Outlook・SharePoint・TeamsのコネクタがBusinessにもStandard・Plusにもあり、データの取り込みの方式ならMicrosoft Entra IDとの連携の設定が前提です。
 
 ### Gemini Enterpriseは学習に使われますか？
 

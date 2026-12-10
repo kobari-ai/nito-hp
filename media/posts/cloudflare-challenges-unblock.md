@@ -169,10 +169,6 @@ Cloudflareが、アクセスが人かボットかを確かめる仕組みの総�
 
 Cloudflareの確認（Challenges）を指す書き方と見られます。この表記そのものを説明した公式の資料は見当たりません。Cloudflareのドキュメントはこの確認を「Challenges」と呼び、確認画面・Turnstile・JavaScript Detectionsをまとめてそう説明しています。ChatGPTで「challenges.cloudflare.comのブロックを解除してください」と出るのもこの確認なので、原因と対処は上の各節と同じです。
 
-### Cloudflareの障害はどこで確認できますか？
-
-[Cloudflareのステータスページ](https://www.cloudflarestatus.com/)で、進行中の障害と過去の障害を見られます。ChatGPTは[OpenAIのステータスページ](https://status.openai.com/)、Claudeは[Claudeのステータスページ](https://status.claude.com/)も合わせて確認してください。
-
 ## 出典
 
 - Cloudflare Docs「[Challenge solve issues](https://developers.cloudflare.com/cloudflare-challenges/troubleshooting/challenge-solve-issues/)」（2026年9月8日更新、2026年9月27日取得）
