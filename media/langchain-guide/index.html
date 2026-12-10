@@ -28,7 +28,7 @@
     <link rel="icon" href="/favicon.png">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "【2026年11月】LangChainとは？できること・LangGraphとの違い・料金と使い方", "description": "LangChainとは何かを公式ドキュメントで解説。RAGやAIエージェントなどできること、LangGraph・LangSmithとの違い、無料の範囲と費用がかかる所、データの保存先、Difyとの使い分けまで。", "datePublished": "2026-11-13", "dateModified": "2026-11-13", "author": {"@type": "Person", "name": "岡村 希一", "jobTitle": "nito代表", "description": "サイバーエージェントで広告の新規事業開発、株式会社刀の選抜型マーケティングプログラムを経て nito を設立。累計300本以上のWeb記事の企画・執筆・効果測定を担当し、AI検索対策では、AI経由のコンバージョンを5ヶ月で約6.7倍にした実績を持つ。自社の運営にAIエージェントを組み込んでおり、その仕組みを他社に移植するAIエージェント構築支援も行う。", "worksFor": {"@type": "Organization", "@id": "https://nito-0210.com/#organization", "name": "株式会社nito", "alternateName": "nito", "url": "https://nito-0210.com/", "logo": {"@type": "ImageObject", "url": "https://nito-0210.com/nito-logo-black.png"}}}, "publisher": {"@type": "Organization", "@id": "https://nito-0210.com/#organization", "name": "株式会社nito", "alternateName": "nito", "url": "https://nito-0210.com/", "logo": {"@type": "ImageObject", "url": "https://nito-0210.com/nito-logo-black.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://nito-0210.com/media/langchain-guide/"}, "articleSection": "AI活用", "inLanguage": "ja", "image": "https://nito-0210.com/media/images/og/langchain-guide.jpg"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://nito-0210.com/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://nito-0210.com/media/"}, {"@type": "ListItem", "position": 3, "name": "【2026年11月】LangChainとは？できること・LangGraphとの違い・料金と使い方"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "LangChainは無料で使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "LangChain・LangGraph・Deep AgentsはMITライセンスのオープンソースで、無料で使えます。費用がかかるのはモデルのAPI代と、使う場合のLangSmithの利用料、アプリを動かすサーバー代です。"}}, {"@type": "Question", "name": "LangChainは商用利用できますか？", "acceptedAnswer": {"@type": "Answer", "text": "できます。MITライセンスなので改変や再配布も認められており、配布するときは著作権とライセンスの表示を残す必要があります。つなぐモデルやツールの各社の利用規約の確認は別に必要です。"}}, {"@type": "Question", "name": "LangChainの読み方は？", "acceptedAnswer": {"@type": "Answer", "text": "「ラングチェーン」と読みます。LangGraphは「ラングラフ」、LangSmithは「ラングスミス」です。"}}, {"@type": "Question", "name": "LangChainとLangGraphはどちらを使いますか？", "acceptedAnswer": {"@type": "Answer", "text": "最初はLangChainのcreate_agentで十分です。人の承認を途中に挟む、決まった手順とAIの判断を混ぜる、数時間かかる処理を止めずに続けるといった細かい制御が必要になったらLangGraphを使います。LangChainはLangGraphの上で動いているため、移っても書き直しは一部で済みます。"}}, {"@type": "Question", "name": "LangChainとMCPは何が違いますか？", "acceptedAnswer": {"@type": "Answer", "text": "MCPはAIと外部のツールをつなぐ規格で、LangChainはそのツールを使ってエージェントの処理を組む部品です。LangChainの「langchain[mcp]」を入れると、MCPサーバーのツールをLangChainのエージェントで使えます。"}}, {"@type": "Question", "name": "LangChainはPython以外でも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "JavaScript/TypeScript版があり、公式のドキュメントもPython版と並べて用意されています。"}}, {"@type": "Question", "name": "LangSmithに送ったデータはAIの学習に使われますか？", "acceptedAnswer": {"@type": "Answer", "text": "使われません。LangSmithは送られた記録・プロンプト・出力をモデルの学習に使わないと料金ページで明言しています。保存先は登録時に選んだ地域で、日本の地域はありません。"}}, {"@type": "Question", "name": "古い記事に出てくるLangServeとは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "LangChainで作った処理をAPIとして公開する仕組みとして、以前の解説に出てきた名前です。2024年11月に公式に非推奨になり、GitHubのリポジトリも更新を止めています。後継はLangGraph Platformで、2025年10月にLangSmith Deployment、今はLangSmith Agent Serverという名前です。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "LangChainは商用利用できますか？", "acceptedAnswer": {"@type": "Answer", "text": "できます。MITライセンスなので改変や再配布も認められており、配布するときは著作権とライセンスの表示を残す必要があります。つなぐモデルやツールの各社の利用規約の確認は別に必要です。"}}, {"@type": "Question", "name": "LangChainの読み方は？", "acceptedAnswer": {"@type": "Answer", "text": "「ラングチェーン」と読みます。LangGraphは「ラングラフ」、LangSmithは「ラングスミス」です。"}}, {"@type": "Question", "name": "LangChainとLangGraphはどちらを使いますか？", "acceptedAnswer": {"@type": "Answer", "text": "最初はLangChainのcreate_agentで十分です。人の承認を途中に挟む、決まった手順とAIの判断を混ぜる、数時間かかる処理を止めずに続けるといった細かい制御が必要になったらLangGraphを使います。LangChainはLangGraphの上で動いているため、移っても書き直しは一部で済みます。"}}, {"@type": "Question", "name": "LangChainとMCPは何が違いますか？", "acceptedAnswer": {"@type": "Answer", "text": "MCPはAIと外部のツールをつなぐ規格で、LangChainはそのツールを使ってエージェントの処理を組む部品です。LangChainの「langchain[mcp]」を入れると、MCPサーバーのツールをLangChainのエージェントで使えます。"}}, {"@type": "Question", "name": "LangChainはPython以外でも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "JavaScript/TypeScript版があり、公式のドキュメントもPython版と並べて用意されています。"}}, {"@type": "Question", "name": "LangSmithに送ったデータはAIの学習に使われますか？", "acceptedAnswer": {"@type": "Answer", "text": "使われません。LangSmithは送られた記録・プロンプト・出力をモデルの学習に使わないと料金ページで明言しています。保存先は登録時に選んだ地域で、日本の地域はありません。"}}, {"@type": "Question", "name": "古い記事に出てくるLangServeとは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "LangChainで作った処理をAPIとして公開する仕組みとして、以前の解説に出てきた名前です。2024年11月に公式に非推奨になり、GitHubのリポジトリも更新を止めています。後継はLangGraph Platformで、2025年10月にLangSmith Deployment、今はLangSmith Agent Serverという名前です。"}}]}</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
@@ -346,21 +346,19 @@ print(result[&quot;messages&quot;][-1].content)
 <li><strong>記録を国外に置けない</strong>なら、LangSmithを使わない構成かEnterpriseの自社設置を前提に見積もる</li>
 </ul>
 <h2 id="s13">よくある質問</h2>
-<h3 id="s13-1">LangChainは無料で使えますか？</h3>
-<p>LangChain・LangGraph・Deep AgentsはMITライセンスのオープンソースで、無料で使えます。費用がかかるのはモデルのAPI代と、使う場合のLangSmithの利用料、アプリを動かすサーバー代です。</p>
-<h3 id="s13-2">LangChainは商用利用できますか？</h3>
+<h3 id="s13-1">LangChainは商用利用できますか？</h3>
 <p>できます。MITライセンスなので改変や再配布も認められており、配布するときは著作権とライセンスの表示を残す必要があります。つなぐモデルやツールの各社の利用規約の確認は別に必要です。</p>
-<h3 id="s13-3">LangChainの読み方は？</h3>
+<h3 id="s13-2">LangChainの読み方は？</h3>
 <p>「ラングチェーン」と読みます。LangGraphは「ラングラフ」、LangSmithは「ラングスミス」です。</p>
-<h3 id="s13-4">LangChainとLangGraphはどちらを使いますか？</h3>
+<h3 id="s13-3">LangChainとLangGraphはどちらを使いますか？</h3>
 <p>最初はLangChainのcreate_agentで十分です。人の承認を途中に挟む、決まった手順とAIの判断を混ぜる、数時間かかる処理を止めずに続けるといった細かい制御が必要になったらLangGraphを使います。LangChainはLangGraphの上で動いているため、移っても書き直しは一部で済みます。</p>
-<h3 id="s13-5">LangChainとMCPは何が違いますか？</h3>
+<h3 id="s13-4">LangChainとMCPは何が違いますか？</h3>
 <p>MCPはAIと外部のツールをつなぐ規格で、LangChainはそのツールを使ってエージェントの処理を組む部品です。LangChainの「langchain[mcp]」を入れると、MCPサーバーのツールをLangChainのエージェントで使えます。</p>
-<h3 id="s13-6">LangChainはPython以外でも使えますか？</h3>
+<h3 id="s13-5">LangChainはPython以外でも使えますか？</h3>
 <p>JavaScript/TypeScript版があり、公式のドキュメントもPython版と並べて用意されています。</p>
-<h3 id="s13-7">LangSmithに送ったデータはAIの学習に使われますか？</h3>
+<h3 id="s13-6">LangSmithに送ったデータはAIの学習に使われますか？</h3>
 <p>使われません。LangSmithは送られた記録・プロンプト・出力をモデルの学習に使わないと料金ページで明言しています。保存先は登録時に選んだ地域で、日本の地域はありません。</p>
-<h3 id="s13-8">古い記事に出てくるLangServeとは何ですか？</h3>
+<h3 id="s13-7">古い記事に出てくるLangServeとは何ですか？</h3>
 <p>LangChainで作った処理をAPIとして公開する仕組みとして、以前の解説に出てきた名前です。2024年11月に公式に非推奨になり、GitHubのリポジトリも更新を止めています。後継はLangGraph Platformで、2025年10月にLangSmith Deployment、今はLangSmith Agent Serverという名前です。</p>
 <h2 id="s14">出典</h2>
 <p>すべて2026年11月13日に確認しました。</p>
