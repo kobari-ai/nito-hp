@@ -1,5 +1,5 @@
 ---
-title: 【2026年10月】スマート機能の設定を両方ともオンにする方法 Gemini連携・スマホ・出ないとき
+title: 【2026年12月】スマート機能の設定を両方ともオンにする方法 Gemini連携・スマホ・出ないとき
 date: 2026-10-09
 modified: 2026-12-10
 category: AI活用
@@ -80,7 +80,7 @@ Gmailのスマート機能のスイッチは3つあり、そのうち案内の�
 4. 右下の［保存］を押す
 5. Geminiの画面に戻り、［もう一度試す］を押すか同じ質問を送る
 
-ボタンもアドレスも使えないときは、Gmailの設定の［全般］タブから同じ画面に進めます。画面までの開き方（パソコンとスマホ）は[GmailのGeminiをオフにする方法](/media/gmail-gemini-off/)の手順と同じで、最後の画面でスイッチをオフでなくオンにします。
+ボタンもアドレスも使えないときは、Gmailの右上の歯車から［すべての設定を表示］を開き、［全般］タブの［Google Workspace のスマート機能］の欄で［Workspace のスマート機能の設定を管理］を押すと同じ画面が出ます。
 
 <figure class="post-figure"><img src="/media/images/gmail-smart-features-on/gso_01_dialog.jpg" alt="Google Workspaceのスマート機能の設定画面。上にGoogle Workspaceのスマート機能のスイッチがあり1の赤枠、下に他のGoogleサービスのスマート機能のスイッチがあり2の赤枠、右下の保存ボタンに3の赤枠" loading="lazy"><figcaption>開いた画面（2026年10月9日、パソコン）。1と2をオンにして3で保存する</figcaption></figure>
 
@@ -90,7 +90,21 @@ Geminiに戻ったあと、続けて「Google Workspace に接続する必要が
 
 ## スマホのGmailアプリでオンにする手順
 
-スマホで操作する場合も、オンにするのはパソコンと同じ2つです。設定の画面までの開き方は前の節で案内した記事と同じで、AndroidはGmailヘルプの手順どおり2つのチェックボックスに、iPhoneは2つのスイッチをオンにしてから［完了］を押します。Geminiをスマホで使うなら、パソコンで変えたあとにGmailアプリでも2つがオンになっているかを確認しておくと確実です。
+スマホで操作する場合も、オンにするのはパソコンと同じ2つです。Gmailアプリの中で次の順に進みます。
+
+Androidの場合
+1. Gmailアプリのメニュー（左上）から［設定］へ進む
+2. Geminiで使っているアカウントを選ぶ
+3. ［全般］の中の［Google Workspace のスマート機能］を押す
+4. 開いた画面に並ぶ2つの項目の両方にチェックを入れる
+
+iPhone・iPadの場合
+1. Gmailアプリのメニュー（左上）から［設定］へ進む
+2. ［データのプライバシー］を押し、［Google Workspace のスマート機能］に進む
+3. 2つのスイッチをオンにする
+4. 画面上部の［完了］で確定する
+
+Geminiをスマホで使うなら、パソコンで変えたあとにGmailアプリでも2つがオンになっているかを確認しておくと確実です。設定を変えたときの通知がアプリに出ない場合は、アプリを最新版に更新するようGmailヘルプで案内されています。
 
 <figure class="post-figure post-figure--sp"><img src="/media/images/gmail-smart-features-on/gso_04_help_android.jpg" alt="GmailヘルプのAndroid版の手順。Gmailアプリを開き、左上のメニューから設定、アカウントを選び、全般でGoogle Workspaceのスマート機能をタップし、Google Workspaceのスマート機能と他のGoogleサービスのスマート機能の横のチェックボックスをタップする。最後の2項目が赤枠" loading="lazy"><figcaption>GmailヘルプのAndroidの手順（2026年10月9日）。赤枠の2つにチェックを入れる</figcaption></figure>
 
@@ -131,7 +145,7 @@ Geminiに戻ったあと、続けて「Google Workspace に接続する必要が
 
 <figure class="post-figure post-figure--sp"><img src="/media/images/gmail-smart-features-on/gso_03_help_reason.jpg" alt="Geminiアプリ ヘルプのGoogle Workspaceアプリを接続できない理由の節。仕事用または学校用のアカウントは管理者がまずアプリ連携を有効にする必要があること。必要な設定がGmailでオフになっている可能性があり、Gmailの設定で他のGoogleサービスのスマート機能をオンにし、Geminiアプリを再読み込みしてもう一度接続する、と書かれた段落が赤枠" loading="lazy"><figcaption>Geminiアプリ ヘルプの「接続できない理由」（2026年10月9日）</figcaption></figure>
 
-**Geminiの［履歴］がオフのままだと、Gmailの設定を全部オンにしてもGoogle Workspaceにはつながりません。**Geminiアプリ ヘルプには、この設定がオフのときGeminiはGoogle Workspaceに接続できないとあります。アプリ連携のヘルプでも、［履歴］がオフだとウェブ版のGeminiとiPhoneのアプリではアプリ連携を使えないとされています。
+**Geminiの［履歴］がオフのままだと、Gmailの設定を全部オンにしてもGoogle Workspaceにはつながりません。**Geminiアプリ ヘルプには、この設定がオフのときGeminiはGoogle Workspaceに接続できないとあります。アプリ連携のヘルプでも、［履歴］がオフだとウェブ版のGeminiとiPhoneのアプリではアプリ連携を使えず、Androidでも使えるのはデバイス アシスト・電話・メッセージ・WhatsAppだけとされています。
 
 [Geminiの［アプリ連携］の画面](https://gemini.google.com/apps)では、Google Workspaceのスイッチ1つでGmail・カレンダー・Keep・ToDo リスト・ドキュメント・ドライブがまとめてつながります。ここがオフなら、オンにして画面の指示に沿って進めてください。
 

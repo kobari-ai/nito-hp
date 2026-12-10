@@ -248,9 +248,9 @@ GoogleのGemini APIなど他社のAPIと比べるときも、単価の表だけ�
 
 新規の利用者に一律で付く無料枠は、OpenAIのヘルプには書かれていません。新しいAPIの組織は前払いで、最低5ドルのクレジットを買って始めます。ChatGPTのProかBusinessを契約していれば、条件を満たすと毎月のAPIクレジットを受け取れます。
 
-### OpenAI APIはChatGPT Plusで使えますか？
+### ChatGPT PlusでOpenAI APIも使えますか？
 
-含まれません。ChatGPTの月額とAPIは別の請求で、Plusの契約者はAPIクレジットの特典の対象でもありません。
+Plusの月額にAPIの利用料は含まれず、APIを使うには別にクレジットを買う必要があります。Plusの契約者はAPIクレジットの特典の対象でもありません。
 
 ## 出典
 
