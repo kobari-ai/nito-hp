@@ -172,10 +172,6 @@ Pro・Pro+・Maxの料金をClaude CodeやCodexと比べたい場合は、[Claud
 
 ## よくある質問
 
-### GitHub Copilotは無料で使えますか？
-
-Freeプランは無料で、コード補完が月2,000件まで使えます。チャットやエージェントモードも決められたクレジットの範囲で使えますが、モデルは自動選択だけです。認証された学生はStudentプラン、認証済みの教師と人気のあるオープンソースの保守者はProを無料で使える場合があります。
-
 ### BusinessとEnterpriseの差は？
 
 Businessは1人月19ドルで1,900クレジット、Enterpriseは1人月39ドルで3,900クレジットが共有のプールに入ります。超過の単価は同じ1クレジット0.01ドルです。EnterpriseにはGitHub Enterprise Cloudの契約が要ります。

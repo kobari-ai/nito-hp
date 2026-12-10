@@ -139,10 +139,6 @@ codex exec -m gpt-6-sol "Review the current changes"
 
 無料プランでも使えますが、入口はデスクトップアプリに限られ、モデルはGPT-6 Lunaの標準速度です。ターミナルのCLI、IDE拡張、クラウドはPlus以上が対象になります。
 
-### Codex CLIはどうやってインストールしますか？
-
-macOSとLinuxでは`curl -fsSL https://chatgpt.com/codex/install.sh | sh`を実行します。npmとHomebrew、Windows向けの手順も公式にあります。更新も同じコマンドです。
-
 ### Codexで使えるモデルはどれですか？
 
 GPT-6 SolとGPT-6 Lunaです。この2つは通常のチャットでは選べず、ChatGPT WorkとCodexの中だけで使えます。GPT-6 Astraを使う場合はCodex CLIの0.153.0以降が必要です。

@@ -205,10 +205,6 @@ nitoのサイト（Cloudflareで配信、robots.txtは`User-agent: *`と`Allow: 
 
 出なくなることはありません。OpenAIの公式ページは、GPTBotとOAI-SearchBotの設定は互いに独立していて、GPTBotを止めたまま検索に出られると書いています。
 
-### Q. Google-ExtendedをブロックするとAIによる概要に出なくなりますか？
-
-出なくなることはありません。Google-Extendedが管理するのはGeminiの学習とGeminiアプリなどの根拠づけで、AIによる概要とAIモードから外す設定はSearch Consoleの検索の生成 AI 設定です。
-
 ### Q. ClaudeBotをブロックするとClaudeの検索に出なくなりますか？
 
 ClaudeBotは学習用で、Claudeの検索に使うのはClaude-SearchBotです。Anthropicのヘルプは、ClaudeBotを止めたときの影響を学習データから除くことだけで説明していて、検索への影響には触れていません。

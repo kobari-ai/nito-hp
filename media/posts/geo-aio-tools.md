@@ -158,14 +158,6 @@ Googleは[第三者のSEOツールについてのガイダンス](https://develo
 
 ## よくある質問
 
-### Q. 無料で使えるGEO対策ツールはありますか？
-
-AIsearchmapのフリープランは0円で、ChatGPTを対象に25問まで測れます。GoogleのAIによる概要とAIモードの表示回数はSearch Consoleの生成AIパフォーマンスレポート、CopilotでのAI引用はBing Webmaster ToolsのAIパフォーマンスで、どちらも無料で見られます。
-
-### Q. ミエルカGEOの料金はいくらですか？
-
-単一サイトプランが月49,800円（税抜、税込54,780円）、複数サイトプランが月99,800円（税抜）で、どちらも別に初期費用がかかります。
-
 ### Q. SemrushやAhrefsを契約していれば別のツールは要りませんか？
 
 SemrushのAI Visibility Toolkitは月99ドルの別料金で、無料トライアルはありません。AhrefsはBrand Radar AIが月30,600円からの別料金で、Lite〜Advancedのプランに含まれる自分の質問は5〜20問です。すでに契約しているなら、含まれる質問の数で足りるかを先に確かめます。

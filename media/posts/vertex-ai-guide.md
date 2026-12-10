@@ -231,10 +231,6 @@ Geminiはモデルとアプリの名前で、Vertex AI（今のAgent Platform）
 
 事前の許可がなければ学習には使われません。ただしログが一定期間残る機能があります。
 
-### Vertex AI Searchは今どこにありますか？
-
-2026年4月からAgent Searchと呼ばれ、Agent Platformの部品の1つです。
-
 ## 出典
 
 - Google Cloud ブログ「[Introducing Gemini Enterprise Agent Platform, powering the next wave of agents](https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-agent-platform)」（2026年4月22日（米国時間）公開、2026年11月9日取得）

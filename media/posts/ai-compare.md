@@ -74,9 +74,6 @@ ChatGPTで上限に当たったときのリセットの見方は[ChatGPTの上�
 ### Claudeの無料版で画像は作れますか？
 写真やイラストは作れません。グラフや図表のような、コードで描けるものは作れます。画像を作るなら、ChatGPT・Gemini・AIモードのどれかを使います。
 
-### いちばん安い有料プランはどれですか？
-Gemini（AIモードと共通）の{{data:paid.entry.gemini}}です。ChatGPTは{{data:paid.entry.chatgpt}}、Claudeは{{data:paid.entry.claude}}です。
-
 ### このページの値はいつ確かめたものですか？
 ページの上の帯に、AIごとの確認日を出しています。Gemini・AIモード・Claudeの公式ページは毎朝確かめ、Claudeの日本の画面の金額とChatGPTは人がブラウザで確かめています。値が変わった日は公式の変更履歴の節に残しています。
 

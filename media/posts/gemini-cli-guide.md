@@ -86,10 +86,6 @@ AI検索に古い答えが残り続ける例としても、この移行は分か
 
 Gemini CLIの側に無料で使う道は案内されていません。無料で使いたい場合の移行先はAntigravity CLIです。
 
-### Gemini CLIはもう使えないのですか？
-
-契約によります。Gemini Code AssistのStandardまたはEnterpriseライセンス、Google Cloud経由のGemini Code Assist for GitHub、有料のGeminiおよびGemini Enterprise Agent PlatformのAPIキーであれば、そのまま使えます。
-
 ### Antigravity CLIとは何ですか？
 
 Google Antigravityというエージェント中心の開発プラットフォームに含まれる、新しいターミナル向けのツールです。Goで書かれていて、複数のエージェントを背後で動かす非同期の作業に対応しています。デスクトップアプリのAntigravity 2.0と同じ土台を共有します。Antigravity全体の料金や企業向けの条件は[Google Antigravityとは？料金・使い方・日本語化と企業向けの条件](/media/google-antigravity/)にまとめています。
@@ -105,10 +101,6 @@ Agent Skills、Hooks、Subagents、Extensionsは引き継がれました。Exten
 ### Gemini CLIの開発は終わったのですか？
 
 続いています。安定版が毎週火曜、ナイトリー版が毎日公開される体制で、直近のリリースは2026年9月15日のv0.60.0です。
-
-### GitHubでの自動レビューはどうなりますか？
-
-Gemini Code Assist for GitHubは、2026年6月18日からGitHubの組織への新規インストールができなくなり、その後数週間でリクエストの処理も止まると発表されています。Google Cloud経由で使っている組織は対象外です。
 
 ## 出典
 

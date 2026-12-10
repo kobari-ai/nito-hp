@@ -221,10 +221,6 @@ Azure OpenAIは、Foundryの中でOpenAIのモデルを使う部分です。Foun
 
 使えます。AnthropicのClaudeはFoundryのモデルカタログにあり、使用量の請求もAzure経由です。ただしAzureの前払いクレジットはMarketplace経由のモデルには使えないとLearnに書かれています。契約の経路の違いは[Claudeの法人契約](/media/claude-corporate-contract/)にまとめました。
 
-### FoundryのエージェントはTeamsで使えますか？
-
-使えます。発行したエージェントをTeamsやMicrosoft 365 Copilotに公開する機能は一般提供されています。Copilot Studioのエージェントから呼び出す接続はプレビューです。
-
 ### Foundryのデータは学習に使われますか？
 
 Azure OpenAIを含むAzureが販売するモデルでは、プロンプトと出力は許可なくモデルの学習に使われず、OpenAIにも渡されません。パートナーのモデルは各モデルの条件を確認する必要があります。

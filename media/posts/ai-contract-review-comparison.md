@@ -221,10 +221,6 @@ desc: ノーコード・既製の基盤・コードの3通りでAIエージェ�
 
 ## よくある質問
 
-### LeCHECKはまだ使えますか？
-
-LeCHECKのAI契約書レビューは、Lisse法務AI Coworkの「契約書レビュー」機能に移りました。公式のよくある質問ではLeCHECKは引き続き利用できると案内されています。
-
 ### LegalForceとLegalOnは同じ製品ですか？
 
 LegalOnはAI契約審査のLegalForceを提供していたLegalOn Technologiesの今のサービスです。契約書のレビューに加えて、案件の管理や契約の管理、電子署名などをモジュールで選べます。
