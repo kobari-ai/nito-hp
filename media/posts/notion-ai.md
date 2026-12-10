@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 【2026年11月】Notion AIとは？できること・料金・無料の範囲と会社で入れる前に決めること
 date: 2026-11-11
 category: AI活用

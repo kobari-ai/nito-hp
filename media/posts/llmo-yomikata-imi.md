@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: LLMOの読み方・意味とは。SEOとの違いを一次データより先に確認
 date: 2026-09-12
 category: AI検索対策

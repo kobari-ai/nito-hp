@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 【2026年10月】n8nの料金を解説｜プランの選び方・実行回数・セルフホスト
 date: 2026-10-30
 category: AI活用

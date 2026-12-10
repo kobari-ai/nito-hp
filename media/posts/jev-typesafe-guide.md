@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 【2026年9月】Jev（TypeSafe AI）とは？文章を書かないAIの仕組み・料金・使い方・苦手なこと
 date: 2026-09-19
 category: AI検索対策
