@@ -16,12 +16,12 @@ cta_text: どれを選んでも、ライセンスを配っただけでは毎日�
 
 会社に入れるAIは社員が今どの土台で働いているかでほぼ決まり、**Microsoft 365ならCopilot、Google WorkspaceならGemini、どちらにも縛られずに使うならChatGPT Businessが最初の候補です。**
 
-この記事は会社でAIを入れる担当者に向けて、3つの料金・データの扱い・管理の違いを公式の資料で並べます。GoogleとOpenAIの金額は2026年12月10日、Microsoftの金額は2026年10月24日に確認した表示です。
+この記事は会社でAIを入れる担当者に向けて、3つの料金・データの扱い・管理の違いを公式の資料で並べます。金額は2026年12月10日に確認した表示で、Microsoftの月払いだけ2026年10月24日の表示です。
 
 :::takeaways
 - **土台がMicrosoft 365ならCopilot、Google WorkspaceならGeminiが一番手間が少ない**。WorkspaceはBusiness StandardからドキュメントやMeetのGeminiまで月額に含まれ、Microsoft 365はCopilot Chatだけが追加費用なし
 - **50人に配ると、Copilot Businessは月157,400円、ChatGPT Businessは月152,500円の上乗せ**（年払いの定価・税の前）。Business Standard以上のWorkspaceならGeminiの上乗せは0円
-- **データを日本に置く約束があるのはCopilotとChatGPT Enterprise**。Workspaceのデータ リージョンは米国・EU・指定なしの3つで、ChatGPT Businessは対象外
+- **データを日本に置けると公式に書かれているのはCopilotと、新たに導入するChatGPT Enterprise**。Workspaceのデータ リージョンは米国・EU・指定なしの3つで、ChatGPT Businessは日本を選べるかの記載なし
 :::
 
 ## CopilotとChatGPT・Geminiの契約の違い
@@ -30,11 +30,11 @@ cta_text: どれを選んでも、ライセンスを配っただけでは毎日�
 
 | 項目 | Microsoft 365 Copilot | ChatGPT Business・Enterprise | WorkspaceのGemini |
 |---|---|---|---|
-| 契約の形 | Microsoft 365に追加する（Copilot Chatは追加費用なし） | 単独で契約する | Workspaceのプランの月額に含まれる |
-| 規模ごとの種類 | 300人まではCopilot Business、それより多い会社は法人向け | Businessは自分で申し込み、Enterpriseは営業経由 | Business Starter・Standard・Plusは300人まで、Enterpriseは上限なし |
+| 契約の形 | Microsoft 365に追加する（2026年12月からは単独でも購入可。Copilot Chatは追加費用なし） | 単独で契約する | Workspaceのプランの月額に含まれる |
+| 規模ごとの種類 | 300人未満はCopilot Business、それ以上の会社は法人向け | Businessは自分で申し込み、Enterpriseは営業経由 | Business Starter・Standard・Plusは300人まで、Enterpriseは上限なし |
 | 主に使う画面 | Word・Excel・Outlook・Teamsの中とCopilotアプリ | ChatGPTの画面 | Gmail・ドキュメント・Meetの中とGeminiアプリ |
 
-有料のCopilotはMicrosoft 365 Businessのライセンスを持つ300人までの会社が追加するCopilot Businessと、E3やE5などに追加する法人向けのMicrosoft 365 Copilotに分かれます。Learnには新しい名前のMicrosoft Copilotとありますが、日本の価格ページは旧名のままなので、この記事は価格ページの名前で呼びます。種類ごとの機能の差は「[Copilotの使い方](/media/copilot-guide/)」で扱っています。
+有料のCopilotは300人未満の会社がMicrosoft 365 Businessに追加するCopilot Businessと、E3やE5などに追加する法人向けのMicrosoft 365 Copilotに分かれます。Learnには新しい名前のMicrosoft Copilotとありますが、日本の価格ページは旧名のままなので、この記事は価格ページの名前で呼びます。種類ごとの機能の差は「[Copilotの使い方](/media/copilot-guide/)」で扱っています。
 
 WorkspaceのGeminiは、GmailやドキュメントのなかのGeminiと、gemini.google.comのGeminiアプリの2つです。[PC Watchの2025年1月16日の記事](https://pc.watch.impress.co.jp/docs/news/1654889.html)によると、Googleは有料のGeminiアドオンをやめてプランの月額に組み込み、Business Standardの年間契約を1,360円から1,600円に改めました。**以前のGemini BusinessやGemini Enterpriseのアドオンの金額は、今の契約には当てはまりません。**
 
@@ -47,9 +47,9 @@ ChatGPTの会社向けは、自分で申し込めるBusinessと、営業を通�
 | 契約 | 年払い（1人の月額） | 月払い（1人の月額） | 人数 |
 |---|---|---|---|
 | Copilot Chat | 追加費用なし | 追加費用なし | 対象のMicrosoft 365の利用者 |
-| Copilot Business | 3,148円（2,698円の割引表示あり） | 3,778円 | 300人まで |
+| Copilot Business | 3,148円（2026年12月31日までは2,698円） | 3,778円 | 300人未満 |
 | 法人向けMicrosoft 365 Copilot | 4,497円 | 4,722円（年間契約の毎月払い） | 下限なし |
-| ChatGPT Business 標準のシート | 3,050円 | 3,850円 | 1ワークスペース200シートまで |
+| ChatGPT Business 標準のシート | 3,050円 | 3,850円 | 従業員2〜200人のチーム向け（1ワークスペース1〜200シート） |
 | ChatGPT Business プレミアムのシート | 15,250円 | 19,250円 | 同上 |
 | ChatGPT Enterprise | 営業に見積もり | 営業に見積もり | 営業と決める |
 | Workspace Business Starter | 800円 | 年間プランより割高 | 300人まで |
@@ -60,7 +60,7 @@ Microsoftの価格ページは「価格には消費税は含まれていませ�
 
 <figure class="post-figure"><img src="/media/images/copilot-vs-chatgpt/ccv_03_ms_business.png" alt="MicrosoftのCopilot Businessの価格ページで、利用中のMicrosoft 365プランに追加するMicrosoft 365 Copilot Businessのカード。3,148円に取り消し線が引かれて2,698円、ユーザー/月相当・年払い、価格には消費税は含まれていませんと書かれている" loading="lazy"><figcaption>Copilot Businessの価格ページ（2026年10月24日）</figcaption></figure>
 
-Copilotの金額はCopilotだけの値段で、土台のMicrosoft 365のライセンスは別に必要です。価格ページには土台とCopilotを組み合わせたプランもあり、Business Standard（Copilotを含む）は年払いで月3,523円でした。**単体のBusiness Standard（2,098円）にCopilot Businessの定価を追加すると5,246円になるため、新しく契約するなら組み合わせのプランのほうが安く済みます。**
+表の金額はMicrosoft 365の会社がCopilotを追加するときの値段で、Microsoft 365のライセンス代は別にかかります。価格ページには土台とCopilotを組み合わせたプランもあり、年払いでBusiness Standard（Copilotを含む）が月3,523円、Business Premium（Copilotを含む）が月4,797円です。**単体のBusiness Standard（2,098円）にCopilot Businessの定価を追加すると5,246円になるため、新しく契約するなら組み合わせのプランのほうが安く済みます。**
 
 <figure class="post-figure"><img src="/media/images/copilot-vs-gemini/cvg_ms_standard_copilot.png" alt="MicrosoftのCopilot Businessの価格ページで、Teamsが含まれるプラン・年払いのMicrosoft 365 Business Standard（Copilotを含む）のカード。ユーザー/月相当・年払いで3,523円、価格には消費税は含まれていませんと書かれている" loading="lazy"><figcaption>Business Standard（Copilotを含む）の価格（2026年10月25日）</figcaption></figure>
 
@@ -68,9 +68,9 @@ WorkspaceはどのプランにもGeminiが入っていますが、範囲はプ�
 
 <figure class="post-figure"><img src="/media/images/copilot-vs-gemini/cvg_gws_pricing.png" alt="Google Workspaceの料金ページの年間プランのカード。Starter・Standard・Plusが並び、Standardは新規向けの3か月50%オフで800円、取り消し線の定価が1ユーザー月1,600円" loading="lazy"><figcaption>Google Workspaceの料金ページ（2026年10月25日）</figcaption></figure>
 
-人数の上限は、Copilot BusinessとWorkspaceのBusinessが300人、ChatGPT Businessが1つのワークスペースで200シートです。300人を超える会社は法人向けのCopilot・ChatGPT Enterprise・WorkspaceのEnterpriseのプランに移ります。Copilotは[2024年1月のMicrosoftの発表](https://www.microsoft.com/en-us/microsoft-365/blog/2024/01/15/expanding-copilot-for-microsoft-365-to-businesses-of-all-sizes/)で最低300ライセンスの購入条件がなくなり、1人から契約できます。
+Copilot Businessは300人未満、WorkspaceのBusinessは300人まで、ChatGPT Businessは1つのワークスペースで200シートまでです。人数が上限を超える会社（ChatGPTは200人、CopilotとWorkspaceは300人）は、法人向けのCopilot・ChatGPT Enterprise・WorkspaceのEnterpriseのプランに移ります。Copilotは[2024年1月のMicrosoftの発表](https://www.microsoft.com/en-us/microsoft-365/blog/2024/01/15/expanding-copilot-for-microsoft-365-to-businesses-of-all-sizes/)で最低300ライセンスの購入条件がなくなり、1人から契約できます。
 
-Copilot Businessの2,698円や、Workspaceの最初の3か月50%オフのような新規向けの割引は、時期によって変わります。**予算は定価で組んでおくほうが安全です。**ChatGPT Businessの席の数え方は「[ChatGPT Businessとは](/media/chatgpt-business/)」、Geminiのプランごとの上限は「[Google WorkspaceのGeminiとは](/media/google-workspace-gemini/)」で扱っています。
+Copilot Businessの2,698円は2026年7月1日から12月31日までの初年度だけの割引で、Workspaceの最初の3か月50%オフも新規向けの期間限定の特典です。**予算は定価で組んでおくほうが安全です。**ChatGPT Businessの席の数え方は「[ChatGPT Businessとは](/media/chatgpt-business/)」、Geminiのプランごとの上限は「[Google WorkspaceのGeminiとは](/media/google-workspace-gemini/)」で扱っています。
 
 ### 50人で入れたときに増える月額
 
@@ -83,11 +83,11 @@ Copilot Businessの2,698円や、Workspaceの最初の3か月50%オフのよう�
 | ChatGPT Business 標準のシート | 152,500円 | 167,750円 | 土台を問わない |
 | WorkspaceのGemini | 0円 | 0円 | Workspace Business Standard以上 |
 
-**Workspaceの会社なら、Geminiは追加の費用なしで使えるのに対し、CopilotかChatGPTを入れると50人で月15万円ほどの上乗せです。**Microsoft 365の会社では、Copilot BusinessとChatGPT Businessの差は月5,000円ほどしかありません。Copilotの高度な機能（Cowork・Autopilotなど）はライセンスとは別の従量課金で、エージェントの費用は「[Copilot Studioの料金](/media/copilot-studio/)」で扱っています。
+**Workspaceの会社なら、Geminiは追加の費用なしで使えるのに対し、ChatGPT Businessを入れると50人で月152,500円の上乗せです。**Copilotも2026年12月からはMicrosoft 365なしで購入できます。Microsoft 365の会社では、Copilot BusinessとChatGPT Businessの差は月5,000円ほどしかありません。Copilotの高度な機能（Cowork・Autopilotなど）はライセンスとは別の従量課金で、エージェントの費用は「[Copilot Studioの料金](/media/copilot-studio/)」で扱っています。
 
 ## Microsoft 365とWorkspaceで変わる選び方
 
-最初に確認したいのは社員のメール・予定表・ファイルがどちらの上にあるかです。有料のCopilotは対象のMicrosoft 365のライセンスを持つ人に追加する契約で、単独では購入できません。**AIだけを別の会社に合わせようとすると、メールとファイルの土台をもう1つ契約することになります。**
+最初に確認したいのは社員のメール・予定表・ファイルがどちらの上にあるかです。有料のCopilotは2026年12月1日から、Microsoft 365の契約がなくても購入できるようになりました。ただしメールや会議の内容を根拠に答えるWork IQや、Outlook・TeamsのなかのCopilotは、Microsoft 365のライセンスがある場合に使える機能です。**土台と違う会社のAIを選ぶと、メールや会議を根拠に答える機能が使えないか、管理者がコネクタを設定する手間が増えます。**
 
 ### Microsoft 365の会社
 
@@ -105,7 +105,7 @@ Copilot Chatのままでは、Word・Excel・PowerPoint・OneNoteの中でCopilo
 
 Workspaceの会社では、StarterのままにするかBusiness Standardに上げるかが分かれ目です。Starterのままでも、Gmailのサイドパネルでのメールの要約・返信の候補・文書作成とGeminiアプリが使えます。**ドキュメントやスプレッドシートの中で使いたい、Meetの議事録をAIに任せたいなら、Standard以上が前提です。**
 
-WorkspaceのGeminiで足りない部署が出たときに、その部署にだけChatGPT Businessを追加する形も取れます。ChatGPTの料金ページには、BusinessでGoogle Workspace・Slack・GitHub・Microsoft 365などと連携できると書かれています。
+WorkspaceのGeminiで足りない部署が出たときに、その部署にだけChatGPT Businessか単独のCopilotを追加する形も取れます。ChatGPTの料金ページには、BusinessでGoogle Workspace・Slack・GitHub・Microsoft 365などと連携できると書かれています。
 
 ### 土台を問わず使いたい会社
 
@@ -134,7 +134,7 @@ CopilotとGeminiは日々使うアプリの中に入り、ChatGPTは自分の画
 | 読ませたいデータ | Microsoft 365 Copilot | ChatGPT Business | WorkspaceのGemini |
 |---|---|---|---|
 | Microsoft 365のファイル | Microsoft Graphで直接読む | SharePointアプリでつなぐ | WorkspaceのGeminiでは読めず、Gemini Enterpriseのコネクタが必要 |
-| Googleドライブ | GoogleドライブのCopilotコネクタ | Google Workspaceとの連携 | 本人が開けるものを直接読む |
+| Googleドライブ | GoogleドライブのCopilotコネクタ（単独のCopilotはGoogleのプラグイン） | Google Workspaceとの連携 | 本人が開けるものを直接読む |
 | ほかの社内システム | Copilotコネクタ | 社内ツールと連携するアプリ | Gemini Enterpriseのコネクタ |
 
 ChatGPTからMicrosoft 365のファイルを読むときは、[SharePointアプリ](https://help.openai.com/ja-jp/articles/12143177)を使います。対象は職場のSharePointとOneDriveで、個人用のOneDriveは対象外です。組織で管理者の同意が必要な設定なら、先にMicrosoft Entraの管理者がSites.Read.AllやFiles.Read.Allなどの権限を承認しないと使えません。アプリを有効にする手順は「[ChatGPTのコネクタの管理](/media/chatgpt-connectors-admin/)」にあります。
@@ -149,21 +149,21 @@ ChatGPTからMicrosoft 365のファイルを読むときは、[SharePointアプ�
 
 | 項目 | Microsoft 365 Copilot | ChatGPT Business・Enterprise | WorkspaceのGemini |
 |---|---|---|---|
-| 入力を学習に使うか | 基礎モデルのトレーニングに使わない | どちらも既定で使わない | 許可なくドメインの外でモデルのトレーニングに使わない |
-| データを日本に置けるか | 既定の地域が日本のテナントは製品条項の対象 | Enterpriseは日本を含む10地域から選べる。Businessは対象外 | 選べるのは米国・EU・指定なしで、日本は選べない |
-| 会話の保存期間 | Purviewの保持ポリシーで管理 | Enterpriseは管理者が保持期間を設定 | Geminiアプリは3・18・36か月から管理者が選ぶ（既定は18か月） |
+| 入力を学習に使うか | 基礎モデルのトレーニングに使わない | どちらも既定で使わない | 許可なくドメインの外でモデルのトレーニングに使わない（Geminiアプリはドメインの所有権の確認が条件） |
+| データを日本に置けるか | 既定の地域が日本のテナントは製品条項の対象 | 新たに導入するEnterpriseは日本を含む10地域から選べる。Businessは購入時に保存先を選べる場合があるが日本の記載なし | 選べるのは米国・EU・指定なしで、日本は選べない |
+| 会話の保存期間 | Purviewの保持ポリシーで管理 | BusinessとEnterpriseとも管理者が保持期間を設定 | Geminiアプリは3・18・36か月から管理者が選ぶ（既定は18か月） |
 
 Copilotは[製品条項のデータ所在地](https://learn.microsoft.com/ja-jp/microsoft-365/enterprise/m365-dr-product-terms)の対象に、Microsoft 365 Copilotが2024年3月1日、Copilot Chatが2025年9月1日に加わりました。日本のテナントならCopilotとのやり取りも国内に保存される約束の中にあります。ただしWebの検索に使う短い語句はBingに送られ、Microsoft 365とは別の扱いになると[エンタープライズ データ保護のページ](https://learn.microsoft.com/ja-jp/copilot/microsoft-365/enterprise-data-protection)にあります。
 
 <figure class="post-figure"><img src="/media/images/copilot-vs-chatgpt/ccv_09_learn_dr.png" alt="Microsoft Learnのデータ所在地のページ。対象の地域に日本が含まれ、ワークロードの表にMicrosoft 365 Copilotの追加日が2024年3月1日、Microsoft 365 Copilot Chatが2025年9月1日と書かれている" loading="lazy"><figcaption>Microsoft Learn「製品条項のデータ所在地」（2026年10月24日）</figcaption></figure>
 
-ChatGPTでデータの保存先を選べるのは、Enterpriseだけです。料金ページの比較表では米国・EU・英国・日本・カナダ・韓国・シンガポール・インド・豪州・UAEの10地域がEnterpriseの行にだけ付いています。
+ChatGPTで日本を含む保存先を選べるのは、新たに導入するEnterpriseとEduです。料金ページの比較表では米国・EU・英国・日本・カナダ・韓国・シンガポール・インド・豪州・UAEの10地域がEnterpriseの行に付いています。Businessは同じ表で対象外ですが、[Businessのヘルプ](https://help.openai.com/ja-jp/articles/20001418-where-your-chatgpt-business-content-is-stored)には新しいワークスペースの購入時に保存先を選べる（対応している場合）とあり、日本を選べるかは書かれていません。米国外を選んでも、不正利用の監視のためにプロンプトと回答の写しが一定期間米国に保存されます。
 
 Workspaceの[データ リージョン](https://knowledge.workspace.google.com/admin/compliance/choose-a-geographic-location-for-your-data?hl=ja)は、Business StandardとPlusで組織全体に1つの保管場所を指定できる機能です。[対象となるデータ](https://knowledge.workspace.google.com/admin/compliance/data-covered-by-data-regions?hl=ja)にはGeminiアプリとWorkspaceのGeminiのプロンプトと回答も含まれますが、選べる場所に日本はなく、Starterは機能そのものの対象外です。
 
 <figure class="post-figure"><img src="/media/images/copilot-vs-gemini/cvg_gws_dataregion.png" alt="Google Workspace管理者ヘルプのデータリージョンのページ。対応しているエディションの一覧の下に、保管場所には米国、欧州連合（管理コンソールではヨーロッパと表示）、指定なしのいずれかを選択できますと書かれている" loading="lazy"><figcaption>Google Workspace 管理者ヘルプ「データ リージョン」（2026年10月25日）</figcaption></figure>
 
-Workspaceの注意点として、Businessのプランに含まれる「Gemini for Business」のStandard Teamプラン（enterprise.gemini.google.com）は、Workspaceのコアサービスとは別の扱いです。プライバシー ハブによると、このプランはglobalリージョンでだけ動き、データ リージョンの設定もVaultも及びません。**社内の規程でデータを国内に置くと決めている会社は、CopilotかChatGPT Enterpriseが前提になります。**
+Workspaceの注意点として、Businessのプランに含まれる「Gemini for Business」のStandard Teamプラン（enterprise.gemini.google.com）は、Workspaceのコアサービスとは別の扱いです。プライバシー ハブによると、このプランはglobalリージョンでだけ動き、データ リージョンの設定もVaultも及びません。**社内の規程でデータを国内に置くと決めている会社は、Copilotか新たに導入するChatGPT Enterpriseが前提になります。**
 
 ## 管理者が設定するところ
 
@@ -194,6 +194,10 @@ ChatGPT Businessでは、Entra IDとSAMLでつなげば会社のアカウント�
 
 同じではありません。LearnによるとCopilotはOpenAIのモデルを使い、Anthropicのモデルも管理者が許可すれば使えます。ChatGPTはOpenAI、GeminiはGoogleのモデルで動き、社内データの扱いはそれぞれの会社の契約に従います。
 
+### WorkspaceでCopilotは使えますか？
+
+2026年12月から使えるようになりました。[Microsoftの2026年12月の発表](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077)によると、12月1日からCopilotはMicrosoft 365の契約がなくても購入でき、Googleのドライブ・スプレッドシート・ToDo リスト・カレンダー・連絡先のプラグインでWorkspaceのデータを扱えます。Outlook・TeamsのなかのCopilotとWork IQは、Microsoft 365のライセンスがある場合の機能です。
+
 ### GitHub Copilotとは違う製品ですか？
 
 違う製品です。GitHub Copilotはプログラミング用で、この記事のMicrosoft 365 Copilotとは別の契約です。[GitHubのドキュメント](https://docs.github.com/ja/copilot/using-github-copilot/ai-models/using-gemini-in-github-copilot)のとおり、モデルの1つとしてGeminiも選べます。
@@ -208,11 +212,14 @@ Gemini EnterpriseはAIエージェントを作って共有するためのGoogle�
 
 ## 出典
 
-GoogleとOpenAIのページは2026年12月10日に取得。Microsoftのページと動画・報道は2026年10月24〜25日に取得。
+価格のページとGoogleの管理者ヘルプは2026年12月10日に取得。Microsoftの月払いの金額と画面写真、動画・報道は2026年10月24〜25日に取得。
 
-- Microsoft「[Microsoft Copilot Business の価格](https://www.microsoft.com/ja-jp/microsoft-365/copilot/business)」（2026年10月24日）
-- Microsoft「[法人向け Microsoft 365 Copilot の価格](https://www.microsoft.com/ja-jp/microsoft-365/copilot/enterprise)」（2026年10月24日）
-- Microsoft「[Teams が含まれる一般法人向けプランの価格](https://www.microsoft.com/ja-jp/microsoft-365/business/with-teams-plans-and-pricing)」（2026年10月25日）
+- Microsoft「[Microsoft Copilot Business の価格](https://www.microsoft.com/ja-jp/microsoft-365/copilot/business)」（2026年12月10日）
+- Microsoft「[法人向け Microsoft 365 Copilot の価格](https://www.microsoft.com/ja-jp/microsoft-365/copilot/enterprise)」（2026年12月10日）
+- Microsoft「[Teams が含まれる一般法人向けプランの価格](https://www.microsoft.com/ja-jp/microsoft-365/business/with-teams-plans-and-pricing)」（2026年12月10日）
+- Microsoft Copilot Blog「[Expanding the availability of Copilot](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077)」
+- Microsoft 365 Copilot Blog「[Introducing Microsoft 365 Copilot Business](https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/introducing-microsoft-365-copilot-business-empowering-small-and/ba-p/4469700)」
+- Microsoft Learn「[Copilot license options](https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options)」（2026年12月5日更新）
 - Microsoft Learn「[Microsoft Copilot Chat の概要](https://learn.microsoft.com/ja-jp/copilot/overview)」
 - Microsoft Learn「[Microsoft Copilot のデータ、プライバシー、セキュリティ](https://learn.microsoft.com/ja-jp/copilot/microsoft-365/microsoft-365-copilot-privacy)」（2026年10月24日）
 - Microsoft Learn「[Microsoft Copilot および Microsoft Copilot Chat におけるエンタープライズ データ保護](https://learn.microsoft.com/ja-jp/copilot/microsoft-365/enterprise-data-protection)」
@@ -222,6 +229,8 @@ GoogleとOpenAIのページは2026年12月10日に取得。Microsoftのページ
 - OpenAI「[ビジネス向け料金](https://openai.com/ja-JP/business/pricing/)」（2026年12月10日）
 - OpenAI「[エンタープライズ プライバシー](https://openai.com/ja-JP/enterprise-privacy/)」
 - OpenAI ヘルプセンター「[OpenAI の請求書における日本の消費税](https://help.openai.com/ja-jp/articles/10242647)」（2026年12月10日）
+- OpenAI ヘルプセンター「[ChatGPT Business のコンテンツの保存場所](https://help.openai.com/ja-jp/articles/20001418-where-your-chatgpt-business-content-is-stored)」
+- OpenAI ヘルプセンター「[ChatGPT のデータレジデンシーと推論レジデンシー](https://help.openai.com/ja-jp/articles/9903489-data-residency-and-inference-residency-for-chatgpt)」
 - OpenAI ヘルプセンター「[ChatGPT の SharePoint アプリと設定](https://help.openai.com/ja-jp/articles/12143177)」
 - OpenAI ヘルプセンター「[ChatGPT の接続済みアプリ](https://help.openai.com/ja-jp/articles/11487775)」
 - Google Workspace「[料金](https://workspace.google.com/intl/ja/pricing)」（2026年12月10日）
