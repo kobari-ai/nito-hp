@@ -86,13 +86,14 @@
                     <li class="toc-h2"><a href="#s1"><span class="toc__n">1</span>ログインしていなくてもAIモードは使える</a></li>
                     <li class="toc-h2"><a href="#s2"><span class="toc__n">2</span>履歴は残らない</a></li>
                     <li class="toc-h2"><a href="#s3"><span class="toc__n">3</span>中でログインすると保存されることがある</a></li>
-                    <li class="toc-h2"><a href="#s4"><span class="toc__n">4</span>Googleアプリのシークレットモードはブラウザと別物</a></li>
-                    <li class="toc-h2"><a href="#s5"><span class="toc__n">5</span>オフにしてと書かれたヘルプ</a></li>
-                    <li class="toc-h2"><a href="#s6"><span class="toc__n">6</span>シークレットでだけ出るとき</a></li>
-                    <li class="toc-h2"><a href="#s7"><span class="toc__n">7</span>ログインしていなくてもタブは出る</a></li>
-                    <li class="toc-h2"><a href="#s8"><span class="toc__n">8</span>AI検索での見え方は別の話</a></li>
-                    <li class="toc-h2"><a href="#s9"><span class="toc__n">9</span>よくある質問</a></li>
-                    <li class="toc-h2"><a href="#s10"><span class="toc__n">10</span>出典</a></li>
+                    <li class="toc-h2"><a href="#s4"><span class="toc__n">4</span>ログインしたまま残さないなら一時的なスレッド</a></li>
+                    <li class="toc-h2"><a href="#s5"><span class="toc__n">5</span>Googleアプリのシークレットモードはブラウザと別物</a></li>
+                    <li class="toc-h2"><a href="#s6"><span class="toc__n">6</span>オフにしてと書かれたヘルプ</a></li>
+                    <li class="toc-h2"><a href="#s7"><span class="toc__n">7</span>シークレットでだけ出るとき</a></li>
+                    <li class="toc-h2"><a href="#s8"><span class="toc__n">8</span>ログインしていなくてもタブは出る</a></li>
+                    <li class="toc-h2"><a href="#s9"><span class="toc__n">9</span>AI検索での見え方は別の話</a></li>
+                    <li class="toc-h2"><a href="#s10"><span class="toc__n">10</span>よくある質問</a></li>
+                    <li class="toc-h2"><a href="#s11"><span class="toc__n">11</span>出典</a></li>
                 </ol>
             </nav>
 <script>
@@ -136,15 +137,21 @@ b.addEventListener('click',function(){var o=t.classList.toggle('is-open');b.text
 <p>シークレットウィンドウでも、自分でGoogleにログインすることはできます。Googleアカウントのヘルプ「<a href="https://support.google.com/accounts/answer/465?hl=ja">アクティビティを削除する</a>」は、シークレットモードでのブラウジングをアクティビティの保存を一時的に止める方法として案内しています。そのうえで、<strong>シークレットウィンドウでGoogleアカウントにログインすると、検索のアクティビティがそのアカウントに保存される可能性がある</strong>とも書いています。</p>
 <figure class="post-figure"><img src="/media/images/ai-mode-incognito/05_help_activity.jpg" alt="Googleアカウントヘルプのアクティビティの保存を一時的に停止するの節。シークレットモードでブラウジングすることで一時的に停止できる。ヒントとして、シークレットブラウジングウィンドウでGoogleアカウントにログインすると、検索アクティビティがそのアカウントに保存される可能性があると書かれている" loading="lazy"><figcaption>Googleアカウントのヘルプ（2026年9月30日取得）</figcaption></figure>
 
-<p>履歴を残さないためにシークレットモードを選んだのなら、中ではログインしないまま使います。ログインしたうえで残したくない場合は、使い終わったあとにAIモードの履歴から消すしかありません。消し方は<a href="/media/ai-mode-history/">Google AIモードの履歴の見方と消し方</a>にまとめました。</p>
-<h2 id="s4">Googleアプリのシークレットモードはブラウザと別物</h2>
+<p>履歴を残さないためにシークレットモードを選んだのなら、中ではログインしないまま使います。ログインしたうえで残したくない場合は、次の節の一時的なスレッドを使うか、使い終わったあとにAIモードの履歴から消します。消し方は<a href="/media/ai-mode-history/">Google AIモードの履歴の見方と消し方</a>にまとめました。</p>
+<h2 id="s4">ログインしたまま残さないなら一時的なスレッド</h2>
+<p>シークレットウィンドウでログインすると保存されることがあるなら、ログインしたまま履歴に残さずに聞く方法は無いのか。2026年11月17日に、GoogleはAIモードの<strong>一時的なスレッド</strong>を発表しました。AIモードの画面の右上にある「一時的なスレッドを開始する」のアイコンを押すと、その会話だけが履歴に表示されず、Googleの生成AIモデルのトレーニングにも使われない、と画面に書かれます。<a href="https://blog.google/products-and-platforms/products/search/temporary-threads-ai-mode/">Googleの発表</a>では、会話はアカウントから切り離され、過去の好みも回答に使われません。</p>
+<p>2026年12月10日に、ログインしたパソコンのChromeで試しました。一時的なスレッドで「テスト 一時的なスレッドの確認 りんごの旬はいつ」と送ると、ふだんどおり回答が出ました。閉じたあとに「最近」の一覧を見ても、この会話は出ていません。同じ日に通常の画面で送った質問は一覧に残っていました。</p>
+<figure class="post-figure"><img src="/media/images/ai-mode-incognito/ami_temp_thread_answer.jpg" alt="AIモードの一時的なスレッドで質問した画面。上に、ウェブサイトのリンクは一時的なスレッドの外部で開かれ、ブラウザの履歴に保存される場合があります、という注意書きがあり、その下に質問と回答が出ている" loading="lazy"><figcaption>一時的なスレッドで質問した画面（2026年12月10日、パソコンのChrome）</figcaption></figure>
+
+<p>シークレットウィンドウとの違いは2つです。ログインしたまま使えるので、ふだんのブラウザで切り替えるだけで済みます。一方、回答の中のリンクから開いたページは、一時的なスレッドの外で開かれ、ブラウザの閲覧履歴に残ることがあります（画面の注意書き）。閉じた会話は開き直せないため、残したい回答は閉じる前にコピーしておきます。</p>
+<h2 id="s5">Googleアプリのシークレットモードはブラウザと別物</h2>
 <p>ここまではChromeのシークレットウィンドウで確かめた内容です。iPhone・iPad版のGoogleアプリには、ブラウザとは別に、<strong>アプリ自身のシークレットモードがあります。</strong>ホーム画面右上のアカウントのアイコンを長押しすると切り替わり、入力欄の「＋」からAIモードも選べると紹介されています（jetstream.blog、2026年5月）。15分以上たってからシークレットモードに戻るときにFace IDで本人確認する項目も、アプリの設定にあります。「シークレットモード」と書かれた手順を読むときは、Chromeのウィンドウの話か、Googleアプリの切り替えの話かを先に確かめます。</p>
-<h2 id="s5">オフにしてと書かれたヘルプ</h2>
+<h2 id="s6">オフにしてと書かれたヘルプ</h2>
 <p>上位の記事には「AIモードを使うにはシークレットモードをオフにしてログインする」と書いたものがあります。元になっているのはGoogleのヘルプ「Search Labs の「AI モード」」の次の手順です。</p>
 <figure class="post-figure"><img src="/media/images/ai-mode-incognito/06_help_labs.jpg" alt="Google検索ヘルプのSearch Labsの AIモード を使ってみるの節。パソコンで任意のブラウザを開き、シークレットモードをオフにしてGoogleアカウントにログインしていることを確認し、検索バーの下にあるAIモードをタップすると書かれている" loading="lazy"><figcaption>Search Labs のヘルプの手順（2026年9月30日取得）</figcaption></figure>
 
 <p><strong>このヘルプは冒頭で、Search Labs でAIモードの試験運用版を有効にしている人が対象だと断っています。</strong>試験運用版は個人のGoogleアカウントが必要で、手順にもシークレットモードをオフにしてログインすることが入っています。［AI モード］の横に Search Labs のアイコンが出ていない人には当てはまらず、ふだんのAIモードはログインしていなくても使えました。</p>
-<h2 id="s6">シークレットでだけ出るとき</h2>
+<h2 id="s7">シークレットでだけ出るとき</h2>
 <p>Yahoo!知恵袋には2025年9月に、通常のウィンドウではAIモードが出ないのに、シークレットウインドウだと出たという<a href="https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q10320126715">質問</a>があります。<strong>通常のウィンドウとシークレットウィンドウの違いは、ログインしているアカウントと、そのウィンドウに残っているCookieやサイトデータです。</strong></p>
 <p>見分けるには通常のウィンドウでGoogleからログアウトして、同じ検索をしてみます。下の表はnitoでは試していない切り分けの手順です。</p>
 <div class="tbl"><table class="stack">
@@ -169,27 +176,27 @@ b.addEventListener('click',function(){var o=t.classList.toggle('is-open');b.text
 </tbody>
 </table></div>
 <p>アカウントやブラウザが原因で出ないときの直し方は、<a href="/media/google-ai-mode-guide/">Google AIモードの使い方</a>の「表示されない・使えないときの直し方」の章にまとめています。</p>
-<h2 id="s7">ログインしていなくてもタブは出る</h2>
+<h2 id="s8">ログインしていなくてもタブは出る</h2>
 <p>反対に、AIモードを避けるためにシークレットモードを使う方法も紹介されています。9月30日にログインしていない状態で検索したときも、検索結果のタブ列には［AI モード］が出ていました。<strong>ログインしていない状態でもAIモードのタブとAIによる概要は出たため、シークレットモードで消せるとは考えにくいです。</strong>入口を消したい場合は<a href="/media/ai-mode-remove/">Google AIモードを消す方法</a>、要約を出したくない場合は<a href="/media/ai-overviews-off/">Google検索のAIによる概要を消す方法</a>を見てください。</p>
 <p>Geminiで履歴を残さずに話す方法は<a href="/media/gemini-temporary-chat/">Geminiのシークレットモードとは？一時チャットのやり方</a>にまとめました。</p>
-<h2 id="s8">AI検索での見え方は別の話</h2>
+<h2 id="s9">AI検索での見え方は別の話</h2>
 <p>自分の履歴を残すかどうかと、会社やお店がAIモードの回答にどう出てくるかは別の問題で、後者は<a href="https://nito-0210.com/aio/">AI検索対策</a>として扱います。</p>
-<h2 id="s9">よくある質問</h2>
-<h3 id="s9-1">シークレットモードでGoogle AIモードは使えますか？</h3>
+<h2 id="s10">よくある質問</h2>
+<h3 id="s10-1">シークレットモードでGoogle AIモードは使えますか？</h3>
 <p>9月30日にログインしていない状態で試したところ、AIモードの回答は表示されました。シークレットウィンドウも自動でログインしない状態で開くため、同じように使えると見ています。ただし高度な画像生成やインタラクティブなビジュアルなど、ログインが必要な機能は使えません。</p>
-<h3 id="s9-2">シークレットモードで使ったAIモードの履歴は残りますか？</h3>
+<h3 id="s10-2">シークレットモードで使ったAIモードの履歴は残りますか？</h3>
 <p>ログインしていなければ、アカウントの履歴には入りません。9月30日の画面では履歴のボタンを押すとログインするよう案内が出ました。</p>
-<h3 id="s9-3">シークレットモードをオフにしないとAIモードは使えませんか？</h3>
+<h3 id="s10-3">シークレットモードをオフにしないとAIモードは使えませんか？</h3>
 <p>その手順が書かれているのは、Search Labs でAIモードの試験運用版を使う人向けのヘルプです。ふだんのAIモードは9月30日にログインしていない状態でも使えました。</p>
-<h3 id="s9-4">シークレットモードだとAIモードが出るのはなぜですか？</h3>
+<h3 id="s10-4">シークレットモードだとAIモードが出るのはなぜですか？</h3>
 <p>通常のウィンドウでログインしているアカウントか、ブラウザに残っているデータの側に原因があると考えられます。通常のウィンドウでログアウトして同じ検索をすると、どちらかを切り分けられます。</p>
-<h3 id="s9-5">Googleアプリのシークレットモードは別物ですか？</h3>
+<h3 id="s10-5">Googleアプリのシークレットモードは別物ですか？</h3>
 <p>別の機能です。Chromeのシークレットウィンドウはブラウザの機能で、iPhone・iPad版のGoogleアプリには、アカウントのアイコンの長押しで切り替えるアプリ自身のシークレットモードがあります。アプリのシークレットモードでもAIモードを選べると紹介されています。</p>
-<h3 id="s9-6">シークレットモードで続きから会話を再開できますか？</h3>
+<h3 id="s10-6">シークレットモードで続きから会話を再開できますか？</h3>
 <p>できません。ログインしていないと履歴に入らないため、ウィンドウを閉じると続きから開き直せなくなります。残したい回答は閉じる前にコピーしておきます。</p>
-<h3 id="s9-7">シークレットモードならAIモードは表示されませんか？</h3>
+<h3 id="s10-7">シークレットモードならAIモードは表示されませんか？</h3>
 <p>9月30日にログインしていない状態で検索したときも、タブ列に［AI モード］が出ていました。シークレットモードでも表示されると考えてください。</p>
-<h2 id="s10">出典</h2>
+<h2 id="s11">出典</h2>
 <ul>
 <li>Google Chrome ヘルプ「<a href="https://support.google.com/chrome/answer/95464?hl=ja&amp;co=GENIE.Platform%3DDesktop">シークレット モードでブラウジングする</a>」（2026年9月30日取得）</li>
 <li>Google アカウント ヘルプ「<a href="https://support.google.com/accounts/answer/465?hl=ja">アクティビティを削除する</a>」（2026年9月30日取得）</li>
@@ -220,7 +227,7 @@ b.addEventListener('click',function(){var o=t.classList.toggle('is-open');b.text
             </div>
         </div>
     </main>
-    <aside class="rail"><div class="rail__toc"><p>目次</p><a href="#s1">ログインしていなくてもAIモードは使える</a><a href="#s2">履歴は残らない</a><a href="#s3">中でログインすると保存されることがある</a><a href="#s4">Googleアプリのシークレットモードはブラウザと別物</a><a href="#s5">オフにしてと書かれたヘルプ</a><a href="#s6">シークレットでだけ出るとき</a><a href="#s7">ログインしていなくてもタブは出る</a><a href="#s8">AI検索での見え方は別の話</a></div><div class="rail__cta"><b>AI での見え方を無料で調べる</b><p>ChatGPT・Gemini・AIモードなどで自社の名前が挙がるかを数字で出します。</p><a href="/aio/">現状分析レポート</a></div></aside>
+    <aside class="rail"><div class="rail__toc"><p>目次</p><a href="#s1">ログインしていなくてもAIモードは使える</a><a href="#s2">履歴は残らない</a><a href="#s3">中でログインすると保存されることがある</a><a href="#s4">ログインしたまま残さないなら一時的なスレッド</a><a href="#s5">Googleアプリのシークレットモードはブラウザと別物</a><a href="#s6">オフにしてと書かれたヘルプ</a><a href="#s7">シークレットでだけ出るとき</a><a href="#s8">ログインしていなくてもタブは出る</a></div><div class="rail__cta"><b>AI での見え方を無料で調べる</b><p>ChatGPT・Gemini・AIモードなどで自社の名前が挙がるかを数字で出します。</p><a href="/aio/">現状分析レポート</a></div></aside>
     </div>
 
     <section class="related">
