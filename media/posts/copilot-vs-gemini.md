@@ -1,4 +1,5 @@
 ---
+redirect: /media/copilot-vs-chatgpt/
 title: 【2026年10月】CopilotとGeminiの違い｜会社に入れるならどっち？料金・データ・管理
 date: 2026-10-25
 category: AI活用

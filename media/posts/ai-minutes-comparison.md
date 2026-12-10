@@ -134,9 +134,9 @@ Google Meetの自動メモ生成は、15分から8時間の会議でGeminiがメ
 一方で、Zoomなど会議ツールをまたいで議事録を1か所に集めたい、社内用語の辞書を育てたい会社は、専用のツールが向いています。
 
 :::linkcard
-url: /media/copilot-vs-gemini/
-title: CopilotとGeminiの違い｜会社に入れるならどっち？料金・データ・管理
-desc: Microsoft 365 CopilotとGoogle WorkspaceのGeminiを、料金・会議の機能・管理の設定で比べて解説しています。
+url: /media/copilot-vs-chatgpt/
+title: CopilotとChatGPT・Geminiの違い｜会社に入れるならどれ？料金・データ・管理
+desc: Microsoft 365 Copilot・ChatGPT Business・Google WorkspaceのGeminiを、料金・会議の機能・管理の設定で比べて解説しています。
 :::
 
 ## AI議事録ツールの料金はいくら？
