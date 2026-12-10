@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 【2026年9月】Claude Codeの使い方を初心者向けに解説｜インストール・基本コマンド・CLAUDE.md・上級編
 date: 2026-09-19
 category: AI検索対策

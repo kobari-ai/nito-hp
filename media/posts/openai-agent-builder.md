@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 【2026年11月】OpenAI Agent Builderとは？11月30日の終了と移行先・料金
 date: 2026-11-06
 category: AI活用

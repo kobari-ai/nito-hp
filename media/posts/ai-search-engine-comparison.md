@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 【2026年9月】AI検索エンジンを実測比較｜ChatGPT・Perplexity・Gemini・AIモードの引用と回答の違い
 date: 2026-09-20
 category: AI検索対策
