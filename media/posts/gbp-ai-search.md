@@ -1,32 +1,33 @@
 ---
-title: 【2026年10月】GoogleビジネスプロフィールのAI対策とは？AIモード・口コミ要約・Gemini連携
+title: 【2026年12月】GoogleビジネスプロフィールのAI対策とは？MEOへの影響・AIモード・口コミ要約
 date: 2026-10-19
+modified: 2026-12-10
 category: AI検索対策
-description: GoogleビジネスプロフィールのAI対策を公式ヘルプで整理。AIモードやマップの口コミ要約で店舗情報が使われる場面、Googleが書いていないこと、Gemini連携の条件、社内で決めることと失敗例まで。
+description: GoogleビジネスプロフィールのAI対策を公式ヘルプで整理。MEO対策へのAI検索の影響、AIモード・Gemini・ChatGPTが店舗情報をどこから読むか、口コミ要約、Gemini連携の条件と社内で決めることまで。
 cover_tag: 店舗の対策
 cover_headline: ビジネスプロフィールとAI
-cover_sub: AIモード・口コミ要約・Gemini連携
+cover_sub: MEOへの影響・AIモード・口コミ要約
 ---
 
-Googleは2026年8月7日、Googleマップで条件を話して店を探す「マップに相談」を日本で始めました。検索のAIモードやマップのクチコミの要約も、来店や問い合わせの前に読まれる場所になっています。
+GoogleビジネスプロフィールのAI対策の中心は、業種・営業時間・属性・写真を正確に埋め、クチコミに返信し続けることです。Googleは生成AI検索向けのガイドで、ビジネスプロフィールを使うとAIの回答にも表示されやすくなると書いており、MEOで整えた情報はAI検索でも土台になります。
 
-店舗や事務所を持つ会社には、MEO業者から「AI対策」の提案が届く一方で、Googleビジネスプロフィール（以下 GBP）の何を直せばよいのかは見えにくいままです。この記事は2026年10月19日に取得したGoogleのヘルプをもとに、**AIがGBPの情報を使う場面と、会社として決めること**を整理します。
+ChatGPTやPerplexityはGoogleマップとは別の提供元も使います。この記事は2026年12月10日に確認した各社のヘルプをもとに、**AIが店舗情報を使う場面とMEOへの影響、AIごとの情報源、会社として決めること**を整理します。
 
 :::takeaways
-- Googleの検索セントラルはAIによる概要とAIモードに**特別な最適化は要らない**としたうえで、GBPの情報を最新に保つことを基本のひとつに挙げている
-- マップのクチコミの要約やプレイス トピックは**クチコミから作られ、店舗側は書き換えられない**。できるのは情報を埋めること・返信すること・誤りを報告すること
-- GeminiからGBPを管理する機能は、**オーナー確認済みのプロフィールを1つだけ持つ個人のGoogleアカウント**が条件。複数店舗の管理や仕事用のアカウントでは使えない
+- Googleの生成AI検索向けのガイドは、AI向けの特別なファイルやマークアップは不要とし、**ビジネスプロフィールを使うとAIの回答にも表示されやすくなる**と書いている
+- GeminiアプリとGoogleマップのマップに相談はGoogleマップの情報を使う。**ChatGPTは近くの店の一覧に第三者の提供元を使う**ため、MEOだけではAI検索の全部に備えられない
+- マップのクチコミの要約はクチコミから作られ、店舗側は書き換えられない。GeminiからGBPを管理する機能は、**オーナー確認済みのプロフィールを1つだけ持つ個人のGoogleアカウント**が条件
 :::
 
 ## AIが店舗情報を使う4つの場面
 
-「駅の近くで個室のある居酒屋」「土曜に診てもらえる歯医者」のような相談は、検索窓にもマップにも入力されます。Googleのヘルプとブログを並べると、日本でGBPの情報がAIの答えに入りうる場面は次の4つです。
+「駅の近くで個室のある居酒屋」「土曜に診てもらえる歯医者」のような相談は、検索窓にもマップにも入力されます。Googleのヘルプとブログを並べると、日本でGoogleビジネスプロフィール（以下 GBP）の情報がAIの答えに入りうる場面は次の4つです。
 
 <figure class="post-figure"><img src="/media/images/gbp-ai-search/01_fig_where.png" alt="AIが店舗情報を使う4つの場面の図。検索のAIモード、マップの場所のヒント、クチコミの要約、マップに相談" loading="lazy"></figure>
 
 | 場面 | AIが使う情報 | 日本での提供 |
 |---|---|---|
-| 検索のAIモードとAIによる概要 | インデックスされたページ。検索セントラルはGBPを最新に保つことを基本に挙げる | AIモードは[2025年9月に日本語で提供開始](https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/) |
+| 検索のAIモードとAIによる概要 | 検索の索引のページと、GBP・Merchant Centerなどのビジネスの情報 | AIモードは[2025年9月に日本語で提供開始](https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/) |
 | マップの場所のヒントと質問 | ヒントはクチコミとオンライン上の情報、質問は場所に関する情報 | 2026年2月13日の発表で日本のAndroidとiOSに |
 | マップのクチコミの要約 | ユーザーのクチコミ | 同じ発表で日本のAndroidとiOSに |
 | マップに相談 | Googleマップの最新情報 | 2026年8月7日から数週間かけて順に |
@@ -35,29 +36,76 @@ Googleは2026年8月7日、Googleマップで条件を話して店を探す「�
 
 <figure class="post-figure"><img src="/media/images/gbp-ai-search/02_blog_maps_tips.png" alt="Google Japan Blog の Gemini で Google マップの場所の詳細を確認する節" loading="lazy"><figcaption>GeminiでGoogleマップの場所の詳細を確認する（Google Japan Blog）</figcaption></figure>
 
-GMO TECHが[2026年8月6日に公表した調査](https://prtimes.jp/main/html/rd/p/000005478.000000136.html)（第三者の実測）は、日本語のローカル検索約10万9,500クエリ・延べ約44万回答のうち約7割で、Google上の店舗カードを参照したとみられる回答があったとしています。店舗カードにはGBPのほか、公式サイトなどの情報も入ります。業種の差は大きく、7月4日時点で引用に占める店舗情報の割合は居酒屋が87.5％、フィットネスが9.8％でした。Googleが公表した数字ではありませんが、**店を探す相談では、AIモードの答えにGoogle上の店舗情報が使われている**ことを示す結果です。
+AIモードの答えにGoogle上の店舗情報がどれだけ使われているかを、Googleは公表していません。第三者の調査ではGMO TECHが[2026年8月6日に公表した結果](https://prtimes.jp/main/html/rd/p/000005478.000000136.html)があります。2026年5月から7月の4時点について、AIモードの日本語のローカル検索21業種・約10万9,500クエリの延べ約44万回答を、Ahrefs Brand Radarのデータで調べたものです。**約7割の回答でGoogle上の店舗カードを参照したとみられ、参照情報に占める店舗カードの割合は5月の38.0％から7月の48.8％に増えました**。店舗カードにはGBPのほか、公式サイトなどの情報も入ります。業種の差は大きく、7月4日時点で引用に占める店舗情報の割合は居酒屋が87.5％、フィットネスが9.8％でした。
 
 利用者の側から見たマップのGeminiの入口と設定は、[GoogleマップのGeminiの記事](/media/google-maps-gemini/)にまとめています。
 
-MEOの施策のうち何を続けて何を足すかと、ChatGPTやPerplexityが店舗情報をどこから読むかは、[MEO対策へのAI検索の影響の記事](/media/meo-ai-search/)で扱っています。
+## MEO対策へのAI検索の影響
+
+MEOで整えてきた情報はAI検索が広がっても使われ続けます。変わったのは地図の一覧での順位より、**条件に合う候補としてAIの答えに名前が挙がるか**が問われるようになった点です。
+
+### 店の探し方の変化
+
+Google Japan Blogは、AIモードが特に役立つ場面に地域のおすすめ探しを挙げ、初期の利用者は従来の検索の2〜3倍の長さの質問をしていたと書いています。AIモードは長い質問を小さな検索に分けて調べ、まとめて答えます。マップに相談の紹介でも「今夜使える照明付きの公営テニスコートを探して」のような条件つきの質問が例でした。短い語で検索して地図の一覧から選ぶ流れが、条件を並べてAIに相談し数件の候補を文章で受け取る流れに置き換わりつつあります。
+
+### 影響を受ける検索と受けにくい検索
+
+店名で調べる検索や、地図アプリで近くの店を探してルートを見る使い方は、AIの答えがあっても大きくは変わりません。変わるのはまだ店を決めていない人が「子連れで入れる」「駐車場がある」「当日予約できる」のような条件で候補を絞る場面です。どの検索がどれだけ減るかをGoogleは公表していないため、ここはnitoの見立てです。**自社の場合はGBPのパフォーマンス画面で検索語の一覧を開き、店名の語と条件の語のどちらで見られているかを先に確認しておく**と、手を入れる順番を決めやすくなります。
+
+### マップの順位とAIの答えの関係
+
+GBPヘルプの「[Google のローカル検索結果のランキングを改善するヒント](https://support.google.com/business/answer/7091?hl=ja)」は、ローカル検索の結果を主に関連性・距離・知名度で決めると説明しています。関連性は検索語とプロフィールが合う度合い、知名度はリンクしているサイトの数やクチコミの数などで評価されます。AIモードやマップに相談が候補の店を同じ仕組みで選んでいるかは、どのヘルプにも書かれていません。距離は店舗側では変えられないため、**手を入れられるのは関連性を決める情報の中身と、知名度につながるクチコミ**です。
+
+## AIごとに店舗情報をどこから読むか
+
+GoogleのAI機能はGoogleマップとGBPの情報が共通の土台で、ここはMEOの施策がそのまま効く範囲です。ChatGPTとPerplexityは別の提供元も使うため、GBPを整えただけでは同じ情報が届くとは言えません。
+
+<figure class="post-figure"><img src="/media/images/meo-ai-search/01_fig_sources.png" alt="AIごとに店舗情報をどこから読むかの図。GoogleのAIモードとAIによる概要、マップに相談、GeminiアプリはGoogleマップとビジネスプロフィールの情報、ChatGPTは提携する検索の提供元と第三者の提供元（Yelpなど）、Perplexityは旅行はTripadvisorと提携、店舗は説明なし" loading="lazy"></figure>
+
+| AI | 店舗情報について公式に書いてあること | 公式に書いていないこと |
+|---|---|---|
+| GoogleのAIモードとAIによる概要 | GBPやMerchant Centerを使うとAIの回答に表示されやすくなる | どの項目をどう使うか |
+| Googleマップのマップに相談 | Googleマップの最新情報を使って提案する | 候補の店の選び方 |
+| Geminiアプリ | Googleマップの公開情報で住所・説明・評価・営業時間を確認する | 候補の店の選び方 |
+| ChatGPT | 検索の提供元と組むことがある。近くの店の一覧は第三者の提供元から | 日本の店の提供元。GBPを使うか |
+| Perplexity | 旅行の情報にTripadvisorのクチコミを組み込む（Tripadvisorの発表） | 一般の店舗情報の出どころ |
+
+### Geminiアプリ
+
+Geminiアプリのヘルプ「[Gemini アプリで場所や経路の検索をする](https://support.google.com/gemini/answer/16622866?hl=ja&co=GENIE.Platform%3DDesktop)」には、GeminiがGoogleマップの公開情報を使うとはっきり書かれています。店や施設を探すこと、場所の住所・説明・ウェブサイト・評価・営業時間を確認することができ、質問の例には「近くに本格的なメキシコ料理店はない？テーブル席があるところで。」のような条件つきの相談が並んでいました。
+
+<figure class="post-figure"><img src="/media/images/meo-ai-search/04_help_gemini_maps.png" alt="Gemini アプリ ヘルプの場所や経路の検索のページ。Google マップの公開情報を使って場所の住所や評価、営業時間を確認できると書かれている" loading="lazy"><figcaption>Gemini アプリで場所や経路の検索をする（Gemini アプリ ヘルプ）</figcaption></figure>
+
+nitoが2026年10月7日に、ある士業の案件で地域名をつけた質問をGeminiに10回聞いたところ、9回はGoogleマップの店舗カードで答え、その9回は引用元のリンクが0件でした。1つの案件の実測ですが、ヘルプの記述と合っています。**Geminiに地域の店を聞かれたときは、GBPの住所・説明・営業時間がそのまま答えの材料になる**と考えて準備しておくのがおすすめです。
+
+### ChatGPT
+
+OpenAIのヘルプ「[Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-chatgpt-search)」は、ChatGPTの検索がほかの検索の提供元と組むことがあると書き、提供元のプライバシーポリシーとしてMicrosoftとShopifyを挙げています。位置はIPアドレスからおおよそを推定し、近くの店の一覧などを出すために信頼できる第三者の提供元へ位置を渡すことがあるとも書かれていました。レストランの予約はOpenTable・Resy・Yelpの空きを見せ、OpenTableは全世界、Resyは米国、Yelpは米国とカナダでの提供です。
+
+ヘルプにGoogleマップやGBPの名前は出てきません。提供元の側ではYelpが2026年8月10日に、ChatGPTの地域のおすすめにYelpのクチコミ・評価・写真・事業の情報を出す連携を公表しましたが、日本の店の情報をどこから取るかには触れていません。
+
+### ChatGPTとPerplexityに向けて追加すること
+
+GBPの外で備えることは3つです。1つ目はヘルプがサイトを検索結果に載せる条件に挙げるOpenAIの検索用クローラー OAI-SearchBot を許可することで、robots.txtやCDNの設定で止めていないかを制作会社に確認してもらいます。2つ目は公式サイトにメニューの料金・所要時間・対応できる地域や症状・対応しない条件を書くことです。**料金は要問い合わせだけのページは、料金の条件がついた相談に答える材料になりません**。3つ目は予約サイト・ポータルサイト・地域の紹介サイトの営業時間や電話番号をGBPと統一することです。GBPを修正する日に、外部の掲載先の一覧も一緒に見直すと手間が増えません。
+
+業種ごとの書き方は[飲食店](/media/restaurant-ai-search/)・[クリニック](/media/clinic-ai-search/)・[歯科医院](/media/dental-clinic-ai-search/)・[建設・リフォーム](/media/construction-ai-search/)・[不動産](/media/real-estate-ai-search/)の記事にあります。
 
 ## Googleが書いていることと書いていないこと
 
-業者の提案資料にはAIが重視する項目を言い切るものもあります。Googleの公式ページで確かめられる範囲を、書いてあることと書いていないことに分けました。
+MEO業者の提案資料にはAIが重視する項目を言い切るものもあります。Googleの公式ページで確認できる範囲を、書いてあることと書いていないことに分けました。
 
 | 論点 | 公式に書いてあること | 書いていないこと |
 |---|---|---|
-| AI機能に出る条件 | 追加の要件も特別な最適化も不要。インデックス登録とスニペットの表示が前提 | AIモードがどの店を選ぶかの基準 |
-| GBPの役割 | SEOの基本のひとつとして、GBPとMerchant Centerの情報を最新に保つ | GBPのどの項目をAIが重く見るか |
+| AI機能に出る条件 | 索引に登録され、スニペットを表示でき、検索の技術要件を満たすこと。Search Consoleで検索の生成AI機能にサイトを含めていること | AIモードがどの店を選ぶかの基準 |
+| GBPの役割 | GBPやMerchant Centerを使うと、AIの回答とその他の検索結果の両方で表示されやすくなる | GBPのどの項目をAIが重く見るか |
+| 特別な準備 | AI向けのファイルやマークアップ、特別な schema.org の構造化データは不要 | 投稿の頻度とAIの関係 |
 | ローカル検索の順位 | 主に関連性・距離・知名度を組み合わせて決める | AIモードの店の並びが同じ仕組みか |
 | クチコミの要約 | ユーザーのクチコミだけをもとにAIが作る（開発者向けドキュメント） | 要約に入るクチコミの選び方 |
-| 測り方 | AI機能での表示はSearch Consoleの「ウェブ」に含まれる | GBPの閲覧数のうちAI経由の内訳 |
+| 効果の計測 | 生成AIパフォーマンスレポートでAIによる概要とAIモードのクリックと表示が見られる | GBPの閲覧数のうちAI経由の内訳 |
 
-1・2行目はGoogle 検索セントラルの「[AI 機能とウェブサイト](https://developers.google.com/search/docs/appearance/ai-features?hl=ja)」、3行目はGBPヘルプの「[Google のローカル検索結果のランキングを改善するヒント](https://support.google.com/business/answer/7091?hl=ja)」、4行目はGoogle Maps Platform の開発者向けドキュメント「[AI によるクチコミの要約](https://developers.google.com/maps/documentation/places/web-service/review-summaries?hl=ja)」によります。検索セントラルはAI向けの新しいファイルや特別な schema.org の構造化データも不要としています。
+1〜3行目はGoogle 検索セントラルの「[Google 検索の生成 AI 機能向けにウェブサイトを最適化する](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=ja)」（2026年12月9日更新）、4行目はGBPヘルプのランキングのヒント、5行目はGoogle Maps Platform の開発者向けドキュメント「[AI によるクチコミの要約](https://developers.google.com/maps/documentation/places/web-service/review-summaries?hl=ja)」によります。以前の「AI 機能とウェブサイト」のページは、2026年12月10日時点でこのガイドへ転送されています。
 
-<figure class="post-figure"><img src="/media/images/gbp-ai-search/03_help_ai_features.png" alt="Google 検索セントラルの AI 機能とウェブサイトのページ。AI 機能に表示されるための追加の要件は無いと書かれている" loading="lazy"><figcaption>AI 機能とウェブサイト（Google 検索セントラル）</figcaption></figure>
-
-右の列を埋める説明は、業者の経験則か推測です。**社内で予算を通すときに根拠を示せるのは、ヘルプが挙げる基本の項目のほう**でしょう。ウェブサイト側の手入れは[AIによる概要の記事](/media/ai-overviews-guide/)の企業の対策の節で扱っています。
+右の列を埋める説明は業者の経験則か推測です。**社内で予算を通すときに根拠を示せるのは、ヘルプが挙げる基本の項目のほう**です。ウェブサイト側の手入れは[AIによる概要の記事](/media/ai-overviews-guide/)の企業の対策の節で扱っています。
 
 ## GBPで整える5つの項目
 
@@ -73,7 +121,7 @@ GBPヘルプは情報が充実して正確なほどローカル検索結果に�
 
 ### ③ 属性とメニュー
 
-駐車場やWi-Fiの有無などの属性は、ヘルプが入力を勧める項目です。マップの場所への質問の例も「テラス席はありますか？」「無料駐車場はありますか？」でした。**来店前に聞かれそうな条件は属性の項目でも入れておきます**。飲食店はメニューの項目も使えます。
+駐車場やWi-Fiの有無などの属性は、ヘルプが入力を勧める項目です。マップの場所への質問の例も「テラス席はありますか？」「無料駐車場はありますか？」でした。**来店前に聞かれそうな条件は属性の項目でも入れておきます**。属性に無い条件は説明文やサービスの項目に文で書いておくと、相談の言葉と照らし合わせられる材料が増えます。飲食店ならメニューの項目も使えるため、料理名と価格まで入れておくのがおすすめです。
 
 ### ④ 説明文
 
@@ -83,7 +131,7 @@ GBPヘルプは情報が充実して正確なほどローカル検索結果に�
 2. ［プロフィールを編集］を押す
 3. ［説明］の横の編集アイコンを押す
 4. ［説明の候補を見る］を押す
-5. 候補を確かめて［使用］を押し、直してから［保存］を押す
+5. 候補を確認して［使用］を押し、修正してから［保存］を押す
 
 <figure class="post-figure post-figure--sp"><img src="/media/images/gbp-ai-search/04_help_description_sp.png" alt="ビジネス プロフィールのヘルプの AI を活用してビジネスの説明を生成する手順" loading="lazy"><figcaption>AI を活用してビジネスの説明を生成する手順（ビジネス プロフィール ヘルプ）</figcaption></figure>
 
@@ -91,7 +139,7 @@ GBPヘルプは情報が充実して正確なほどローカル検索結果に�
 
 ### ⑤ 写真と動画
 
-ランキングのヘルプは写真や動画で商品やサービスを紹介するよう勧めています。後で触れるGeminiのビジネス ノートブックも、店の外観などの写真を足すことを提案の例に挙げています。
+ランキングのヘルプは写真や動画で商品やサービスを紹介するよう勧めています。外観・店内・メニュー・駐車場の写真があれば、AIの答えから店のページを開いた人が来店前に確認できます。後で触れるGeminiのビジネス ノートブックも、店の外観などの写真を足すことを提案の例に挙げています。
 
 ## クチコミとAIの要約
 
@@ -103,7 +151,7 @@ GBPヘルプは情報が充実して正確なほどローカル検索結果に�
 
 ### 返信と依頼の仕方
 
-ランキングのヘルプによると、好意的なクチコミや有用な返信があるとビジネスが目に留まりやすくなります。要約を変えられるのはクチコミの中身だけなので、**来店した人に具体的な体験を書いてもらう依頼と、全件への返信**が店舗側の打てる手です。クチコミを頼むリンクやQRコードの作り方は、GBPヘルプの「[リンクまたは QR コードを作成してクチコミをリクエストする](https://support.google.com/business/answer/16816815?hl=ja)」にあります。
+ランキングのヘルプによると、好意的なクチコミや有用な返信があるとビジネスが目に留まりやすくなります。要約を変えられるのはクチコミの中身だけなので、**来店した人に具体的な体験を書いてもらう依頼と、全件への返信**が店舗側の打てる手です。返信は来店前にクチコミを読む人に向けた、駐車場の場所や予約の方法のような補足の置き場で、AIの答えに入れたい事実は属性や説明に書きます。クチコミを頼むリンクやQRコードの作り方は、GBPヘルプの「[リンクまたは QR コードを作成してクチコミをリクエストする](https://support.google.com/business/answer/16816815?hl=ja)」にあります。
 
 ### やってはいけない依頼
 
@@ -118,9 +166,9 @@ Googleマップの「[禁止または制限されているコンテンツ](https
 - 営業時間・連絡先・予約などのリンク・属性の更新
 - クチコミへの返信の下書きと投稿の作成
 - クチコミの要約とフィードバックのテーマの整理
-- インプレッション数・ウェブサイトへの誘導数・検索キーワードの確認
+- パフォーマンスの指標・検索キーワードの確認
 
-接続するとビジネス ノートブックも作れ、不足している情報の更新や写真の追加をGeminiが提案します。どちらも段階的な提供で、すぐには使えない場合もあります。
+接続するとビジネス ノートブックも作れ、不足している情報の更新や写真の追加をGeminiが提案します。
 
 ### 接続の条件と会社への影響
 
@@ -130,8 +178,8 @@ Googleマップの「[禁止または制限されているコンテンツ](https
 |---|---|
 | オーナー確認済みのGBPを1つだけ所有・管理している | 複数の店舗を持つアカウントでは使えない。複数社を受け持つ代理店の担当者も同じ |
 | GBPにつながった個人のGoogleアカウントでログインする | 仕事用・学校用のアカウントは不可。会社のプロフィールを社員個人のアカウントで扱うことになる |
-| ［アクティビティの保存］がオン | Geminiの会話が保存される設定が前提 |
-| 欧州経済領域と英国を除く。日本語に対応 | 日本の店舗は対象 |
+| 18歳以上で、Geminiの［履歴］がオン | Geminiの会話が保存される設定が前提 |
+| Geminiのウェブアプリが使える地域 | 日本の店舗も対象 |
 | gemini.google.com だけで使える | スマホのGeminiアプリでは使えない。スマホでもブラウザで gemini.google.com を開けば使える |
 
 <figure class="post-figure"><img src="/media/images/gbp-ai-search/07_help_gemini_req.png" alt="ビジネス プロフィールのヘルプの Gemini ウェブアプリで管理するための必要なもの。プロフィールを1つのみ所有または管理していることなど" loading="lazy"><figcaption>Gemini でビジネス プロフィールを管理するのに必要なもの（ビジネス プロフィール ヘルプ）</figcaption></figure>
@@ -140,7 +188,7 @@ Googleマップの「[禁止または制限されているコンテンツ](https
 
 ## AIモードの自動通話と詳細設定
 
-Google 検索ヘルプの「[AI モードを使用してローカルの在庫状況と価格を確認する](https://support.google.com/websearch/answer/17104441?hl=ja&co=GENIE.Platform%3DDesktop)」によると、店のウェブサイトに予約枠や在庫が載っていない場合、AIモードは利用者の代わりに店へ電話して確かめます。GBPヘルプの「[Google からビジネスへの自動通話またはテキスト メッセージについて](https://support.google.com/business/answer/7690269?hl=ja)」はこの通話を一部の地域と言語に限った提供とし、英語で動いており、2026年10月19日時点で日本で使えるとの記載はありません。
+Google 検索ヘルプの「[AI モードを使用してローカルの在庫状況と価格を確認する](https://support.google.com/websearch/answer/17104441?hl=ja&co=GENIE.Platform%3DDesktop)」によると、店のウェブサイトに予約枠や在庫が載っていない場合、AIモードは利用者の代わりに店へ電話して確認します。GBPヘルプの「[Google からビジネスへの自動通話またはテキスト メッセージについて](https://support.google.com/business/answer/7690269?hl=ja)」はこの通話を一部の地域と言語に限った提供とし、地域として挙げているのは米国の一部の州で、2026年12月10日時点で日本で使えるとの記載はありません。
 
 自動通話を受けるかどうかは、GBPの詳細設定で決められます。GBPヘルプの「[プロフィールの詳細設定を管理する](https://support.google.com/business/answer/10737668?hl=ja)」では、その他アイコンから［ビジネス プロフィールの設定］の［詳細設定］に進むと、自動通話とテキスト メッセージの許可・拒否と、ほかのGoogleのサービスとのデータ共有を切り替えられます。
 
@@ -150,24 +198,31 @@ Google 検索ヘルプの「[AI モードを使用してローカルの在庫状
 
 GBPそのものは無料ですが、GBPヘルプの「[サードパーティと連携してビジネス プロフィールを管理するためのヒント](https://support.google.com/business/answer/7163406?hl=ja)」によると、管理を外部に頼む場合は多くが有料です。費用をかける前に、次の6つを社内で決めておくと、業者の提案を比べやすくなります。
 
-<figure class="post-figure"><img src="/media/images/gbp-ai-search/09_fig_decide.png" alt="社内で決める6つのことの図。誰のアカウントで持つか、Geminiに接続するか、誰が情報を直すか、クチコミの頼み方、自動通話を受けるか、何で測るか" loading="lazy"></figure>
+<figure class="post-figure"><img src="/media/images/gbp-ai-search/09_fig_decide.png" alt="社内で決める6つのことの図。誰のアカウントで持つか、Geminiに接続するか、誰が情報を直すか、クチコミの頼み方、自動通話を受けるか、何で計測するか" loading="lazy"></figure>
 
 | 決めること | 決める人の例 | 根拠になる公式ページ |
 |---|---|---|
 | メインのオーナーを誰のアカウントにするか | 経営者 | オーナーと管理者の役割 |
 | Geminiに接続するか | 経営者とマーケ担当 | Gemini ウェブアプリで管理する |
-| 営業時間・属性・写真を誰が直すか | 店舗の責任者 | ランキングのヒント |
+| 営業時間・属性・写真を誰が修正するか | 店舗の責任者 | ランキングのヒント |
 | クチコミの頼み方と返信の決まり | マーケ担当 | 投稿のポリシー |
 | 自動通話を許可するか | 店舗の責任者 | 詳細設定 |
-| 何で効果を測るか | マーケ担当 | パフォーマンス・Search Console |
+| 何で効果を計測するか | マーケ担当 | パフォーマンス・Search Console |
 
-### 効果の測り方
+### 効果の計測方法
 
-GBPヘルプの「[ビジネス プロフィールのパフォーマンスとインサイトを確認する](https://support.google.com/business/answer/9918094?hl=ja)」では、検索とマップでのプロフィールの閲覧数・クリック数などが見られます。[Googleアナリティクスにつなぐ](https://support.google.com/analytics/answer/16930347?hl=ja)こともできますが、どちらのヘルプにもAIモードから見られた分を分ける項目の説明はありません。
+GBPヘルプの「[ビジネス プロフィールのパフォーマンスとインサイトを確認する](https://support.google.com/business/answer/9918094?hl=ja)」では、検索とマップでのプロフィールの閲覧数・クリック数などが見られます。[Googleアナリティクスにつなぐ](https://support.google.com/analytics/answer/16930347?hl=ja)こともできますが、どちらのヘルプにもAIモードから見られた分を分ける項目の説明はありません。サイト側はSearch Consoleの[生成AIパフォーマンスレポート](https://support.google.com/webmasters/answer/16984139?hl=ja)で、AIによる概要とAIモードでサイトへのリンクが表示された回数を確認できます。Geminiアプリの分はこのレポートに含まれません。
 
-ウェブサイト側はAI機能での表示もSearch Consoleの検索タイプ「ウェブ」に含まれると検索セントラルが説明しています。**AI経由の数字が取れない部分は、自社の条件でAIモードとマップに相談に質問し、名前が挙がるかを毎月記録する**のが現実的な測り方です。
+| 見るもの | どこで見るか | 頻度の目安 |
+|---|---|---|
+| プロフィールの閲覧数・通話・ルート | GBPのパフォーマンス | 月1回 |
+| AIによる概要・AIモードでのサイトの表示 | Search Consoleの生成AIパフォーマンスレポート | 月1回 |
+| AIの答えに名前が挙がるか | AIモード・マップに相談・Gemini・ChatGPTに同じ質問 | 月1回 |
+| 外部の掲載先の情報が一致しているか | 予約サイト・ポータルの店舗ページ | 情報を変えた日 |
 
-業種ごとの考え方は[飲食店](/media/restaurant-ai-search/)・[クリニック](/media/clinic-ai-search/)・[建設・リフォーム](/media/construction-ai-search/)・[不動産](/media/real-estate-ai-search/)の記事にあります。
+**AI経由の数字が取れない部分は、自社の条件でAIに質問し、名前が挙がるかを日付つきで記録する**のが現実的な計測方法です。質問は地域名と業種だけのもの・自社の強みの条件を足したもの・店名を入れてどんな店かを聞くものの3つを用意し、都道府県でなく市区町村名や駅名を入れて毎月同じ文面で聞くと、答えの変化を追えます。地域がずれるときは市区町村や郵便番号を質問に入れるよう、ChatGPTのヘルプも案内しています。
+
+GBPの外の情報まで含めて、AIの答えでの紹介のされ方を計測し、公式サイトや外部の掲載先を修正する仕事は、nitoが[AIO対策・LLMO対策のコンサルティングと実行支援](/aio/)として請けています。あるSaaS企業の支援では、狙った質問の1つで3か月のうちにAIの答えで名前が挙がる割合が10％から45％になりました。
 
 ## 失敗しやすい例
 
@@ -183,47 +238,32 @@ AI対策のつもりで、GBPのガイドラインやポリシーに触れてし
 
 ### サイトとGBPで情報が食い違う
 
-GBPヘルプの「[Google がビジネス プロフィールとローカル検索結果の情報を入手する方法と、それらの用途](https://support.google.com/business/answer/2721884?hl=ja)」は、GBPの情報源に公式サイトなどの公開情報も挙げています。営業時間や料金がサイトとGBPで違うと、どちらが正しいか利用者には判断できません。片方を直したら、もう片方も同じ日に直します。
+GBPヘルプの「[Google がビジネス プロフィールとローカル検索結果の情報を入手する方法と、それらの用途](https://support.google.com/business/answer/2721884?hl=ja)」は、プロフィールの情報源に公式サイトなどの公開情報と、第三者がライセンスを持つデータを挙げています。Googleは自分のプロフィール以外からも店の情報を集めているため、営業時間や料金がサイトとGBPで違うと、どちらが正しいか利用者には判断できません。片方を修正したら、もう片方も同じ日に修正します。
 
 ## よくある質問
 
-### GoogleビジネスプロフィールにAI対策は必要ですか？
+### MEO業者のAI対策プランは続けるべきですか？
 
-AI専用の設定はありません。検索セントラルはAIによる概要とAIモードに特別な最適化は要らないとし、GBPの情報を最新に保つことを基本に挙げています。業種・営業時間・属性・説明文・写真を正確に埋めることが、Googleが挙げる基本です。
+業者が実際に何をしているかで決めます。営業時間や属性の更新、写真の追加、クチコミへの返信、外部の掲載先の点検をしているなら、AI検索の土台を整える作業でもあります。GBPヘルプは業者に頼む場合も月に1度は成果を確認するよう勧めており、月次の報告が地図の順位だけでプロフィールの中身が何か月も変わっていない契約は見直しの対象です。
 
-### ビジネスプロフィールはAIモードで使われますか？
+### Perplexityに店舗を載せるには何をすればよいですか？
 
-GoogleはAIモードがGBPのどの項目をどう使うかを公表していません。第三者のGMO TECHの調査は、日本語のローカル検索の延べ約44万回答のうち約7割で、Google上の店舗カードを参照したとみられる回答があったとしています。店舗カードにはGBPのほか、公式サイトなどの情報も入ります。
+Perplexityは一般の店舗の情報をどこから取るかを、ヘルプで説明していません。ホテルなど旅行の情報は提携したTripadvisorのクチコミを組み込むとTripadvisorが2025年1月9日に発表しています。公式サイトと、Tripadvisorを含む外部の掲載先の情報を統一し、実際にPerplexityで地域名つきの質問をして名前が挙がるかを記録するのが確かな方法です。
 
-### Googleマップのクチコミの要約は直せますか？
+### GeminiはGoogleマップのクチコミを読みますか？
 
-店舗側で書き換える方法はヘルプに載っていません。編集者による概要も編集できず、要約やプレイス トピックの元はクチコミです。無関係な内容が出ている場合は、マップアプリの［概要を報告］から報告できます。
+Geminiアプリのヘルプは、Googleマップの公開情報で場所の評価や営業時間を確認できると書いていますが、クチコミの本文を答えにどう使うかは書いていません。GeminiとGoogleマップがつながっていても、Geminiからクチコミを追加することはできません。
 
-### ビジネスプロフィールの説明文はAIで作れますか？
+### 複数の店舗を持つ会社は何から始めればよいですか？
 
-作れます。編集画面の［説明の候補を見る］で候補が出ますが、一部の地域と言語だけの機能で、ヘルプは正確さを確かめてから使うよう求めています。
-
-### ビジネスプロフィールはGeminiで管理できますか？
-
-条件つきで可能です。gemini.google.com でGBPを接続すると、営業時間の更新やクチコミへの返信の下書きを頼めます。提供は段階的で、まだ出ないアカウントもある点に注意が必要です。
-
-### 複数店舗のプロフィールもGeminiにつなげますか？
-
-2026年10月19日時点のヘルプでは、つなげません。条件はオーナー確認済みのGBPを1つだけ所有または管理していることです。仕事用のGoogleアカウントも対象外です。
-
-### ビジネスプロフィールでAI経由の数は分かりますか？
-
-パフォーマンスの画面のヘルプに、AIモードから見られた分を分ける説明はありません。閲覧数・通話・ルートの全体の動きを見ながら、AIモードとマップに相談に自社の条件で質問して、名前が挙がるかを記録します。
-
-### ビジネスプロフィールの管理を業者に頼めますか？
-
-頼めます。GBPヘルプは経験のある業者を選ぶこと、一度に1社と組むこと、パフォーマンスの数字を共有してもらうことを勧めています。上位表示を保証する業者は注意すべき兆候のひとつです。
+店舗ごとに、GBPの情報を修正する担当と、外部の掲載先の一覧を先に決めます。GeminiからGBPを管理する機能は、オーナー確認済みのプロフィールを複数管理しているアカウントでは使えないため、複数店舗の更新は今までどおりGBPの管理画面か業者の運用で回すことになります。
 
 ## 出典
 
-いずれも2026年10月19日に取得しました。
+いずれも2026年10月19日に取得し、「最適化する」のガイド、Gemini ウェブアプリで管理する、自動通話、情報を入手する方法、Geminiアプリの場所の検索、OpenAIのヘルプ、生成AIパフォーマンスレポートは2026年12月10日に確認し直しました。
 
-- Google 検索セントラル「[AI 機能とウェブサイト](https://developers.google.com/search/docs/appearance/ai-features?hl=ja)」
+- Google 検索セントラル「[Google 検索の生成 AI 機能向けにウェブサイトを最適化する](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=ja)」（2026年12月9日更新）
+- Search Console ヘルプ「[生成 AI パフォーマンス レポート（検索）](https://support.google.com/webmasters/answer/16984139?hl=ja)」
 - Google ビジネス プロフィール ヘルプ
   - 「[Google のローカル検索結果のランキングを改善するヒント](https://support.google.com/business/answer/7091?hl=ja)」
   - 「[Google マップに表示されるビジネスの概要について](https://support.google.com/business/answer/6088158?hl=ja)」
@@ -238,12 +278,16 @@ GoogleはAIモードがGBPのどの項目をどう使うかを公表していま
   - 「[Google に掲載するビジネス情報のガイドライン](https://support.google.com/business/answer/3038177?hl=ja)」
   - 「[Google がビジネス プロフィールとローカル検索結果の情報を入手する方法と、それらの用途](https://support.google.com/business/answer/2721884?hl=ja)」
 - マップユーザーの投稿コンテンツに関するポリシー「[禁止または制限されているコンテンツ](https://support.google.com/contributionpolicy/answer/7400114?hl=ja)」
-- Google Japan Blog「[Google 検索における「AI モード」を日本語で提供開始](https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/)」（2025年9月9日）
+- Gemini アプリ ヘルプ「[Gemini アプリで場所や経路の検索をする](https://support.google.com/gemini/answer/16622866?hl=ja&co=GENIE.Platform%3DDesktop)」
 - Google 検索ヘルプ「[AI モードを使用してローカルの在庫状況と価格を確認する](https://support.google.com/websearch/answer/17104441?hl=ja&co=GENIE.Platform%3DDesktop)」
 - アナリティクス ヘルプ「[Google ビジネス プロフィール（GBP）を Google アナリティクスに接続する](https://support.google.com/analytics/answer/16930347?hl=ja)」
 - Google Maps Platform「[AI によるクチコミの要約](https://developers.google.com/maps/documentation/places/web-service/review-summaries?hl=ja)」
+- Google Japan Blog「[Google 検索における「AI モード」を日本語で提供開始](https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/)」（2025年9月9日）
 - Google Japan Blog「[Google マップの新機能で、お出かけをもっとスムーズに](https://blog.google/intl/ja-jp/products/explore-get-answers/maps-gemini-tips/)」（2026年2月13日）
 - Google Japan Blog「[Google マップの新機能「マップに相談」を日本で提供開始](https://blog.google/intl/ja-jp/products/connect-communicate/japanese-ask-maps/)」（2026年8月7日）
 - Google Japan Blog「[AI を活用した Google マップのクチコミなどの信頼維持に向けた取り組み](https://blog.google/intl/ja-jp/products/explore-get-answers/google-business-profiles-ai-fake-reviews/)」（2025年5月27日）
 - Google Blog「[Save time and grow your business with new Gemini tools](https://blog.google/innovation-and-ai/products/gemini-app/gemini-features-for-businesses/)」（2026年6月10日）
+- OpenAI Help Center「[Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-chatgpt-search)」
+- Yelp Official Blog「[Yelp Brings Reservations and Waitlist to ChatGPT](https://blog.yelp.com/news/yelp-chatgpt-integration/)」（2026年8月10日）
+- Tripadvisor Group「[Tripadvisor Group and Perplexity Partner to Reimagine Travel Planning…](https://tripadvisor.mediaroom.com/press-releases?item=126807)」（2025年1月9日）
 - GMO TECH「[AIがお店を探すとき、頼りにしている情報は何か](https://prtimes.jp/main/html/rd/p/000005478.000000136.html)」（PR TIMES、2026年8月6日）
