@@ -18,7 +18,7 @@ Googleは2026年10月に生成AIコンテンツのガイダンスを更新し、
 :::takeaways
 - ChatGPTやGeminiで速くなるのは**キーワード案・構成・下書き・タイトルと説明文・構造化データの作業**で、単体では検索ボリュームや順位の実数・一次情報は出せない
 - Googleが問うのは作り方でなく価値で、**公開前の事実確認はtitle・説明文・構造化データ・altまで人が行う**とガイダンスに書かれている
-- AIに引用されるかは別の作業で、**ChatGPTはOAI-SearchBotの許可、GeminiとGoogleのAI検索はGoogleの索引とGoogle-Extendedの設定が入口**
+- AIに引用されるかは別の作業で、**ChatGPTはOAI-SearchBotの許可、GeminiアプリはGoogleの索引とGoogle-Extendedの設定、AIによる概要とAIモードはGoogleの索引とSearch Consoleの検索の生成AI設定が入口**
 :::
 
 ## ChatGPT・GeminiのSEO対策は2つに分かれる
@@ -187,7 +187,7 @@ OpenAIのヘルプも、ChatGPTの検索結果や引用は不完全だったり�
 
 ChatGPTの個人向けプラン（無料版・Plus・Pro）は、初期の設定では会話がモデルの学習に使われ、設定のデータコントロールで「すべての人のためにモデルを改善する」をオフにすると、新しい会話は学習に使われません。ChatGPT BusinessとEnterpriseは、OpenAIのエンタープライズプライバシーのページで、既定ではデータを学習に使わないとされています。
 
-Geminiも、個人のGoogleアカウントか会社の契約かで扱いが違います。Geminiアプリのプライバシー ハブによると、個人のアカウントでは［Gemini の履歴］の設定で、自分のデータを生成AIモデルのトレーニングに使うことを許可するかを管理でき、オフにしても今後のチャットは2か月ほど保存されるとのことです。Google WorkspaceのGeminiは、Workspaceのプライバシー ハブで、内容を人がレビューせず、許可なくドメインの外でトレーニングに使わないとされています。
+Geminiも、個人のGoogleアカウントか会社の契約かで扱いが違います。Geminiアプリのプライバシー ハブによると、個人のアカウントでは［Gemini の履歴］の設定で、自分のデータを生成AIモデルのトレーニングに使うことを許可するかを管理でき、オフにしても今後のチャットは2か月ほど保存されるとのことです。Google WorkspaceのGeminiアプリは、Workspaceのプライバシー ハブによると、ほとんどのエディションでWorkspaceのコアサービスに入り、内容を人がレビューせず、許可なくドメインの外でトレーニングに使わないとされています。扱いは契約のエディションで変わるため、自社の契約も確認します。
 
 **学習に使われないことと、何を入れてもよいことは別の話です。** 未公開の商品情報・顧客の名前・Search Consoleやアクセス解析の生データのうち、何を入れてよいかは社内で決めておきます。設定の手順は[ChatGPTに学習させない設定](/media/chatgpt-training-off/)、会社向けプランの違いは[ChatGPT Businessとは](/media/chatgpt-business/)と[Google WorkspaceのGeminiとは](/media/google-workspace-gemini/)にあります。
 
@@ -228,11 +228,9 @@ Google 検索セントラルの「Google 検索の生成 AI 機能向けにウ�
 
 **robots.txtでGoogle-Extendedを止めていると、Geminiアプリなど検索以外のGoogleの生成AIで、自社のページが回答の根拠（グラウンディング）に使われません。** GoogleのGoogle-Extendedの説明ページによると、この設定は検索の登録と順位には影響せず、AIによる概要とAIモードで使うかはSearch Consoleの検索の生成AI設定で管理します。学習用のボットをまとめて止めている会社は、robots.txtのこの行と、Search Consoleの設定の両方を先に確認してください。
 
-<figure class="post-figure"><img src="/media/images/gemini-seo/gmseo_03_cite.png" alt="GeminiとAI検索に引用されるまでの4つ。Googleの索引に載る、Google-Extendedを確認する、見込み客の問いに答えるページを持つ、同じ問いを何度か聞いて記録する" loading="lazy"></figure>
-
 Geminiアプリが引用元を選ぶ基準は公開されていないため、ChatGPTと同じく、見込み客の問いに答えるページと第三者のページでの書かれ方が社名の挙がり方を左右します。Geminiアプリのソースボタンの見方は[Gemini・Perplexityに自社が引用されるには](/media/gemini-perplexity-citation/)、AIモードがページを選ぶ仕組みは[AIモードのSEO対策](/media/ai-mode-seo/)、AIによる概要の条件とチェックリストは[AI Overview対策とは](/media/cited-by-ai-overviews/)にあります。
 
-問いの設計と毎日の記録には手間がかかります。nitoのLLMO支援では、見込み客がAIに聞く問いを決めて回答を毎日記録し、引用元を読んでページを修正するところまで受けています。SaaS企業の支援では3か月でAIでの言及率が10%から45%に上がり、士業の支援では新しいページが公開3日後からGeminiとAIモードの回答の引用元に入りました。社内で回す余力がなければ、[AIO対策・LLMO対策のコンサルティングと実行支援](/aio/)の内容を見てください。
+問いの設計と毎日の記録には手間がかかります。nitoのLLMO支援では、見込み客がAIに聞く問いを決めて回答を毎日記録し、引用元を読んでページを修正するところまで受けています。SaaS企業の支援では狙った質問の1つで、3か月のうちにAIでの言及率が10%から45%に上がり、士業の支援では新しいページが公開3日後からGeminiとAIモードの回答の引用元に入りました。社内で回す余力がなければ、[AIO対策・LLMO対策のコンサルティングと実行支援](/aio/)の内容を見てください。
 
 ## よくある質問
 
