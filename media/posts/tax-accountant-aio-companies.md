@@ -1,8 +1,9 @@
 ---
-title: 【2026年12月】士業におすすめのAIO対策会社7選・税理士や弁護士など5つの士業で変わる選び方
+title: 【2026年12月】士業におすすめのAIO対策会社8選・税理士や弁護士など5つの士業で変わる選び方
 date: 2026-10-14
+modified: 2026-12-11
 category: AI検索対策
-description: 士業事務所のAI検索対策（AIO対策）を頼める7社を、士業向けのメニューと公開料金で比べました。税理士・弁護士・社労士・司法書士・行政書士で変わる相談のされ方と広告の決まりから、選び方も整理しています。
+description: 士業事務所のAI検索対策（AIO対策）を頼める8社を、士業向けのメニューと公開料金で比べました。税理士・弁護士・社労士・司法書士・行政書士で変わる相談のされ方と広告の決まりから、選び方も整理しています。
 keyword: 士業 aio対策
 cover_tag: 支援会社の比較
 cover_headline: 士業のAIO対策会社
@@ -11,7 +12,7 @@ cover_sub: 5つの士業で変わる選び方
 
 士業事務所がAIO対策（AI検索対策）を外部に依頼するなら、**士業ごとの広告規制に沿ってページの制作まで行い、AIの回答に名前が出たかだけでなく実際の問い合わせ件数で効果を評価する会社**を選ぶのがおすすめです。問い合わせの増加まで伴走支援する会社、法律事務所に特化した会社、Googleマップの集客まで扱う会社など、士業向けの支援内容は会社ごとに異なります。
 
-この記事は株式会社nitoが書いています。士業向けのページや料金を公式サイトに掲載している6社を2026年12月1日に確認し、自社のnitoは2番目に並べました。
+この記事は株式会社nitoが書いています。士業向けのページや料金を公式サイトに掲載している7社を2026年12月に確認し、自社のnitoは2番目に並べました。
 
 :::takeaways
 - 問い合わせの増加まで伴走支援を受けるならnito、法律事務所に特化するならベンパル、Googleマップと相談室の見せ方まで含めるならTufe Company、月5万円からの伴走で始めるならMesutと、**士業向けの支援内容によって候補が分かれる**
@@ -21,9 +22,9 @@ cover_sub: 5つの士業で変わる選び方
 - 効果はAIに名前が出た割合だけでなく、**顧問契約・相続手続き・許認可申請など、増やしたい依頼の問い合わせ件数**で評価する
 :::
 
-## 士業におすすめのAIO対策会社7選の比較表
+## 士業におすすめのAIO対策会社8選の比較表
 
-nito以外の6社の選定基準は、士業向けの専用ページを持つか、士業を対象に含むと公式サイトに掲載していることです。nito以外は士業向けのメニューが具体的な会社から順に並べ、nitoは2番目に載せています。
+nito以外の7社の選定基準は、士業向けの専用ページを持つか、士業を対象に含むと公式サイトに掲載していることです。nito以外は士業向けのメニューが具体的な会社から順に並べ、nitoは2番目に載せています。
 
 <!-- table:even -->
 | 会社 | 士業向けの支援内容 | 公式サイトの料金 | 向いている事務所 |
@@ -34,11 +35,12 @@ nito以外の6社の選定基準は、士業向けの専用ページを持つか
 | 合同会社ウノマス | 士業事務所のAI検索・SEO・Googleマップを同じ担当者が支援 | 月10万・20万・35万円（税別、初期10万円、6ヶ月〜） | 地域名で検索される相談が多い事務所 |
 | 株式会社Mesut | 弁護士・税理士・司法書士・行政書士など士業ごとの専用ページ | 無料診断・スポット10万円〜・伴走 月5万円〜（税別）・メントリAIO 月10万円〜 | 予算を抑えて一部の施策から始めたい事務所 |
 | 株式会社Tufe Company（Robots Visible） | 士業事務所のGoogleマップ・相談室の360°写真・AI検索を一体で設計 | 一括12万8,000円・月3万9,800円〜（税込） | 来所での相談が多い事務所 |
+| フォワードX株式会社（士業AIO支援） | 弁護士・税理士・社労士など専門分野ごとに相談者の質問を設計し、記事を制作 | 無料診断・ベーシック 月15万円・プロフェッショナル 月30万円（税別、3ヶ月〜） | 相談の獲得とあわせて採用でもAIに選ばれたい事務所 |
 | 株式会社アドメディカル | 司法書士・税理士・行政書士などの士業を対象に含む名古屋の会社 | 記載なし | 東海地方の支援会社を探している事務所 |
 
 **料金を公開している会社でも、記事の制作やサイトの改修は別料金の場合がある**ため、見積もりでは含まれる範囲を統一して比較してください。業種を問わず幅広く比較したい場合は[AIO対策会社おすすめ21選](/media/aio-taisaku-companies/)にまとめています。
 
-## 士業向けのAIO対策会社7社の特徴
+## 士業向けのAIO対策会社8社の特徴
 
 各社の公式サイトに掲載されている士業向けの支援内容と料金を、1社ずつ整理しました。
 
@@ -85,7 +87,13 @@ nito以外の6社の選定基準は、士業向けの専用ページを持つか
 
 料金は撮影・Googleマップの整備・現状診断をまとめた12万8,000円、毎月の運用が月3万9,800円（6ヶ月〜）、AIの回答の監視と引用対策まで含めると月7万9,800円（12ヶ月〜）で、いずれも税込です。順位や成果は保証せず、計測する指標を事前に合意するとしています。税理士事務所向けのLLMO対策のページも別にあります。相談前の疑問に答える記事は、AIが下書きを作成し先生が監修する前提です。
 
-### 7. 株式会社アドメディカル
+### 7. フォワードX株式会社
+
+**弁護士・税理士・社労士などの士業事務所向けに「士業AIO支援」を提供し、相談者がAIにする質問を専門分野ごとに設計しています。** 主要なAIで事務所が言及・引用・推薦されている状況と、競合の事務所と比べた露出の割合（SOV）を調べたうえで、記事の制作とFAQ・構造化データの改善を進めます。各士業の広告規程を踏まえてコンテンツを制作するとFAQで案内しており、求職者がAIで事務所を探す場面に向けた採用の情報設計も扱っています。
+
+料金は新規記事が月3本までのベーシックが月15万円、月10本まででAI経由の流入数の分析も含むプロフェッショナルが月30万円で、いずれも税別です。FAQ・構造化データの扱いはベーシックが提案まで、プロフェッショナルが対応までです。無料診断があり、契約は3ヶ月からです。初期費用は全業種向けのAIO支援のページのFAQで、かからないと案内しています。AIの回答での表示や推奨は保証しないとしています。
+
+### 8. 株式会社アドメディカル
 
 **名古屋市を拠点に、司法書士・税理士・行政書士などの士業を対象に含むLLMO対策を提供しています。** コンテンツの改善、構造化データやFAQによるサイト改善、AIの回答の分析レポート、新規記事の制作を組み合わせ、SEOやGoogleマップの改善も一括で対応します。
 
@@ -183,4 +191,4 @@ nitoが支援した士業事務所では、新しいページが公開3日でAI�
 - 法務省「[相続登記の申請義務化について](https://www.moj.go.jp/MINJI/minji05_00599.html)」「[住所等変更登記の義務化について](https://www.moj.go.jp/MINJI/minji05_00693.html)」
 - 神奈川県司法書士会「[神奈川県司法書士会会則](https://www.shiho.or.jp/wp-content/uploads/2023/06/9636f9a5dcb9df86ac800f06572f11f2.pdf)」（第92条）
 - 日本行政書士会連合会「[行政書士職務基本規則](https://www.gyosei.or.jp/about/organization/law)」（第17条・第24条）
-- 各社の公式ページ（2026年12月1日確認）: <a href="https://benpal-legal.com/services/aio-llmo/" rel="nofollow noopener" target="_blank">ベンパル AIO/LLMO支援</a>・検索順位の海賊「<a href="https://search-engine-pirates.co.jp/service/ai-search-consulting/industry/shigyo/" rel="nofollow noopener" target="_blank">士業のAIO・LLMO対策</a>」「<a href="https://search-engine-pirates.co.jp/service/ai-search-consulting/" rel="nofollow noopener" target="_blank">AIOコンサルティング</a>」・ウノマス「<a href="https://unomas.jp/lp-shigyou/" rel="nofollow noopener" target="_blank">士業事務所のWeb集客</a>」・Mesut「<a href="https://mesut.co.jp/llmo-shigyo/" rel="nofollow noopener" target="_blank">士業のLLMO対策</a>」「<a href="https://mesut.co.jp/service/llmo/lawyer/" rel="nofollow noopener" target="_blank">弁護士のLLMO対策</a>」・Robots Visible「<a href="https://robotsvisible.com/sales/shihou/" rel="nofollow noopener" target="_blank">士業事務所</a>」・Tufe Company「<a href="https://tufecompany.co.jp/industries/tax-accountant-llmo" rel="nofollow noopener" target="_blank">税理士事務所のLLMO対策</a>」・アドメディカル「<a href="https://ad-tomedical.co.jp/llmo%e5%af%be%e7%ad%96/" rel="nofollow noopener" target="_blank">LLMO対策・GEO対策・AIO対策</a>」
+- 各社の公式ページ（2026年12月1日確認、フォワードXは12月11日確認）: <a href="https://benpal-legal.com/services/aio-llmo/" rel="nofollow noopener" target="_blank">ベンパル AIO/LLMO支援</a>・検索順位の海賊「<a href="https://search-engine-pirates.co.jp/service/ai-search-consulting/industry/shigyo/" rel="nofollow noopener" target="_blank">士業のAIO・LLMO対策</a>」「<a href="https://search-engine-pirates.co.jp/service/ai-search-consulting/" rel="nofollow noopener" target="_blank">AIOコンサルティング</a>」・ウノマス「<a href="https://unomas.jp/lp-shigyou/" rel="nofollow noopener" target="_blank">士業事務所のWeb集客</a>」・Mesut「<a href="https://mesut.co.jp/llmo-shigyo/" rel="nofollow noopener" target="_blank">士業のLLMO対策</a>」「<a href="https://mesut.co.jp/service/llmo/lawyer/" rel="nofollow noopener" target="_blank">弁護士のLLMO対策</a>」・Robots Visible「<a href="https://robotsvisible.com/sales/shihou/" rel="nofollow noopener" target="_blank">士業事務所</a>」・Tufe Company「<a href="https://tufecompany.co.jp/industries/tax-accountant-llmo" rel="nofollow noopener" target="_blank">税理士事務所のLLMO対策</a>」・アドメディカル「<a href="https://ad-tomedical.co.jp/llmo%e5%af%be%e7%ad%96/" rel="nofollow noopener" target="_blank">LLMO対策・GEO対策・AIO対策</a>」・フォワードX「<a href="https://forwardx.net/aio-shigyo/" rel="nofollow noopener" target="_blank">士業AIO支援</a>」「<a href="https://forwardx.net/aio/" rel="nofollow noopener" target="_blank">AIO支援サービス</a>」
