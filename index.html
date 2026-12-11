@@ -601,18 +601,6 @@
             font-family: var(--font-heading-jp);
             color: var(--color-text);
             letter-spacing: -0.02em;
-            clip-path: inset(0 100% 0 0);
-        }
-
-        .hero.animated .hero-title,
-        .hero.animated .hero-subtitle {
-            animation: heroTitleReveal 1.1s cubic-bezier(.65, 0, .35, 1) 1.2s forwards;
-        }
-
-        @keyframes heroTitleReveal {
-            to {
-                clip-path: inset(0 0 0 0);
-            }
         }
 
         .hero-subtitle {
@@ -621,7 +609,6 @@
             color: var(--color-text-light);
             margin-top: 40px;
             line-height: 1.6;
-            clip-path: inset(0 100% 0 0);
         }
 
         /* h1 の頭に置く会社名とサービス名。見た目は小さいラベル、検索とAIには h1 の一部として読ませる */
