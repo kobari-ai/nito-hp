@@ -9,7 +9,7 @@ cover_headline: BtoB SaaS・システム開発のAIO対策会社
 cover_sub: デモの申し込みを増やす選び方
 ---
 
-BtoB SaaS企業がAIO対策（AI検索対策）を依頼するなら、**資料請求・デモ・無料トライアルの申し込みを種類ごとに計測し、AI経由で増えた件数を報告する会社**がおすすめです。資料請求・デモの申し込みの増加まで伴走支援を受けるならnito、比較サイトへの掲載まで依頼したいならandmediaやニュートラルワークスが候補です。
+BtoB SaaS企業がAIO対策（AI検索対策）を依頼するなら、**資料請求・デモ・無料トライアルの申し込みを種類ごとに計測し、AI経由で増えた件数を報告する会社**がおすすめです。資料請求・デモの申し込みの増加まで伴走支援を受けるならnito、比較サイトへの掲載まで依頼したいならand mediaやニュートラルワークスが候補です。
 
 この比較はAI検索対策を支援する株式会社nitoが運営するメディアの記事で、自社は2番目に掲載しています。ほかの6社は2026年12月1日に各社の公式サイトで確認した内容です。後半ではBtoB全般のLLMO対策と、受託開発のシステム開発会社で異なる点も解説します。
 
@@ -47,7 +47,7 @@ BtoB SaaS企業がAIO対策（AI検索対策）を依頼するなら、**資料�
 
 SaaSには資料請求・デモの予約・無料トライアル・料金の問い合わせと、検討の段階が異なる申し込みの窓口が並びます。AIの回答で知った人が比較サイトや社名の検索を経由して申し込むこともあり、アクセス解析の参照元だけではAI経由の申し込みが検索や直接の流入に紛れてしまいます。**フォームで認知経路を質問し、申し込みの種類ごとに計測しないと、どの施策が売上につながったか判断できません。**
 
-計測の項目として公式サイトに掲げているのは、ナイル・LANY・SEデザインがAI経由のコンバージョン、andmedia（IT・SaaS向けのページ）がデモ予約とCRMで確認した商談、IDEATECHが問い合わせ数と商談化率、ニュートラルワークスが問い合わせ数です。
+計測の項目として公式サイトに掲げているのは、ナイル・LANY・SEデザインがAI経由のコンバージョン、and media（IT・SaaS向けのページ）がデモ予約とCRMで確認した商談、IDEATECHが問い合わせ数と商談化率、ニュートラルワークスが問い合わせ数です。
 
 ## BtoB SaaS企業におすすめのAIO対策会社7社の比較
 
@@ -59,7 +59,7 @@ IT・SaaS向けのページかSaaS・IT企業の支援事例を公式サイト�
 | 株式会社SEデザイン | BtoB企業向けのLLMO診断。IT・SaaS・エンタープライズ向けの実績を記載 | 診断と伴走支援（施策の実行と制作はオプション） | 診断50万円〜、伴走支援30万円〜（1製品） |
 | 株式会社nito | SaaS企業の支援で、AI検索で知った人の割合が5ヶ月で約6.7倍 | ページの制作から公開後の週次の改善、AI経由の申し込みの計測まで | 個別見積もり（現状分析は無料） |
 | ナイル株式会社 | 大手セキュリティ開発会社の案件で引用率48.4% | 計測と改善施策、コンテンツ制作、外部メディアへの掲載交渉 | 月30万円〜（SEOとセットは月60万円〜） |
-| andmedia株式会社 | IT・SaaS向けAEO対策のページと診断クラウドの事例 | 観測・相談から記事制作、掲載営業まで（プランによる） | 初月総額30万円、2か月目以降 月5万〜50万円〜（税抜） |
+| and media株式会社 | IT・SaaS向けAEO対策のページと診断クラウドの事例 | AI検索での推薦状況の分析から、比較記事制作・外部メディア掲載まで一貫支援 | 初月総額30万円、2か月目以降 月5万〜50万円〜（税抜） |
 | 株式会社LANY | 法人向けクラウドやタレントマネジメントの事例 | 分析と要件定義、実行のディレクション | サービス資料で案内 |
 | 株式会社IDEATECH | BtoB向けLLMO戦略支援 | 調査リリースと業界紙・全国紙への掲載 | 記載なし（コンサルのみは6カ月から） |
 | 株式会社ニュートラルワークス | SaaS業界特化のAI検索対策のページ | 外部施策に加え、構造化データの実装や比較コンテンツの制作 | 月30万円〜（税別）、6ヶ月〜 |
@@ -105,13 +105,15 @@ SaaSの申し込みは比較サイトや社名の検索を経由して届くた�
 - **向いている会社**: オウンドメディアの記事が多く、SEOとAI検索対策を1つの窓口に依頼したいSaaS企業
 - **料金**: LLMO単体 月30万円〜、SEOとセット 月60万円〜
 
-### 4. andmedia株式会社
+### 4. and media株式会社
 
-andmediaはSEOとコンテンツ制作の会社で、BtoB向けのand AEOのほかに「IT・SaaS向けAEO（AIO／LLMO）対策」のページを公開しています。SaaSでは機能・料金・連携・セキュリティの情報をプラン別に確認し、外部の比較記事に残る古い料金や対応していない連携の記載まで調査して更新を支援します。
+and media株式会社は、SEO・AEO対策を通じてBtoB企業の集客を支援するWebマーケティング会社です。AEO（AI検索最適化）サービス「and AEO」を提供しており、ChatGPTやGemini、GoogleのAI Overviewsなどで自社サービスが推薦されるためのコンサルティングを実施しています。
 
-公開事例では診断クラウド「ヨミトル」で外部比較メディアへの記事掲載などを行い、AIモードとGeminiで1番目、ChatGPTで2番目に紹介された回答例を掲載しています。自社でもBtoB比較メディアを運営しており、記事の制作と掲載営業は月30万円のActionプラン以上で選択して実行する形です。最低契約期間はページによって3ヶ月と6か月の記載があるため、契約前に確認が必要です。
+AI検索における自社と競合の推薦状況を分析し、AIが理解しやすいサイト構造の整備や、比較記事の制作、第三者メディアへの掲載まで一貫して支援できる点が強みです。
 
-- **向いている会社**: ITreviewやBOXILなど比較媒体への掲載と更新まで含めて依頼したいSaaS企業
+AI検索での認知拡大だけでなく、比較・検討段階の見込み顧客からの問い合わせや商談獲得を強化したいSaaS企業に向いています。
+
+- **向いている会社**: ChatGPT・GeminiなどのAI検索で自社サービスの推薦を増やし、商談・リード獲得につなげたい企業
 - **料金**: 初月総額30万円、2か月目以降 月5万円（観測と相談）〜50万円〜（税抜）
 
 ### 5. 株式会社LANY
@@ -211,7 +213,7 @@ BtoBのLLMO対策の依頼先は、調査リリースや比較メディアで外
 
 ### ITreviewやBOXILへの掲載も依頼できますか？
 
-依頼できる会社はあります。andmediaは初期施策でBOXIL・ITreview・イプロスなどの掲載媒体を洗い出し、外部メディアへの掲載営業はActionプラン以上で選択して実行する仕組みです。ニュートラルワークスはG2・Capterra・ITreviewなどでの評価の獲得を施策に挙げています。どの媒体まで誰が対応するかは契約前に確認してください。
+依頼できる会社はあります。and mediaは初期施策でBOXIL・ITreview・イプロスなどの掲載媒体を洗い出し、外部メディアへの掲載営業はActionプラン以上で選択して実行する仕組みです。ニュートラルワークスはG2・Capterra・ITreviewなどでの評価の獲得を施策に挙げています。どの媒体まで誰が対応するかは契約前に確認してください。
 
 ### 言及率が上がればデモや商談も増えますか？
 
@@ -227,4 +229,4 @@ BtoBのLLMO対策の依頼先は、調査リリースや比較メディアで外
 - HubSpot Japan「[日本のBtoB購買に関する意識・実態調査2026](https://www.hubspot.jp/hubfs/APAC_JAPAN/6.%20press%20release/%E3%80%90%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%80%91HubSpot%20Japan%E3%81%8C%E3%80%8C%E6%97%A5%E6%9C%AC%E3%81%AEBtoB%E8%B3%BC%E8%B2%B7%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%20%E6%84%8F%E8%AD%98%E3%83%BB%E5%AE%9F%E6%85%8B%E8%AA%BF%E6%9F%BB2026%E3%80%8D%E3%82%92%E7%99%BA%E8%A1%A8.pdf)」（2026年7月16日発表。調査期間2026年6月11日〜16日、1,573名）
 - 論文「[Auditing AI-Generated Product Recommendations](https://arxiv.org/abs/2609.18729)」（2026年9月公開）
 - 発注ナビ「[公式サイト](https://hnavi.co.jp/)」・比較ビズ「[公式サイト](https://www.biz.ne.jp/)」（2026年12月1日確認）
-- 各社の公式サイトのサービスページ（2026年12月1日確認）: <a href="https://www.sedesign.co.jp/service/llmo/" rel="nofollow noopener" target="_blank">SEデザイン LLMO診断・伴走支援</a>・<a href="https://www.seohacks.net/service/llmo-consulting/" rel="nofollow noopener" target="_blank">ナイル LLMOコンサルティング</a>・<a href="https://andmedia.co.jp/aeo/saas/" rel="nofollow noopener" target="_blank">andmedia IT・SaaS向けAEO対策</a>と<a href="https://andmedia.co.jp/and-llmo/" rel="nofollow noopener" target="_blank">and AEO</a>・<a href="https://www.lany.co.jp/service/digitalmarketing/llmo" rel="nofollow noopener" target="_blank">LANY LLMOコンサルティング</a>・<a href="https://ideatech.jp/service/idea-llmo/" rel="nofollow noopener" target="_blank">IDEATECH IDEA LLMO</a>・<a href="https://n-works.link/llmo-saas" rel="nofollow noopener" target="_blank">ニュートラルワークス SaaS業界特化 AI検索対策</a>
+- 各社の公式サイトのサービスページ（2026年12月1日確認）: <a href="https://www.sedesign.co.jp/service/llmo/" rel="nofollow noopener" target="_blank">SEデザイン LLMO診断・伴走支援</a>・<a href="https://www.seohacks.net/service/llmo-consulting/" rel="nofollow noopener" target="_blank">ナイル LLMOコンサルティング</a>・and media <a href="https://andmedia.co.jp/aeo/" rel="nofollow noopener" target="_blank">and AEO</a>・<a href="https://www.lany.co.jp/service/digitalmarketing/llmo" rel="nofollow noopener" target="_blank">LANY LLMOコンサルティング</a>・<a href="https://ideatech.jp/service/idea-llmo/" rel="nofollow noopener" target="_blank">IDEATECH IDEA LLMO</a>・<a href="https://n-works.link/llmo-saas" rel="nofollow noopener" target="_blank">ニュートラルワークス SaaS業界特化 AI検索対策</a>
