@@ -1040,6 +1040,7 @@
             // Keep selected radio text readable in spreadsheet.
             payload.role = contactForm.querySelector('input[name="role"]:checked')?.parentElement.textContent.trim() || '';
             payload.referral = contactForm.querySelector('input[name="referral"]:checked')?.parentElement.textContent.trim() || '';
+            const categoryValue = contactForm.querySelector('input[name="category"]:checked')?.value || '';
             payload.category = contactForm.querySelector('input[name="category"]:checked')?.parentElement.textContent.trim() || '';
             payload.timestamp = new Date().toISOString();
 
@@ -1068,9 +1069,12 @@
                 document.getElementById('role-other-detail').style.display = 'none';
                 document.getElementById('referral-other-detail').style.display = 'none';
                 setStatus('送信が完了しました。お問い合わせありがとうございます。');
-                // GA4 キーイベント: 送信が保存できたときだけ1回送る（失敗時は送らない）
+                // GA4: 送信が保存できたときだけ1回送る（失敗時は送らない）
+                // 業務提携・営業とイベント参加依頼は partner_contact（キーイベントにしない）、
+                // それ以外の相談だけ generate_lead（キーイベント）で数える（2026-12-14 希一さん）
                 if (typeof gtag === 'function') {
-                    gtag('event', 'generate_lead', {
+                    const leadEvent = ['partnership', 'event'].includes(categoryValue) ? 'partner_contact' : 'generate_lead';
+                    gtag('event', leadEvent, {
                         form_name: 'contact',
                         lead_category: payload.category || '',
                         lead_referral: payload.referral || ''
