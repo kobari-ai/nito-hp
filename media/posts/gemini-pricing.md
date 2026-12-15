@@ -67,7 +67,7 @@ Geminiアプリの上限は、使った回数ではありません。公式ヘ�
 
 2026年10月9日から順に、選べるモデルがプランで分かれます。ヘルプ「[Gemini モデルへのアクセスと使用量上限の変更](https://support.google.com/gemini/answer/17004136?hl=ja)」の表では、**プランなしは「自動」（自分で選べるのはFlash-Liteだけ）、AI PlusはFlash-LiteとFlash、AI ProとUltraは3つすべて**です。AI Plusの適用日はメールで知らされ、10月10日の料金ページのPlusの欄にはまだ3.1 Proへのアクセスが載っています。使用量上限のページにあったモデルの表は、10月14日に消えました。変わる範囲は[Gemini Flash-Liteとは](/media/gemini-flash-lite/)で詳しく扱っています。
 
-無料で使える機能も多く、Canvas、Gem、Deep Research、画像生成、音楽生成、アプリ連携は無料プランの列にもチェックが入っています。有料でないと使えないのは次のものです。
+無料で使える機能も多く、Canvas、Gem、[Deep Research](/media/deep-research-guide/)、画像生成、音楽生成、アプリ連携は無料プランの列にもチェックが入っています。有料でないと使えないのは次のものです。
 
 | 機能 | 無料 | Plus | Pro・Ultra |
 |---|---|---|---|

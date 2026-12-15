@@ -31,7 +31,7 @@ Geminiという言葉はGoogleのモデルを指すこともアプリを指す�
 | Gemini Notebook | 資料を集めて調べる場所。アプリからも操作できる | ノートブック |
 | Gemini in Chrome | Chromeで開いているページについて聞く | Chromeのツールバー |
 
-パソコンで使う場合、[gemini.google.com](https://gemini.google.com) が対応しているブラウザはChrome・Safari・Firefox・Opera・Edgiumの5つです。デスクトップアプリは[Mac版](https://support.google.com/gemini/answer/17011627?hl=ja)と[Windows版](https://support.google.com/gemini/answer/18263854?hl=ja)があり、機能の提供範囲がウェブ版と少し違います。ノートブックはMac版でも使えるものの、Gemini Notebookの接続済みアプリはまだ使えません。
+パソコンで使う場合、[gemini.google.com](https://gemini.google.com) が対応しているブラウザはChrome・Safari・Firefox・Opera・Edgiumの5つです。デスクトップアプリは[Mac版](https://support.google.com/gemini/answer/17011627?hl=ja)と[Windows版](https://support.google.com/gemini/answer/18263854?hl=ja)があり、機能の提供範囲がウェブ版と少し違います。ノートブックはMac版でも使えるものの、[Gemini Notebook](/media/gemini-notebook-guide/)の接続済みアプリはまだ使えません。
 
 ## Geminiの始め方
 

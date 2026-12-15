@@ -65,7 +65,7 @@ chatgpt.comはアカウントを作る前に入力欄へそのまま質問を打
 
 無料版とGoにはMedium以上の段階がありません。難しい質問には「Think」を使い、モデルのヘルプでは中身はGPT-5.6 Lunaです。料金ページの比較表と10月7日のリリースノートは無料とGoのモデルをGPT-6 Lunaと書いていて、公式の中で表記が分かれています（2026年10月27日確認）。日常のテキストチャットの回数は、無料版とGoでも上限なしと公式に書かれています。ファイルのアップロード、画像生成、音声、データ分析などには別の上限があります。
 
-GPT-6 Astraはチャットでは**GPT-6 Pro**という名前でProとBusinessとEnterpriseに提供されます。Plusの契約でAstraに触れるのは、チャットではなくChatGPT WorkとCodexの中です。料金ページの比較表ではPlusのGPT-6 Astraが「上限あり」と出ますが、これはチャットではなくChatGPT WorkとCodexでの提供を指します。
+GPT-6 Astraはチャットでは**GPT-6 Pro**という名前でProとBusinessとEnterpriseに提供されます。Plusの契約でAstraに触れるのは、チャットではなく[ChatGPT Work](/media/chatgpt-work-plans/)とCodexの中です。料金ページの比較表ではPlusのGPT-6 Astraが「上限あり」と出ますが、これはチャットではなくChatGPT WorkとCodexでの提供を指します。
 
 ## 自動で思考モードに切り替わらなくなった
 

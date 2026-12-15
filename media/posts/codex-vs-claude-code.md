@@ -71,7 +71,7 @@ Claudeの料金ページには、2026年11月7日時点でMaxに月$100分、Ult
 
 ## 使える量と上限の違い
 
-定額のプランにはどちらも5時間ごとの枠と週の枠があります。チャットと開発ツールで同じ枠を使う点も共通で、CodexはChatGPT Workと、Claude Codeはclaude.aiのチャットと枠を分け合う作りです。
+定額のプランにはどちらも5時間ごとの枠と週の枠があります。チャットと開発ツールで同じ枠を使う点も共通で、Codexは[ChatGPT Work](/media/chatgpt-work-plans/)と、Claude Codeはclaude.aiのチャットと枠を分け合う作りです。
 
 | 比べる点 | Codex | Claude Code |
 |---|---|---|

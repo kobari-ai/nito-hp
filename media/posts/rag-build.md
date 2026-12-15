@@ -44,7 +44,7 @@ AIエージェントが道具の1つとして社内文書を探すときも、�
 
 ### 既製品の機能で作る
 
-Microsoft 365・Google Workspace・ChatGPT Businessの契約があれば、その中で文書に答えるボットを作れます。M365 Copilotのエージェント ビルダーはSharePointのファイルを100個まで読み、GeminiのGemはGoogleドライブの最新の版を使います。分け方や探し方は選べません。規程集やマニュアルのように文章が中心の文書から始める用途に向き、基盤ごとの上限と共有の範囲は[社内チャットボットの選び方](/media/internal-chatbot/)で比べました。
+Microsoft 365・Google Workspace・[ChatGPT Business](/media/chatgpt-business/)の契約があれば、その中で文書に答えるボットを作れます。M365 Copilotのエージェント ビルダーはSharePointのファイルを100個まで読み、GeminiのGemはGoogleドライブの最新の版を使います。分け方や探し方は選べません。規程集やマニュアルのように文章が中心の文書から始める用途に向き、基盤ごとの上限と共有の範囲は[社内チャットボットの選び方](/media/internal-chatbot/)で比べました。
 
 ### ノーコード・ローコードで作る
 

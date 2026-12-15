@@ -165,7 +165,7 @@ GoogleのAIによる概要やAIモードは、回答を作るときに、検索�
 | AIの回答 | 見込み客が聞きそうな質問をChatGPT・Gemini・AIモードで繰り返し聞く | 週1回から月1回 |
 | リンク | Search Consoleの[リンクレポート](https://support.google.com/webmasters/answer/9049606?hl=ja) | 四半期に1回 |
 
-指名検索の伸びをAI検索の効果として読む考え方は、[指名検索が増えたらAI検索対策が効いているサイン](/media/branded-search-signal/)に書いています。AIの回答は同じ質問でも毎回変わるので、1回で判断せず、同じ質問を何回か聞いて社名が出た割合で見るのが確実です。Google検索の生成AI機能に自社のページが出た数は、Search Consoleの[生成AIパフォーマンスレポート](https://support.google.com/webmasters/answer/16984139?hl=ja)で確かめられます。
+指名検索の伸びをAI検索の効果として読む考え方は、[指名検索が増えたらAI検索対策が効いているサイン](/media/branded-search-signal/)に書いています。AIの回答は同じ質問でも毎回変わるので、1回で判断せず、同じ質問を何回か聞いて社名が出た割合で見るのが確実です。Google検索の[生成AI機能](/media/gsc-ai-mode/)に自社のページが出た数は、Search Consoleの[生成AIパフォーマンスレポート](https://support.google.com/webmasters/answer/16984139?hl=ja)で確かめられます。
 
 ### 外部に頼むときの確認
 
