@@ -1,6 +1,7 @@
 ---
 title: 【2026年10月】Claudeの法人契約の方法を解説｜請求書払い・AWS経由・代理店・稟議の準備
 date: 2026-10-23
+modified: 2026-12-17
 category: AI活用
 description: Claude（Claude Codeを含む）を会社で契約する方法を、公式の料金ページと規約で経路ごとに整理。Teamのウェブ申し込み、営業担当経由のEnterprise、AWSなどクラウド経由、国内パートナー、学習の扱いと稟議の準備まで。
 cover_tag: 導入担当向け
@@ -83,6 +84,8 @@ Anthropicは[サービスパートナーの一覧](https://claude.com/ja/marketp
 
 ライセンスの買い方は、各社の発表で確かめることになります。野村総合研究所は2025年11月20日に、[Amazon Bedrock向けのAnthropic認定リセラーに国内で初めて選ばれた](https://www.nri.com/jp/news/newsrelease/20251120_1.html)と発表しました。クラスメソッドは自社の技術ブログで、[AWSの請求代行を通してAWS MarketplaceのClaude Enterpriseを買う手順](https://dev.classmethod.jp/articles/claude-enterprise-members-aws-marketplace-invoice/)を公開しています（2026年5月8日）。その記事では支払いが円建ての銀行振込で、請求書はAWS Japanから届くとしています。どちらも各社の説明で、Anthropicの公式ページでは確かめられませんでした。**パートナーに頼むなら、契約の相手・請求の通貨・手数料・サポートの窓口の4点を見積もりの時点で書面にしてもらいます。**
 
+上の「書かれていません」は2026年12月17日時点で変わりました。Anthropicは12月15日、[Claude Partner Networkのリセラープログラム](https://claude.com/ja/resources/articles/introducing-reseller-program)を日本と韓国で始めると発表し、**リセラーが顧客との契約・請求を担い、サービスパートナーが導入・開発を支援すると役割を分けました**（1社が両方を兼ねることもあります）。日本から参加するのはクラスメソッド・KDDIアイレット・NEC・野村総合研究所・サーバーワークスの5社で、上の表の7社のうちKDDIアイレットだけが新しい顔ぶれです。発表はリセラー経由のメリットとして、**自国の言語と通貨での取引・既存の契約の枠組みの利用・1本にまとまった契約と請求書**を挙げています。手数料とライセンスの価格は発表にも書かれていないため、見積もりの時点で確認する必要があります。
+
 ## 契約の相手と規約
 
 [商用規約](https://www.anthropic.com/legal/commercial-terms)（2025年6月17日発効）は、契約の相手を顧客の所在地で決めています。欧州経済領域・スイス・英国の顧客はAnthropic Ireland, Limited、それ以外はAnthropic, PBCです。**日本の会社がTeamやEnterpriseを直接契約すると、相手は米国のAnthropic, PBCになります。**準拠法はカリフォルニア州法で、紛争はサンフランシスコで英語の仲裁によって決めると書かれています。
@@ -151,7 +154,7 @@ Teamは2人から150人まで、セルフサービスのEnterpriseは20席から
 
 ### Claudeの法人契約に代理店はありますか？
 
-Anthropicのサービスパートナーの一覧にはNEC・富士通・日立・NTT DATA・クラスメソッド・野村総合研究所・サーバーワークスなど日本の会社が載っていますが、ライセンスの販売や手数料は書かれていません。野村総合研究所はAmazon Bedrock向けの認定リセラーになったと発表しています。
+2026年12月15日に始まったClaude Partner Networkのリセラープログラムに、日本からクラスメソッド・KDDIアイレット・NEC・野村総合研究所・サーバーワークスの5社が参加するとAnthropicが発表しました。リセラーは顧客との契約と請求を担う窓口です。自国の通貨・既存の契約の枠組みで導入でき、手数料とライセンスの価格は発表に書かれていないため見積もりの時点で確認します。
 
 ### Claudeの契約の相手は日本法人ですか？
 
@@ -167,7 +170,7 @@ Anthropicのサービスパートナーの一覧にはNEC・富士通・日立�
 
 ## 出典
 
-すべて2026年10月23日に取得。
+すべて2026年10月23日に取得（代理店の節のみ2026年12月17日に追加確認）。
 
 - Claude「[料金](https://claude.com/ja/pricing)」Team & Enterpriseタブ、プラン間の機能の比較表
 - Claude「[営業担当に問い合わせる](https://claude.com/ja/contact-sales)」
@@ -186,3 +189,4 @@ Anthropicのサービスパートナーの一覧にはNEC・富士通・日立�
 - Anthropic「[Anthropic officially opens Tokyo office](https://www.anthropic.com/news/opening-our-tokyo-office)」（2025年10月29日）
 - 野村総合研究所「[野村総合研究所、日本国内初のAnthropic認定リセラーに選定](https://www.nri.com/jp/news/newsrelease/20251120_1.html)」（2025年11月20日）
 - クラスメソッド DevelopersIO「[クレカなし・AWSスキルなしでも Claude for Enterprise を導入できる話](https://dev.classmethod.jp/articles/claude-enterprise-members-aws-marketplace-invoice/)」（2026年5月8日）
+- Claude「[Claude Partner Network のリセラープログラムを開始](https://claude.com/ja/resources/articles/introducing-reseller-program)」（2026年12月15日）
