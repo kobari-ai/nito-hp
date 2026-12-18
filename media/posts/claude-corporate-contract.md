@@ -1,8 +1,10 @@
 ---
-title: 【2026年10月】Claudeの法人契約の方法を解説｜請求書払い・AWS経由・代理店・稟議の準備
+title: 【2026年12月】Claudeの法人契約の方法を解説｜請求書払い・AWS経由・代理店・稟議の準備
 date: 2026-10-23
+modified: 2026-12-19
 category: AI活用
-description: Claude（Claude Codeを含む）を会社で契約する方法を、公式の料金ページと規約で経路ごとに整理。Teamのウェブ申し込み、営業担当経由のEnterprise、AWSなどクラウド経由、国内パートナー、学習の扱いと稟議の準備まで。
+description: Claude（Claude Codeを含む）の法人契約の方法を、公式の料金ページと規約で経路ごとに整理。Teamのウェブ申し込み、営業担当経由のEnterprise、AWSなどクラウド経由、国内の代理店、学習の扱いと稟議の準備まで。
+keyword: claude 法人契約
 cover_tag: 導入担当向け
 cover_headline: Claudeの法人契約
 cover_sub: 申し込みの経路・支払い・稟議の準備
@@ -65,9 +67,17 @@ Teamは料金ページの「Team plan を申し込む」から始めます。[�
 
 ### BedrockとAgent PlatformとFoundry
 
-Amazon Bedrock・Google CloudのAgent Platform（旧[Vertex AI](/media/vertex-ai-guide/)）・Microsoft Foundryは、モデルをAPIで使った分を各クラウドの請求書で払う経路です。[Microsoft Foundryのページ](https://claude.com/ja/partners/microsoft-foundry)は、使用量がAzureの請求書に載り、Azureの利用コミットメント（MACC）にも数えられると書いています。Claude Codeは[Bedrock](https://code.claude.com/docs/ja/amazon-bedrock)や[Agent Platform](https://code.claude.com/docs/ja/google-vertex-ai)の認証でも動き、ログイン画面で3rd-party platformを選んで設定します。データを置く地域で選ぶなら、[地域別コンプライアンスのページ](https://claude.com/ja/regional-compliance)の表ではアジア太平洋にBedrockとVertexが「含まれる」、Foundryは「含まれない」でした（10月23日）。
+Amazon Bedrock・Google CloudのAgent Platform（旧[Vertex AI](/media/vertex-ai-guide/)）・Microsoft Foundryは、モデルをAPIで使った分を各クラウドの請求書で払う経路です。[Microsoft Foundryのページ](https://claude.com/ja/partners/microsoft-foundry)は、使用量がAzureの請求書に載り、Azureの利用コミットメント（MACC）にも計測できると書いています。Claude Codeは[Bedrock](https://code.claude.com/docs/ja/amazon-bedrock)や[Agent Platform](https://code.claude.com/docs/ja/google-vertex-ai)の認証でも動き、ログイン画面で3rd-party platformを選んで設定します。データを置く地域で選ぶなら、[地域別コンプライアンスのページ](https://claude.com/ja/regional-compliance)の表ではアジア太平洋にBedrockとVertexが「含まれる」、Foundryは「含まれない」でした（10月23日）。
 
-## 国内の代理店とパートナー
+## Claudeの法人契約に代理店はある？経由すると何が変わる？
+
+**国内の代理店やクラウドの請求代行を経由すると、請求書を円建ての銀行振込で受け取れる例があります。** ただしAnthropicの公式ページには代理店経由の条件が書かれておらず、各社の発表で確認する必要があります。直接契約と比較して変わる点は次の3つです。
+
+| 変わる点 | Anthropicと直接契約 | 代理店・請求代行を経由した例 |
+|---|---|---|
+| 支払い | セルフサービスはカード・ACH（米ドル）、営業担当経由は請求書・振込・カード | クラスメソッドの手順ではAWSの請求代行を通し、円建ての銀行振込（2026年5月8日の記事） |
+| 請求書の発行元・契約の相手 | 米国のAnthropic, PBC | 同じ手順では請求書がAWS Japanから届く。契約の相手は公式ページに記載なし |
+| 相談の窓口 | Anthropicの営業担当・サポート | 導入の支援・研修・開発をパートナーに頼める |
 
 Anthropicは[サービスパートナーの一覧](https://claude.com/ja/marketplace/service-partners)を公開していて、2026年10月23日には321社が載っていました。各社のページにはオフィスの所在地・対応地域・提供するサービスが並び、日本にオフィスがあると登録している会社は33社です。321社のうち、日本に本社を置く会社は次の7社でした。
 
@@ -81,7 +91,7 @@ Anthropicは[サービスパートナーの一覧](https://claude.com/ja/marketp
 
 <figure class="post-figure"><img src="/media/images/claude-corporate-contract/ccc_05_partners.png" alt="Claudeのサービスパートナーの一覧。ティアごとにパートナーが並び、Global PremierにはAccentureやBain & Companyがある" loading="lazy"><figcaption>Anthropicのサービスパートナーの一覧（2026年10月23日）</figcaption></figure>
 
-ライセンスの買い方は、各社の発表で確かめることになります。野村総合研究所は2025年11月20日に、[Amazon Bedrock向けのAnthropic認定リセラーに国内で初めて選ばれた](https://www.nri.com/jp/news/newsrelease/20251120_1.html)と発表しました。クラスメソッドは自社の技術ブログで、[AWSの請求代行を通してAWS MarketplaceのClaude Enterpriseを買う手順](https://dev.classmethod.jp/articles/claude-enterprise-members-aws-marketplace-invoice/)を公開しています（2026年5月8日）。その記事では支払いが円建ての銀行振込で、請求書はAWS Japanから届くとしています。どちらも各社の説明で、Anthropicの公式ページでは確かめられませんでした。**パートナーに頼むなら、契約の相手・請求の通貨・手数料・サポートの窓口の4点を見積もりの時点で書面にしてもらいます。**
+ライセンスの買い方は、各社の発表で確認することになります。野村総合研究所は2025年11月20日に、[Amazon Bedrock向けのAnthropic認定リセラーに国内で初めて選ばれた](https://www.nri.com/jp/news/newsrelease/20251120_1.html)と発表しました。クラスメソッドは自社の技術ブログで、[AWSの請求代行を通してAWS MarketplaceのClaude Enterpriseを買う手順](https://dev.classmethod.jp/articles/claude-enterprise-members-aws-marketplace-invoice/)を公開しています（2026年5月8日）。その記事では支払いが円建ての銀行振込で、請求書はAWS Japanから届くとしています。どちらも各社の説明で、Anthropicの公式ページでは確認できませんでした。**パートナーに頼むなら、契約の相手・請求の通貨・手数料・サポートの窓口の4点を見積もりの時点で書面にしてもらいます。**
 
 ## 契約の相手と規約
 
@@ -109,7 +119,7 @@ Claude Codeの[データ使用のドキュメント](https://code.claude.com/doc
 
 **TeamとEnterpriseのどの席にもClaude Codeが含まれます。**料金ページのTeamの欄は、スタンダードとプレミアムの両方の機能にClaude CodeとCoworkを挙げています。2つの違いは使える量で、料金ページではプレミアムがスタンダードの5倍の使用量です。開発者だけプレミアムにする組み合わせもできます。
 
-Enterpriseの今の席は1種類で、ウェブ・デスクトップ・モバイルのClaudeにClaude CodeとCoworkが付きます（[Enterpriseの請求方法のヘルプ](https://support.claude.com/ja/articles/11526368)）。Claude Codeで使った分もAPIの料金で請求されるので、長く使う人が多いほど使用量の請求が膨らみます。APIとクラウドの経路では、[法的および規制対応のページ](https://code.claude.com/docs/ja/legal-and-compliance)が、社員の使うAPIキーを会社で用意して配ることを認めています。プランごとの使用量の上限は[Claude Codeの料金の記事](/media/claude-code-pricing/)で比べられます。
+Enterpriseの今の席は1種類で、ウェブ・デスクトップ・モバイルのClaudeにClaude CodeとCoworkが付きます（[Enterpriseの請求方法のヘルプ](https://support.claude.com/ja/articles/11526368)）。Claude Codeで使った分もAPIの料金で請求されるので、長く使う人が多いほど使用量の請求が膨らみます。APIとクラウドの経路では、[法的および規制対応のページ](https://code.claude.com/docs/ja/legal-and-compliance)が、社員の使うAPIキーを会社で用意して配ることを認めています。プランごとの使用量の上限は[Claude Codeの料金の記事](/media/claude-code-pricing/)で比較できます。
 
 ## 稟議に書くこと
 
@@ -123,7 +133,7 @@ Enterpriseの今の席は1種類で、ウェブ・デスクトップ・モバイ
 | 契約期間 | Teamは月か年・Enterpriseは年 | 12か月 |
 | 適格請求書 | Anthropicの登録番号 | AWS Japanの登録番号 |
 
-<figure class="post-figure"><img src="/media/images/claude-corporate-contract/ccc_08_ringi.png" alt="Claudeの法人契約の稟議で確かめる人と項目を縦に並べた図。法務は規約と準拠法、情シスはSSOと学習の設定、経理は通貨と請求書、決裁者は経路と年額を見る" loading="lazy"><figcaption>稟議で確かめる人と項目（公式の規約・ヘルプから作成）</figcaption></figure>
+<figure class="post-figure"><img src="/media/images/claude-corporate-contract/ccc_08_ringi.png" alt="Claudeの法人契約の稟議で確認する人と項目を縦に並べた図。法務は規約と準拠法、情シスはSSOと学習の設定、経理は通貨と請求書、決裁者は経路と年額を見る" loading="lazy"><figcaption>稟議で確認する人と項目（公式の規約・ヘルプから作成）</figcaption></figure>
 
 ### 決める人と役割
 
@@ -131,7 +141,7 @@ Enterpriseの今の席は1種類で、ウェブ・デスクトップ・モバイ
 
 ### かかる日数
 
-公式に日数が書かれているのは一部だけです。問い合わせのページによると、セルフサービスのEnterpriseはカードなら数分で決済できます。ACH銀行振込を選ぶと入金が確かめられるまでプランが有効にならず、最大5営業日かかることがあります（[Enterpriseのヘルプ](https://support.claude.com/ja/articles/9797531)）。営業担当経由の日数は記載がなく、AWS Marketplace経由で新しくAWSアカウントを作る場合はクラスメソッドの記事が3〜4営業日としています。
+公式に日数が書かれているのは一部だけです。問い合わせのページによると、セルフサービスのEnterpriseはカードなら数分で決済できます。ACH銀行振込を選ぶと入金が確認できるまでプランが有効にならず、最大5営業日かかることがあります（[Enterpriseのヘルプ](https://support.claude.com/ja/articles/9797531)）。営業担当経由の日数は記載がなく、AWS Marketplace経由で新しくAWSアカウントを作る場合はクラスメソッドの記事が3〜4営業日としています。
 
 ### つまずきやすい点
 
