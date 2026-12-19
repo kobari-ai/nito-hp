@@ -18,8 +18,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--ink:#1a1a1a;--sub:#555;--mute:#888;--line:#e5e5e5;--gray:#f4f4f4;--panel:#f3f4f6;--brand:#ff9f43;--main:#e67e22;--deep:#e8710a;--r:12px}
 body{font-family:'Noto Sans JP',sans-serif;color:var(--ink);font-size:16px;line-height:2;-webkit-font-smoothing:antialiased;
- background-color:#f6f3ee;background-image:radial-gradient(900px 420px at 12% -60px,#ffe6cc 0,rgba(255,230,204,0) 70%),
- radial-gradient(800px 380px at 92% 140px,#fdeedd 0,rgba(253,238,221,0) 70%);background-repeat:no-repeat}
+ background:#fdfdfd}
 a{color:inherit}
 .num{font-family:'Montserrat','Noto Sans JP',sans-serif}
 .note{background:#1a1a1a;color:#fff;font-size:12.5px;padding:9px 20px;line-height:1.7}
@@ -41,9 +40,11 @@ a{color:inherit}
 .ft nav a{text-decoration:none}
 .ft__copy{text-align:center;font-size:12px;color:var(--mute);padding:0 0 32px}
 /* 本文 */
-.crumb{max-width:1000px;margin:0 auto;padding:22px 20px 0;font-size:12px;color:var(--mute)}
+/* パンくず・地の色: nito-0210.com のコラム記事（/media/）と同じ（12/19 希一さん「ここだけ添付みたい」。nav.breadcrumb の実測: 12px・#999・padding 18px 24px 0・区切り › の左右 8px） */
+.crumb{max-width:900px;margin:0 auto;padding:18px 40px 0;font-size:12px;line-height:1.8;letter-spacing:.02em;color:#999}
+.crumb .sep{margin:0 8px}
 .crumb a{text-decoration:none}
-.card{max-width:1000px;margin:14px auto 96px;background:#fff;border-radius:24px;padding:64px 0 72px;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.card{max-width:1000px;margin:0 auto 96px;padding:40px 0 72px}
 .wrap{max-width:780px;margin:0 auto;padding:0 40px}
 .wide{max-width:900px;margin:0 auto;padding:0 40px}
 .cat{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--mute)}
@@ -57,7 +58,7 @@ h1{font-size:32px;line-height:1.55;font-weight:700;margin-top:18px;letter-spacin
 .lhero .th{position:relative;overflow:hidden;border-radius:var(--r);min-height:200px}
 .lhero .th img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
 .lhero .tx{display:flex;flex-direction:column}
-.lhero .co{font-size:14px;font-weight:900;color:var(--deep);line-height:1;margin-top:0}
+.lhero .co{font-size:14px;font-weight:900;color:var(--deep);line-height:1;margin-top:-1px}
 .lhero h1{font-size:22px;font-weight:900;line-height:1.7;letter-spacing:.04em;margin:12px 0 14px}
 .lhero .sv{font-size:12.5px;font-weight:500;line-height:1.6}
 .lhero .sv time{margin-left:14px;color:var(--mute)}
@@ -197,8 +198,8 @@ figcaption{font-size:12.5px;color:var(--mute);margin-top:10px;line-height:1.8}
 @media(max-width:1100px){.hd__nav{display:none}.hd__cta{margin-left:auto}}
 @media(max-width:760px){
  .hd .wrap{padding:0 16px;height:60px}.hd__logo img{height:22px}.hd__cta .is-light{display:none}.hd__cta a{height:38px;padding:0 12px;font-size:12.5px}
- .card{border-radius:0;padding:36px 0 48px;margin-bottom:0}
- .wrap,.wide{padding:0 18px}
+ .card{padding:24px 0 48px;margin-bottom:0}
+ .wrap,.wide{padding:0 18px}.crumb{padding:18px 18px 0}
  h1{font-size:23px}h2{font-size:18px;margin-top:60px;padding:11px 16px}
  .pair,.steps{grid-template-columns:1fr}
  .srow{grid-template-columns:1fr}.srow .tx{padding:18px 16px 14px}.srow .vis{padding:14px}
@@ -221,7 +222,7 @@ figcaption{font-size:12.5px;color:var(--mute);margin-top:10px;line-height:1.8}
 <div class="hd__cta"><a class="is-light" href="https://nito-0210.com/aio/#cta">相談する</a><a class="is-dark" href="https://nito-0210.com/aio/#cta">無料の現状分析</a></div>
 </div></header>
 
-<div class="crumb"><a href="https://nito-0210.com/">ホーム</a> ＞ <a href="https://nito-0210.com/aio/">AIO対策</a> ＞ <a href="https://nito-0210.com/aio/#cases">支援実績</a> ＞ タックスナップ</div>
+<nav class="crumb"><a href="https://nito-0210.com/">ホーム</a><span class="sep">›</span><a href="https://nito-0210.com/aio/">AIO対策</a><span class="sep">›</span><a href="https://nito-0210.com/aio/#cases">支援実績</a><span class="sep">›</span>タックスナップ</nav>
 <main class="card">
 <div class="wide"><header class="lhero">
 <div class="th"><img src="/aio/case/taxnap/img/kv_group_wide.jpg" alt="タックスナップのオフィスで看板を持つ永岡さんと岡村" width="1800" height="1000"></div>
