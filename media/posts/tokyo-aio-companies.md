@@ -1,26 +1,26 @@
 ---
-title: 【2026年11月】東京のLLMO対策・AIO対策会社おすすめ9選・選び方と費用
+title: 【2026年12月】東京のLLMO対策・AIO対策会社おすすめ10選・選び方と費用
 date: 2026-11-19
-modified: 2026-11-27
+modified: 2026-12-19
 category: AI検索対策
-description: 東京のLLMO対策・AIO対策会社を、東京の拠点を公式サイトで確認した9社で比較。依頼できる範囲と公式の料金、前払いや最低契約期間、対面で相談できる会社、GEO対策・AIO対策に強い会社の見分け方を解説します。
+description: 東京のLLMO対策・AIO対策会社を、東京の拠点を公式サイトで確認した10社で比較。依頼できる範囲と公式の料金、前払いや最低契約期間、対面で相談できる会社、GEO対策・AIO対策に強い会社の見分け方を解説します。
 keyword: llmo対策 東京
 cover_tag: 支援会社の比較
-cover_headline: 東京のLLMO・AIO対策会社9選
+cover_headline: 東京のLLMO・AIO対策会社10選
 cover_sub: 依頼できる範囲と料金で選ぶ
 ---
 
 東京のLLMO対策・AIO対策会社は、**記事やサイトの改善まで外部に依頼するか、診断と方針を受けて社内で実装するか**を基準に選ぶのがおすすめです。問い合わせの増加まで伴走支援を受けるならnito、SEOとあわせて記事の制作まで依頼するならナイル・CINC、診断書を受けて社内で修正するならアドマノ・SEデザイン・シンプリック、対面で相談したいならアドマノ・メディアグロースが候補になります。
 
-この記事は東京都江東区の株式会社nitoが書いています。自社は2番目に載せ、ほかの8社は東京に本社か拠点があることを公式サイトで確認して比較しました。
+この記事は東京都江東区の株式会社nitoが書いています。自社は2番目に載せ、ほかの9社は東京に本社か拠点があることを公式サイトで確認して比較しました。
 
 :::takeaways
 - 東京のLLMO・AIO対策会社は**記事の制作と改善の実行まで・診断書と方針から・調査や短期の契約から**の3種類に分かれる
-- 公式の料金は月10万円（条件つきで月5万円）から月120万円まで幅があり、**前払いや最低契約期間を含めた総額**で比較する
-- 9社のうち8社に無料の診断か無料相談があり、訪問や対面の相談を公式サイトに掲載している会社は2社
+- 公式の料金は月5万円から月120万円まで幅があり、**前払いや最低契約期間を含めた総額**で比較する
+- 10社のうち9社に無料の診断か無料相談があり、訪問や対面の相談を公式サイトに掲載している会社は2社
 :::
 
-## 東京でおすすめのLLMO対策・AIO対策会社9選
+## 東京でおすすめのLLMO対策・AIO対策会社10選
 
 最初に自社の状況に近い行から候補を2〜3社に絞り込みます。
 
@@ -33,9 +33,10 @@ cover_sub: 依頼できる範囲と料金で選ぶ
 | 契約期間を短くして試行したい | メディアグロース（1か月〜）・アウンコンサルティング（3ヶ月〜） |
 | 対面で説明を受けたい | アドマノ（関東圏内は提案時に訪問可）・メディアグロース（希望すれば対面） |
 | SaaSなど製品ページや技術情報の多いIT企業 | SEデザイン |
+| 比較記事の制作や外部メディアへの掲載まで依頼したい | and media |
 | 海外向けのAIの回答も調査したい | アウンコンサルティング |
 
-選定基準は東京都内に本社か拠点を置き、LLMO・AIO・AI検索対策を公式サイトでサービスとして案内していることです。ほかの8社は記事の制作と改善の実行まで受託する会社・診断書や方針から入る会社・調査や短期の契約から始められる会社の順に並べ、書き手のnitoは2番目に載せています。拠点・料金・契約期間・無料の窓口は各社の公式サイトに掲載されている内容だけを記載し、掲載がないものは「記載なし」「公開なし」としています。
+選定基準は東京都内に本社か拠点を置き、LLMO・AIO・AI検索対策を公式サイトでサービスとして案内していることです。ほかの8社は記事の制作と改善の実行まで受託する会社・診断書や方針から入る会社・調査や短期の契約から始められる会社の順に並べ、書き手のnitoは2番目に載せています。10番目のand mediaは2026年12月19日に追加した会社です。拠点・料金・契約期間・無料の窓口は各社の公式サイトに掲載されている内容だけを記載し、掲載がないものは「記載なし」「公開なし」としています。
 
 <!-- table:even -->
 | 会社（所在地） | 依頼できる範囲 | 料金・契約期間（公式の表記） | 無料の窓口 |
@@ -49,6 +50,7 @@ cover_sub: 依頼できる範囲と料金で選ぶ
 | 株式会社シンプリック（渋谷区代々木・本社） | 診断と実装のサポート、記事の制作（見積もり） | 診断30万円、伴走月10万円／6ヶ月以上を推奨 | 相談 |
 | アウンコンサルティング株式会社（千代田区丸の内・本社） | 調査から内部・外部施策の提案 | 月10万円〜（参考価格）／3ヶ月〜 | 相談 |
 | 株式会社メディアグロース（新宿区西新宿） | 診断から比較記事・PRの施策まで | 月20万円〜／1か月〜 | 診断（毎月20社まで） |
+| and media株式会社（渋谷区恵比寿西・登記住所） | AI検索での推薦状況の分析から、比較記事制作・外部メディア掲載まで | 初月総額30万円、2か月目以降 月5万円〜（税抜、4プラン）／6か月〜 | 無料AI検索診断 |
 
 ### 1. ナイル株式会社
 
@@ -163,15 +165,29 @@ cover_sub: 依頼できる範囲と料金で選ぶ
 
 単発のLLMO診断は30万円からです。ヒアリングは通常オンラインで、希望すれば対面での相談にも対応します。
 
+### 10. and media株式会社
+
+**向いている会社**: ChatGPT・GeminiなどのAI検索で自社サービスの推薦を増やし、商談・リード獲得につなげたい企業
+
+| 所在地 | 料金 | 期間 | 無料の窓口 |
+|---|---|---|---|
+| 渋谷区恵比寿西（登記住所） | 初月総額30万円、2か月目以降は月5万円・15万円・30万円・50万円〜の4プラン（税抜） | 6か月〜 | 無料AI検索診断 |
+
+and media株式会社は、SEO・AEO対策を通じてBtoB企業の集客を支援するWebマーケティング会社です。AEO（AI検索最適化）サービス「and AEO」を提供しており、ChatGPTやGemini、GoogleのAI Overviewsなどで自社サービスが推薦されるためのコンサルティングを実施しています。
+
+AI検索における自社と競合の推薦状況を分析し、AIが理解しやすいサイト構造の整備や、比較記事の制作、第三者メディアへの掲載まで一貫して支援できる点が強みです。
+
+AI検索での認知拡大だけでなく、比較・検討段階の見込み顧客からの問い合わせや商談獲得を強化したいBtoB企業に向いています。
+
 ## 東京のLLMO対策会社はどう選ぶ？
 
 東京のLLMO対策会社を選ぶときは、最初に**記事の制作やサイトの修正を外部に依頼するのか、社内や取引のある制作会社が行うのか**を決めます。依頼する範囲が決まれば、下の3種類のどれを選ぶかと、比較すべき料金が絞り込めます。
 
 ### 東京の会社は依頼できる範囲で3種類に分かれる
 
-公式サイトの案内を並べると、東京のLLMO・AIO対策会社は次の3種類に分類できます。
+公式サイトの案内をもとに分類すると、東京のLLMO・AIO対策会社は次の3種類です。
 
-- **記事の制作と改善の実行まで依頼する**: nito・ナイル・CINC・デジマケ。記事の制作と改善の実行まで受託する（デジマケのLLMO対策はサイト内外の対策の実行までで、記事の制作は別のサービス。nitoはページの制作に加え、サイトへの公開も権限に応じて代行する。ナイルはSEOとセットのプランで実装を支援）
+- **記事の制作と改善の実行まで依頼する**: nito・ナイル・CINC・デジマケ・and media。記事の制作と改善の実行まで受託する（デジマケのLLMO対策はサイト内外の対策の実行までで、記事の制作は別のサービス。nitoはページの制作に加え、サイトへの公開も権限に応じて代行する。ナイルはSEOとセットのプランで実装を支援。and mediaは比較記事の制作と外部メディアへの掲載が中心）
 - **診断書や方針を受け取って社内で実装する**: アドマノ・SEデザイン・シンプリック。修正点や設計図を受け取り、実装は社内で行うか別料金・オプションで依頼する（シンプリックは記事の制作も依頼できる）
 - **調査や短期の契約から始める**: アウンコンサルティング・メディアグロース。1か月や3ヶ月からの短期の契約で調査から始め、結果に応じて範囲を広げる
 
@@ -179,7 +195,7 @@ cover_sub: 依頼できる範囲と料金で選ぶ
 
 ### 料金は前払いと最低期間を含めた総額で比較する
 
-公式の料金は月10万円（条件つきで月5万円）から月120万円まで幅があり、支払い方法も会社によって異なります。アドマノは契約後に6ヵ月分を前金で支払い、アウンコンサルティングのAIOコンサルティングは6ヶ月から、メディアグロースは1か月から契約でき、CINCには契約期間の縛りがありません。
+公式の料金は月5万円から月120万円まで幅があり、支払い方法も会社によって異なります。アドマノは契約後に6ヵ月分を前金で支払い、アウンコンサルティングのAIOコンサルティングは6ヶ月から、メディアグロースは1か月から契約でき、CINCには契約期間の縛りがありません。
 
 たとえばアドマノの目安の料金で始めると、初期費用555,000円と月額110,000円の6ヵ月分で、最初に1,215,000円を支払う計算です（税の扱いは見積もりで確認）。デジマケの伴走運用は月60万円×6か月で、360万円からになります。**月額の安さだけで判断せず、初期費用と最低契約期間を掛けた総額・記事の本数・実装の担当を並べて比較します。**
 
@@ -230,7 +246,7 @@ AIの回答は同じ質問でも日によって変わるため、1回の回答�
 | 経営層を交えた対面の説明・打ち合わせ | 訪問や対面の相談を公式に案内している東京の会社 |
 | 記事の制作・サイトの改善・AIの回答の計測 | 所在地を問わない（オンラインで進められる） |
 
-今回の9社で訪問や対面の相談を公式に案内しているのはアドマノとメディアグロースです。アドマノは関東圏内なら提案の段階で訪問できるとし、メディアグロースはヒアリングを希望すれば対面にできると記載しています。SEデザインは初回のヒアリングと報告会、アウンコンサルティングは月次の定例会議をオンラインで実施します。ほかの会社は打ち合わせの方法を公式サイトに記載していないため、対面を重視するなら最初の相談で確認してください。現地の作業も依頼するなら、MEO対策をメニューに掲載するデジマケのような会社も候補です。
+今回の10社で訪問や対面の相談を公式に案内しているのはアドマノとメディアグロースです。アドマノは関東圏内なら提案の段階で訪問できるとし、メディアグロースはヒアリングを希望すれば対面にできると記載しています。SEデザインは初回のヒアリングと報告会、アウンコンサルティングは月次の定例会議をオンラインで実施し、and mediaは専門家への無料相談をオンラインで受け付けています。ほかの会社は打ち合わせの方法を公式サイトに記載していないため、対面を重視するなら最初の相談で確認してください。現地の作業も依頼するなら、MEO対策をメニューに掲載するデジマケのような会社も候補です。
 
 関西や九州に拠点を置く会社も比較したい場合は、[大阪のAIO対策・LLMO対策会社おすすめ9選](/media/osaka-aio-companies/)と[福岡のAIO対策・LLMO対策会社おすすめ8選](/media/fukuoka-aio-companies/)で地域の会社を紹介しています。
 
@@ -238,7 +254,7 @@ AIの回答は同じ質問でも日によって変わるため、1回の回答�
 
 ### 東京のLLMO対策の費用はいくらですか？
 
-公式に料金を掲載している会社では、シンプリックの伴走支援が月10万円（SEOコンサルティングを契約していれば月5万円）、アウンコンサルティングのAIOリサーチが月10万円から、アドマノが初期費用555,000円と月額110,000円から（中小企業向けの格安AIO/LLMO対策は月額10万円から）、メディアグロースが月20万円からです。ナイルはLLMO単体で月30万円から・SEOとセットで月60万円から、デジマケは3か月の立ち上げが月40万〜80万円、伴走運用が月60万〜120万円（目安）となっています。含まれる作業と契約期間が会社ごとに異なるため、見積もりでは総額と作業内容を並べて比較します。
+公式に料金を掲載している会社では、シンプリックの伴走支援が月10万円（SEOコンサルティングを契約していれば月5万円）、アウンコンサルティングのAIOリサーチが月10万円から、アドマノが初期費用555,000円と月額110,000円から（中小企業向けの格安AIO/LLMO対策は月額10万円から）、メディアグロースが月20万円から、and mediaが初月総額30万円・2か月目以降は月5万円から（6か月〜）です。ナイルはLLMO単体で月30万円から・SEOとセットで月60万円から、デジマケは3か月の立ち上げが月40万〜80万円、伴走運用が月60万〜120万円（目安）となっています。含まれる作業と契約期間が会社ごとに異なるため、見積もりでは総額と作業内容を並べて比較します。
 
 ### 東京のAIO対策会社のおすすめはどこですか？
 
@@ -254,7 +270,7 @@ AIの回答は同じ質問でも日によって変わるため、1回の回答�
 
 ### LLMO対策の診断だけを単発で依頼できますか？
 
-対応している会社があります。シンプリックのスポット診断が30万円、SEデザインの診断が60万円、デジマケの診断が30万〜60万円、メディアグロースの診断が30万円からで、CINCも単発の有料診断を用意しています。ナイル・CINC・メディアグロースのほか、アドマノ（SEO/LLMO無料診断）とnito（無料の現状分析）にも無料の診断があります。
+対応している会社があります。シンプリックのスポット診断が30万円、SEデザインの診断が60万円、デジマケの診断が30万〜60万円、メディアグロースの診断が30万円からで、CINCも単発の有料診断を用意しています。ナイル・CINC・メディアグロースのほか、アドマノ（SEO/LLMO無料診断）とnito（無料の現状分析）、and media（無料AI検索診断）にも無料の診断があります。
 
 ### 東京のAIO対策会社は成果を保証していますか？
 
@@ -266,5 +282,5 @@ CINCは公式の案内で3〜6カ月ほどで成果が出始めるケースが�
 
 ## 出典
 
-- 各社の公式サイト（2026年11月19日確認、2026年11月27日に料金・無料の窓口・URLを再確認）: [nito AIO対策・LLMO対策のコンサルティングと実行支援](/aio/)・<a href="https://www.seohacks.net/service/llmo-consulting/" rel="nofollow noopener" target="_blank">ナイル LLMOコンサルティング</a>（拠点は<a href="https://www.seohacks.net/company/" rel="nofollow noopener" target="_blank">会社概要</a>）・<a href="https://www.cinc-j.co.jp/service/analytics/geoconsulting/" rel="nofollow noopener" target="_blank">CINC AI検索最適化コンサルティング</a>（拠点は<a href="https://www.cinc-j.co.jp/service/analytics/column/llmo-consulting-companies/" rel="nofollow noopener" target="_blank">同社のコラム</a>の会社情報）・<a href="https://digimake.co.jp/service/llmo/" rel="nofollow noopener" target="_blank">デジマケ LLMO対策</a>・<a href="https://www.switchitmaker2.com/service/llmo-consulting/" rel="nofollow noopener" target="_blank">東京SEOメーカー LLMOコンサルティング</a>（格安AIO/LLMO対策は<a href="https://www.switchitmaker2.com/service/kakuyasu-llmo/" rel="nofollow noopener" target="_blank">別のページ</a>）・<a href="https://www.sedesign.co.jp/service/llmo/" rel="nofollow noopener" target="_blank">SEデザイン LLMO診断・伴走支援</a>・<a href="https://simplique.jp/llmo-consulting/" rel="nofollow noopener" target="_blank">シンプリック LLMO対策支援</a>（拠点は<a href="https://simplique.jp/company/" rel="nofollow noopener" target="_blank">会社情報</a>）・<a href="https://www.auncon.co.jp/service/seo/aio-consulting" rel="nofollow noopener" target="_blank">アウンコンサルティング AIOコンサルティング</a>（拠点は<a href="https://www.auncon.co.jp/company/about/" rel="nofollow noopener" target="_blank">会社概要</a>）・<a href="https://media-growth.co.jp/llmo-service/" rel="nofollow noopener" target="_blank">メディアグロース LLMOコンサルティング</a>
+- 各社の公式サイト（2026年11月19日確認、2026年11月27日に料金・無料の窓口・URLを再確認）: [nito AIO対策・LLMO対策のコンサルティングと実行支援](/aio/)・<a href="https://www.seohacks.net/service/llmo-consulting/" rel="nofollow noopener" target="_blank">ナイル LLMOコンサルティング</a>（拠点は<a href="https://www.seohacks.net/company/" rel="nofollow noopener" target="_blank">会社概要</a>）・<a href="https://www.cinc-j.co.jp/service/analytics/geoconsulting/" rel="nofollow noopener" target="_blank">CINC AI検索最適化コンサルティング</a>（拠点は<a href="https://www.cinc-j.co.jp/service/analytics/column/llmo-consulting-companies/" rel="nofollow noopener" target="_blank">同社のコラム</a>の会社情報）・<a href="https://digimake.co.jp/service/llmo/" rel="nofollow noopener" target="_blank">デジマケ LLMO対策</a>・<a href="https://www.switchitmaker2.com/service/llmo-consulting/" rel="nofollow noopener" target="_blank">東京SEOメーカー LLMOコンサルティング</a>（格安AIO/LLMO対策は<a href="https://www.switchitmaker2.com/service/kakuyasu-llmo/" rel="nofollow noopener" target="_blank">別のページ</a>）・<a href="https://www.sedesign.co.jp/service/llmo/" rel="nofollow noopener" target="_blank">SEデザイン LLMO診断・伴走支援</a>・<a href="https://simplique.jp/llmo-consulting/" rel="nofollow noopener" target="_blank">シンプリック LLMO対策支援</a>（拠点は<a href="https://simplique.jp/company/" rel="nofollow noopener" target="_blank">会社情報</a>）・<a href="https://www.auncon.co.jp/service/seo/aio-consulting" rel="nofollow noopener" target="_blank">アウンコンサルティング AIOコンサルティング</a>（拠点は<a href="https://www.auncon.co.jp/company/about/" rel="nofollow noopener" target="_blank">会社概要</a>）・<a href="https://media-growth.co.jp/llmo-service/" rel="nofollow noopener" target="_blank">メディアグロース LLMOコンサルティング</a>・and media <a href="https://andmedia.co.jp/aeo/" rel="nofollow noopener" target="_blank">and AEO</a>（2026年12月19日確認、拠点は<a href="https://andmedia.co.jp/company/" rel="nofollow noopener" target="_blank">会社情報</a>）
 - Google 検索セントラル「[SEO 業者の利用を検討する](https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=ja)」
