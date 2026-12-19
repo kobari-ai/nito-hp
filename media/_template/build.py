@@ -234,9 +234,11 @@ def company_cards(body_html: str, slug: str) -> str:
             if (ROOT / "images" / slug / f"co_{int(c['n']):02d}.jpg").exists():
                 shots[int(c["n"])] = c
     pat = re.compile(
-        r'(<h3[^>]*>(\d+)\. .*?</h3>)\s*'
-        r'<p><strong>向いている会社</strong>[:：]\s*(.*?)</p>\s*'
-        r'<div class="tbl"><table class="stack">(.*?)</table></div>'
+        r'(<h3[^>]*>(\d+)\. (?:(?!</h3>).)*?</h3>)\s*'
+        r'<p><strong>向いている会社</strong>[:：]\s*((?:(?!</p>).)*?)</p>\s*'
+        # 2026-12-19: 列が4つの表は 12/4 から横スクロールの形（tbl-hint＋tbl--wide）で出る。前は「<div class="tbl">」だけを探していて、
+        # 向いている会社の段落から先の別の表まで1枚のカードにつながっていた（東京の記事で10社が1枚に）。どちらの形も受け、段落・表をまたがない
+        r'(?:<p class="tbl-hint">[^<]*</p>)?<div class="tbl(?: tbl--wide)?"><table class="stack(?: wide)?(?: even)?">((?:(?!</table>).)*?)</table></div>'
         r'(.*?)(?=<h[23][ >]|$)', re.S)
 
     def repl(m):
