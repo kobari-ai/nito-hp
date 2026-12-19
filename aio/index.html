@@ -1100,19 +1100,21 @@ h1,h2,h3,h4,.lead,.tech__then,.fv__points li{word-break:keep-all;overflow-wrap:a
 /* 1b. FV 直下の支援事例の帯（lp_1218）。参考元は HTML コメントのとおり。写真は縦の中央、文字のかたまりも縦の中央 */
 .cs1{background:#fff;padding:64px 0 88px}
 .cs1__card{margin:40px auto 0;max-width:920px;display:grid;grid-template-columns:360px minmax(0,1fr);gap:36px;background:#fff;border:1px solid var(--line2);border-radius:16px;padding:20px}
-.cs1__ph{position:relative;display:block;aspect-ratio:9/5;align-self:center;border-radius:12px;overflow:hidden;background:#e9e6df}
+.cs1__ph{position:relative;display:block;align-self:stretch;min-height:160px;border-radius:12px;overflow:hidden;background:#e9e6df}
 .cs1__ph>img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
-.cs1__bd{min-width:0;padding:0 8px 3px 0;display:flex;flex-direction:column;justify-content:center}
-.cs1__nm{font-size:20px;font-weight:700;color:var(--brand-dark);line-height:1.3}
+.cs1__bd{min-width:0;padding:0 8px 0 0;display:flex;flex-direction:column;justify-content:center;position:relative;top:-1px}
+.cs1__nm{font-size:20px;font-weight:700;color:var(--brand-dark);line-height:1}
 .cs1__ind{margin-top:3px;font-size:15px;color:#667085;line-height:1.4}
 .cs1__t{margin-top:12px;word-break:normal;font-size:25px;font-weight:700;line-height:1.55;color:var(--ink)}
+.cs1__nb{white-space:nowrap}
 .cs1__more{align-self:flex-start;margin-top:16px;display:inline-flex;align-items:center;gap:4px;font-size:17px;font-weight:700;line-height:1;color:var(--brand-dark);text-decoration:none}
 .cs1__more svg{width:16px;height:16px;transition:transform .15s}
 .cs1__more:hover svg{transform:translateX(3px)}
 @media (max-width:900px){
   .cs1{padding:48px 0 64px}
   .cs1__card{grid-template-columns:1fr;gap:18px;max-width:560px;padding:16px}
-  .cs1__bd{padding:2px 4px 6px}
+  .cs1__ph{aspect-ratio:9/5}
+  .cs1__bd{padding:2px 4px 6px;top:0}
 }
 @media (max-width:600px){
   .cs1__card{margin-top:28px;padding:12px}
@@ -1226,7 +1228,7 @@ h1,h2,h3,h4,.lead,.tech__then,.fv__points li{word-break:keep-all;overflow-wrap:a
       <div class="cs1__bd">
         <p class="cs1__nm">株式会社タックスナップ</p>
         <p class="cs1__ind">SaaS企業（確定申告アプリ）</p>
-        <h3 class="cs1__t">AI経由の会員登録者が5ヶ月で約6.7倍に。会計SaaSのタックスナップがAI検索で選ばれるまで</h3>
+        <h3 class="cs1__t">AI経由の会員登録者が5ヶ月で<span class="cs1__nb">約6.7倍に。</span><span class="cs1__nb">会計SaaSのタックスナップが</span><span class="cs1__nb">AI検索で選ばれるまで</span></h3>
         <a class="cs1__more" href="/aio/case/taxnap/">事例を読む<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M5 2.5 9.5 7 5 11.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
     </article>
