@@ -1099,12 +1099,12 @@ h1,h2,h3,h4,.lead,.tech__then,.fv__points li{word-break:keep-all;overflow-wrap:a
 <style>
 /* 1b. FV 直下の支援事例の帯（lp_1218）。参考元は HTML コメントのとおり。写真は縦の中央、文字のかたまりも縦の中央 */
 .cs1{background:#fff;padding:64px 0 88px}
-.cs1__card{margin:40px auto 0;max-width:920px;display:grid;grid-template-columns:360px minmax(0,1fr);gap:36px;background:#fff;border:1px solid var(--line2);border-radius:16px;padding:20px}
+.cs1__card{margin:40px auto 0;max-width:920px;display:grid;grid-template-columns:360px minmax(0,1fr);gap:36px;background:#fff;border:0;border-radius:16px;padding:20px;box-shadow:0 2px 14px rgba(0,0,0,.07)}
 .cs1__ph{position:relative;display:block;align-self:stretch;min-height:160px;border-radius:12px;overflow:hidden;background:#e9e6df}
 .cs1__ph>img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 .cs1__bd{min-width:0;padding:0 8px 0 0;display:flex;flex-direction:column;justify-content:center;position:relative;top:-1px}
 .cs1__nm{font-size:20px;font-weight:700;color:var(--brand-dark);line-height:1}
-.cs1__ind{margin-top:3px;font-size:15px;color:#667085;line-height:1.4}
+.cs1__bd .case-tag{align-self:flex-start;margin:1px 0 10px;line-height:1.2}
 .cs1__t{margin-top:12px;word-break:normal;font-size:25px;font-weight:700;line-height:1.55;color:var(--ink)}
 .cs1__nb{white-space:nowrap}
 .cs1__more{align-self:flex-start;margin-top:16px;display:inline-flex;align-items:center;gap:4px;font-size:17px;font-weight:700;line-height:1;color:var(--brand-dark);text-decoration:none}
@@ -1219,16 +1219,17 @@ h1,h2,h3,h4,.lead,.tech__then,.fv__points li{word-break:keep-all;overflow-wrap:a
      ・節の置き場所とカードの形（FV の下・2画面目、見出し＋白いカード。左に写真・右に社名[色]＋業種＋太い題[ページタイトル全文]＋「事例を読む ›」）… umoren https://umoren.ai/ の「成功事例」
        数値: カード白・角丸16・内側16〜20・写真の角丸12・社名/業種/題/リンクを詰めて積む
      ・写真は小さめ・文字は重ねない・上下中央で並べる… LANY https://lany.co.jp/work/leap-beauty-clinic と事例ページ冒頭の形
-     題は途中で改行を指定せず、文字数で自然に折り返す（12/18 希一さん） -->
+     題は途中で改行を指定せず、文字数で自然に折り返す（12/18 希一さん）。「約6.7倍に。」だけ折らない
+     12/20 希一さん: 業種は支援実績と同じラベル「SaaS企業」を社名の上に、カードは「AIO対策が必要な理由」（.why__c）と同じ影で枠線なし -->
 <section class="sec cs1" id="case-taxnap">
   <div class="wrap">
     <h2 class="h2">AIO対策の支援事例</h2>
     <article class="cs1__card">
       <a class="cs1__ph" href="/aio/case/taxnap/" tabindex="-1" aria-hidden="true"><img src="/aio/img/v14/case_taxnap_kv_1100.jpg" srcset="/aio/img/v14/case_taxnap_kv_640.jpg 640w, /aio/img/v14/case_taxnap_kv_1100.jpg 1100w" sizes="(max-width:900px) 100vw, 360px" width="1100" height="611" alt="タックスナップの看板を持つ、タックスナップ CMO の永岡さんと nito 代表の岡村" loading="lazy"></a>
       <div class="cs1__bd">
+        <span class="case-tag">SaaS企業</span>
         <p class="cs1__nm">株式会社タックスナップ</p>
-        <p class="cs1__ind">SaaS企業（確定申告アプリ）</p>
-        <h3 class="cs1__t">AI経由の会員登録者が5ヶ月で<span class="cs1__nb">約6.7倍に。</span><span class="cs1__nb">会計SaaSのタックスナップが</span><span class="cs1__nb">AI検索で選ばれるまで</span></h3>
+        <h3 class="cs1__t">AI経由の会員登録者が5ヶ月で<span class="cs1__nb">約6.7倍に。</span>会計SaaSのタックスナップがAI検索で選ばれるまで</h3>
         <a class="cs1__more" href="/aio/case/taxnap/">事例を読む<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M5 2.5 9.5 7 5 11.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
     </article>
