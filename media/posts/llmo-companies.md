@@ -171,8 +171,8 @@ desc: LLMOの仕組みとSEOとの違い、自社で始める対策を解説し�
 
 :::linkcard
 url: /media/aio-taisaku-companies/
-title: AIO対策会社おすすめ21選・比較表と費用・選び方
-desc: AIO対策の会社を21社比較し、選び方と費用、SEOとの違いを解説しています。
+title: AIO対策会社おすすめ22選・比較表と費用・選び方
+desc: AIO対策の会社を22社比較し、選び方と費用、SEOとの違いを解説しています。
 :::
 
 ### 会社に頼める仕事
