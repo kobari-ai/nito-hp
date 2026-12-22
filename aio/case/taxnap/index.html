@@ -55,14 +55,15 @@ h1{font-size:32px;line-height:1.55;font-weight:700;margin-top:18px;letter-spacin
    2列（写真｜社名・題・サービス・札）。写真は右の文字のかたまりと上下の端をそろえる（12/18 希一さん、上下のぼかしは不要）。
    社名 14px/900 アクセント色、題 22px/900/1.7/字間.04em、サービスと札 12.5px/500、札は「# 」 */
 .lhero{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch;margin-top:4px}
-.lhero .th{position:relative;overflow:hidden;border-radius:var(--r);min-height:200px}
+.lhero .th{position:relative;overflow:hidden;border-radius:var(--r);aspect-ratio:5/3}
 .lhero .th img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
-.lhero .tx{display:flex;flex-direction:column}
-.lhero .co{font-size:14px;font-weight:900;color:var(--deep);line-height:1;margin-top:-1px}
-.lhero h1{font-size:22px;font-weight:900;line-height:1.7;letter-spacing:.04em;margin:12px 0 14px}
-.lhero .sv{font-size:12.5px;font-weight:500;line-height:1.6}
+.lhero .tx{display:flex;flex-direction:column;justify-content:center;padding-top:4px}
+.lhero p{margin:0}
+.lhero .co{font-size:18px;font-weight:900;color:var(--deep);line-height:1;margin-top:-1px}
+.lhero h1{font-size:22px;font-weight:900;line-height:1.65;letter-spacing:.04em;margin:16.5px 0 14px}
+.lhero .sv{font-size:16px;font-weight:500;line-height:1.6}
 .lhero .sv time{margin-left:14px;color:var(--mute)}
-.lhero .tg{display:flex;flex-wrap:wrap;gap:12px;list-style:none;margin-top:8px;font-size:12.5px;font-weight:500;line-height:1}
+.lhero .tg{display:flex;flex-wrap:wrap;gap:12px;list-style:none;margin-top:0;font-size:16px;font-weight:500;line-height:1.6}
 /* 読んでほしい所は太字（12/18 希一さん「マーカーはダサい、太字に」。バズ部の事例は成果の文、SmartHR の事例は答えごとの要の文を段落内で太字にしている） */
 .s strong,.lead strong,p strong{font-weight:700}
 .hero{margin-top:36px}
@@ -208,7 +209,7 @@ figcaption{font-size:12.5px;color:var(--mute);margin-top:10px;line-height:1.8}
  .flowt .ar{border-left-width:8px;border-top-width:7px;border-bottom-width:7px}
  .bar{grid-template-columns:7.8em 1fr;font-size:12px;line-height:1.5}
  .hero .kv{border-radius:14px}.hero .kv .copy{left:7%;right:7%;top:3%;border-radius:6px}.hero .kv .copy small{font-size:10px;letter-spacing:.05em;padding:2px 6px}.hero .kv .copy b{font-size:12.5px;letter-spacing:.02em;line-height:1.4;padding:3px 6px 4px}
- .lhero{grid-template-columns:1fr;gap:18px}.lhero h1{font-size:20px}.lhero .th{min-height:0;height:0;padding-top:56.25%;align-self:start}.lhero .co{line-height:1.5}
+ .lhero{grid-template-columns:1fr;gap:15px}.lhero h1{font-size:20px;margin:14px 0 14px}.lhero .th{aspect-ratio:auto;height:0;padding-top:56.25%;align-self:start}.lhero .co{font-size:17px;line-height:1.4}.lhero .tx{justify-content:flex-start;padding-top:0}
  .hero .logos{gap:18px;padding:13px 0 12px}.hero .logos .tx{height:22px}.hero .logos .nt{height:19px}.hero .logos i{height:18px}
  .cta{padding:30px 20px}.cta .h{font-size:18px}
  .ft__in{padding:32px 20px}
@@ -227,7 +228,7 @@ figcaption{font-size:12.5px;color:var(--mute);margin-top:10px;line-height:1.8}
 <div class="wide"><header class="lhero">
 <div class="th"><img src="/aio/case/taxnap/img/kv_group_wide.jpg" alt="タックスナップのオフィスで看板を持つ永岡さんと岡村" width="1800" height="1000"></div>
 <div class="tx">
-<p class="co">株式会社タックスナップ</p>
+<p class="co">株式会社タックスナップ様</p>
 <h1>AI経由の会員登録者が5ヶ月で約6.7倍に。会計SaaSのタックスナップがAI検索で選ばれるまで</h1>
 <p class="sv">AIO対策（AI検索対策）<time>2026年12月</time></p>
 <ul class="tg"><li># 支援事例</li><li># SaaS</li><li># 確定申告アプリ</li></ul>
