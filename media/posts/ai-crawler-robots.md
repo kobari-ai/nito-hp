@@ -71,7 +71,7 @@ Google-Extendedだけは扱いが違います。Googleの説明にあるGoogle-E
 
 Google-Extendedを止めればGoogleのAIをまとめて断れる、と考えて設定する会社は少なくありません。Googleの一覧の原文は「Google-Extended が Google 検索でのサイトの登録に影響したり、Google 検索でのランキング シグナルとして使用されたりすることはありません」です。**Google-Extendedが効くのはGeminiの学習とGeminiアプリなどの根拠づけで、Google検索のAIによる概要に出るかどうかは対象に入っていません。**
 
-Google検索のAI機能から外す設定は、2026年8月31日に全サイトへ広がったSearch Consoleの「[検索の生成 AI 設定](https://support.google.com/webmasters/answer/16908024?hl=ja)」です。対象はAIによる概要・AIモード・Discoverの生成AI機能で、既定は「含める」になっています。除外を選ぶと、それらの機能でリンクも回答の根拠としての利用も無くなり、表示も流入も止まる仕組みです。通常の検索の順位には使わないとヘルプにあります。
+Google検索のAI機能から外す設定は、2026年8月31日に全サイトへ広がったSearch Consoleの「[検索の生成 AI 設定](https://support.google.com/webmasters/answer/16908024?hl=ja)」です。対象はAIによる概要・AIモード・Discoverの[生成AI機能](/media/gsc-ai-mode/)で、既定は「含める」になっています。除外を選ぶと、それらの機能でリンクも回答の根拠としての利用も無くなり、表示も流入も止まる仕組みです。通常の検索の順位には使わないとヘルプにあります。
 
 <figure class="post-figure"><img src="/media/images/ai-crawler-robots/acrb_02_google.png" alt="GoogleのAIは設定が2つに分かれる。Google-ExtendedはGeminiの学習とGeminiアプリの根拠づけ、Search Consoleの検索の生成AI設定はAIによる概要とAIモード" loading="lazy"></figure>
 
