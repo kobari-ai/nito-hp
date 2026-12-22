@@ -1,17 +1,18 @@
 ---
-title: 【2026年12月】中小企業のAIO対策会社9選・最低月額と契約期間・自社でやる範囲
+title: 【2026年12月】中小企業のAIO対策会社10選・最低月額と契約期間・自社でやる範囲
 date: 2026-11-23
+modified: 2026-12-22
 category: AI検索対策
-description: 中小企業がAIO対策を始めるときに自社でやる範囲と、頼める9社を比較。各社の公式に載る最低の月額・最低契約期間・社内に残る作業を1つの表に並べ、最低月額×契約期間で最初の契約にいくらかかるかを計算しました。
+description: 中小企業がAIO対策を始めるときに自社でやる範囲と、頼める10社を比較。各社の公式に載る最低の月額・最低契約期間・社内に残る作業を1つの表に並べ、最低月額×契約期間で最初の契約にいくらかかるかを計算しました。
 keyword: aio対策 中小企業
 cover_tag: 中小企業向け
-cover_headline: 中小企業のAIO対策会社9選
+cover_headline: 中小企業のAIO対策会社10選
 cover_sub: 最低月額・契約期間・社内の作業
 ---
 
 中小企業のAIO対策は、対象顧客・地域・料金・実績といった社内にしかない一次情報と公開前の確認を自社で用意し、記事の制作やサイトの修正のうち社内で対応できない部分だけを外部に依頼すると、少ない予算でも始められます。依頼先は月額の安さより、社内に残る作業と、最低契約期間を掛けた総額で選ぶのがおすすめです。
 
-中小企業のAI検索対策を支援する株式会社nitoが書いている記事で、月15万円までで始められるプランを公式サイトに掲載している8社と比較しました。nitoは2番目に載せています。比較するのは社内に残る作業・最低月額・最低契約期間の3点です。
+中小企業のAI検索対策を支援する株式会社nitoが書いている記事で、月15万円までで始められるプランを公式サイトに掲載している9社と比較しました。nitoは2番目に載せています。比較するのは社内に残る作業・最低月額・最低契約期間の3点です。
 
 :::takeaways
 - 依頼側の作業を公式サイトに掲載している会社（Mesut・エイチリンク・nito）では、一次情報の提供と公開前の確認がどれも依頼側の担当になっているため、先に自社で整備しておくと依頼する範囲を絞れる
@@ -61,9 +62,9 @@ Googleは同じガイドで、Google検索ではコンテンツのチャンク�
 
 ここまでの作業のうち、公開前の確認や情報の更新を継続できる人が社内にいない部分が、外部に依頼する範囲です。
 
-## 中小企業のAIO対策会社9選の比較表
+## 中小企業のAIO対策会社10選の比較表
 
-選定基準は**月15万円までで始められるプランを公式サイトに掲載し、2026年12月1日時点で提供していて、料金か支援範囲が公式サイトの記載から読み取れること**です。該当した会社のうち8社に、執筆元のnitoを加えました。同じ条件に当てはまるシンプリック（LLMO伴走支援 月10万円）とアウンコンサルティング（AIOリサーチ 月10万円〜、3ヶ月〜）は、[東京のLLMO対策・AIO対策会社おすすめ10選](/media/tokyo-aio-companies/)で比較しています。NEXER Groupは公開の料金がないため掲載していません。他の会社は最低月額が低い順、同額なら最低契約期間が短い順に並べ、nitoは2番目に載せています。公式サイトに記載がない項目は「記載なし」としました。
+選定基準は**月15万円までで始められるプランを公式サイトに掲載し、2026年12月1日時点で提供していて、料金か支援範囲が公式サイトの記載から読み取れること**です。該当した会社のうち9社に、執筆元のnitoを加えました。同じ条件に当てはまるシンプリック（LLMO伴走支援 月10万円）とアウンコンサルティング（AIOリサーチ 月10万円〜、3ヶ月〜）は、[東京のLLMO対策・AIO対策会社おすすめ10選](/media/tokyo-aio-companies/)で比較しています。NEXER Groupは公開の料金がないため掲載していません。他の会社は最低月額が低い順、同額なら最低契約期間が短い順に並べ、nitoは2番目に載せています。10番目のand mediaは、2か月目以降が月5万円のプランがあり、2026年12月22日に追加した会社です。公式サイトに記載がない項目は「記載なし」としました。
 
 <!-- table:even -->
 | 会社 | 社内に残る作業 | 最低の月額（公式） | 最低契約期間 |
@@ -77,10 +78,11 @@ Googleは同じガイドで、Google検索ではコンテンツのチャンク�
 | ウェブココル株式会社（地域の会社・店舗向け） | 記載なし | 月10万円〜（対策するAIを1つに限定） | 記載なし（全AI対応は6か月〜） |
 | GMO AIOブースト（GMO NIKKO） | 施策の実行（社内にWeb・SEO担当がいる企業向け） | 月10万円（税の表記なし・ツール） | 12か月 |
 | フォワードX株式会社 | 記載なし（社内の対応は案内を受ける） | 月15万円（税抜・記事月3本まで） | 3か月 |
+| and media株式会社 | 記載なし | 月5万円（税抜・2か月目以降のMonitor。初期施策を申し込むと初月は総額30万円） | 6か月 |
 
 **表の金額は各社が公式サイトに掲載している最小の構成で、含まれる作業は会社ごとに大きく異なります。** 月10万円以下の継続プランは計測・助言・相談が中心で、実行は社内に残る形がほとんどです。例外はMesutのスポット改善（10万円〜、一括）で、構造化データの実装まで含みます。税込と税別の表記も会社ごとに異なるので、見積もりでは条件を統一して比較してください。
 
-## 9社の特徴
+## 10社の特徴
 
 ### 1. DolphinX AIO（株式会社メディアリーチ）
 
@@ -132,6 +134,14 @@ Googleは同じガイドで、Google検索ではコンテンツのチャンク�
 
 **フォワードX株式会社**: 公式サイトは、現状把握用の無料診断（0円）と、有料の2プランを提供しています。ベーシックは月15万円（税抜、1ブランド、最低3か月）で、競合3社までの分析、プロンプト分析・SOV分析、新規コンテンツ作成（月3記事まで）、FAQ・構造化の最適化提案、月次の定例と月次レポートが含まれます。月30万円のプロフェッショナルでは、記事が月10本まで、既存記事のリライト、WordPressの簡易修正が追加されます。社内に専門の担当者がいなくても進められるとしており、**記事の制作を月額に含めて依頼したい会社**の候補です。
 
+### 10. and media株式会社
+
+**and media株式会社**: SEO・AEO対策を通じてBtoB企業の集客を支援するWebマーケティング会社です。AEO（AI検索最適化）サービス「and AEO」を提供しており、ChatGPTやGemini、GoogleのAI Overviewsなどで自社サービスが推薦されるためのコンサルティングを実施しています。
+
+AI検索における自社と競合の推薦状況を分析し、AIが理解しやすいサイト構造の整備や、比較記事の制作、第三者メディアへの掲載まで一貫して支援できる点が強みです。公式サイトの料金は月額のプランが4つあり、2か月目以降は月5万円（Monitor・継続の観測と通知）・月15万円・月30万円・月50万円〜（税抜）です。最低契約期間は6か月で、Monitorの初期施策（計測環境の構築など）は任意で、申し込む場合は初月総額30万円、申し込まない場合は初月から月5万円で利用できます。無料のAI検索診断もあります。
+
+AI検索での認知拡大だけでなく、比較・検討段階の見込み顧客からの問い合わせや商談獲得を強化したい中小企業に向いています。
+
 ## 最初の契約の総額はいくら？
 
 **最低契約期間がある会社では、最低月額に期間を掛けた最初の契約の総額は18万円から120万円まで差があります。** 同じ月額でも期間によって総額が変わるため、月額の安さだけで選ぶと判断を誤ります。
@@ -139,6 +149,7 @@ Googleは同じガイドで、Google検索ではコンテンツのチャンク�
 | 会社 | 最低月額×最低契約期間 | 最初の契約の総額 | 含まれる作業 |
 |---|---|---|---|
 | DolphinX AIO | 3万円×6か月（税別） | 18万円（12か月契約なら2.7万円×12で32.4万円） | 計測ツール |
+| and media | 月5万円×6か月（Monitor・税抜）。初期施策を申し込むと初月30万円＋月5万円×5か月 | 30万円（初期施策あり55万円） | 継続の観測と通知（初期施策なしの場合） |
 | AtoZ Design | 初期11万円＋5.5万円×6か月（税込） | 44万円 | 記事の企画・構成の指導 |
 | フォワードX | 15万円×3か月（税抜） | 45万円 | 記事月3本までと月次の定例 |
 | アムール | 10万円×6か月（税抜） | 60万円 | 助言と月1回の打ち合わせ |
@@ -162,7 +173,7 @@ Googleは同じガイドで、Google検索ではコンテンツのチャンク�
 
 ### 契約期間と解約の条件
 
-最低契約期間はエイチリンクのようにないもの、フォワードXの3か月、アムールやAtoZ Design・DolphinX AIOの6か月、GMO AIOブーストのツールの12か月に分かれます。月額に期間を掛けた総額と自動更新の有無、解約の連絡の期限も、見積もりの段階で確認が必要です。
+最低契約期間はエイチリンクのようにないもの、フォワードXの3か月、アムールやAtoZ Design・DolphinX AIO・and mediaの6か月、GMO AIOブーストのツールの12か月に分かれます。月額に期間を掛けた総額と自動更新の有無、解約の連絡の期限も、見積もりの段階で確認が必要です。
 
 ### 成果の計測方法と保証
 
@@ -188,5 +199,5 @@ DolphinX AIOは、期間満了時に同一条件で自動更新され、更新�
 
 ## 出典
 
-- 各社の公式サイト（2026年12月1日確認）: [nito AIO対策・LLMO対策のコンサルティングと実行支援](/aio/)・<a href="https://dolphinx.jp/aio/pricing" rel="nofollow noopener" target="_blank">DolphinX AIO 料金プラン</a>・<a href="https://mesut.co.jp/service/llmo/small-business/" rel="nofollow noopener" target="_blank">Mesut 中小企業のLLMO対策</a>・<a href="https://atoz-design.jp/service/llmo/" rel="nofollow noopener" target="_blank">AtoZ Design LLMO・AIO対策コンサルティング</a>・<a href="https://h-link-marketing.co.jp/service/llmo-consulting/" rel="nofollow noopener" target="_blank">エイチリンク 中小企業向け AIOコンサルティング・AIO対策代行</a>・<a href="https://amour-inc.jp/service/aio-consulting/" rel="nofollow noopener" target="_blank">アムール AIOコンサルティング</a>・<a href="https://challenge-seo.jp/local-llmo/" rel="nofollow noopener" target="_blank">ウェブココル LLMO月額コンサルティング</a>・<a href="https://koukoku.jp/service/aio" rel="nofollow noopener" target="_blank">GMO AIOブースト</a>・<a href="https://forwardx.net/aio/" rel="nofollow noopener" target="_blank">フォワードX AIO支援サービス</a>
+- 各社の公式サイト（2026年12月1日確認）: [nito AIO対策・LLMO対策のコンサルティングと実行支援](/aio/)・<a href="https://dolphinx.jp/aio/pricing" rel="nofollow noopener" target="_blank">DolphinX AIO 料金プラン</a>・<a href="https://mesut.co.jp/service/llmo/small-business/" rel="nofollow noopener" target="_blank">Mesut 中小企業のLLMO対策</a>・<a href="https://atoz-design.jp/service/llmo/" rel="nofollow noopener" target="_blank">AtoZ Design LLMO・AIO対策コンサルティング</a>・<a href="https://h-link-marketing.co.jp/service/llmo-consulting/" rel="nofollow noopener" target="_blank">エイチリンク 中小企業向け AIOコンサルティング・AIO対策代行</a>・<a href="https://amour-inc.jp/service/aio-consulting/" rel="nofollow noopener" target="_blank">アムール AIOコンサルティング</a>・<a href="https://challenge-seo.jp/local-llmo/" rel="nofollow noopener" target="_blank">ウェブココル LLMO月額コンサルティング</a>・<a href="https://koukoku.jp/service/aio" rel="nofollow noopener" target="_blank">GMO AIOブースト</a>・<a href="https://forwardx.net/aio/" rel="nofollow noopener" target="_blank">フォワードX AIO支援サービス</a>・and media <a href="https://andmedia.co.jp/aeo/" rel="nofollow noopener" target="_blank">and AEO</a>（2026年12月22日確認）
 - Google 検索セントラル「[Google 検索の生成 AI 機能向けにウェブサイトを最適化する](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=ja)」（2026年11月23日確認）
