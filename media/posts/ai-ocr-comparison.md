@@ -1,6 +1,7 @@
 ---
 title: 【2026年11月】AI-OCR比較8選｜書類の型別のおすすめ・料金・無料トライアル
 date: 2026-11-19
+modified: 2026-12-23
 category: AI活用
 description: AI-OCRの主要8製品を公式の情報で比較。定型・非定型・手書きという書類の型別に向く製品、料金の決まり方と月300枚の試算、無料で試す方法、生成AI型との違い、導入の流れと事例まで解説します。
 cover_tag: 導入担当向け
@@ -52,7 +53,7 @@ AI-OCRは紙やPDF・画像の文字をAIで読み取り、システムで使え
 
 ## おすすめのAI-OCR比較8選
 
-ここでは汎用型（DX Suite・SmartRead・スマートOCR）、現場向け（LINE WORKS PaperOn）、オンプレミス型（DynaEye 11）、BPO型（eas）、生成AI型（PATPOST・Gen Drive）の順に並べた8製品です。**料金は各社の料金ページに出ている金額を掲載します**。DX Suite・SmartRead・LINE WORKS PaperOn・DynaEye 11・PATPOSTは税抜の表記があり、スマートOCR・eas・Gen Driveは料金ページに税込か税抜かの表記がありません。
+選定基準は公式サイトで得意な書類と料金が確認でき、今も提供しているAI-OCRであることです。2026年11月19日に各社の公式サイトで確認し、基準を満たした8製品を、汎用型（DX Suite・SmartRead・スマートOCR）、現場向け（LINE WORKS PaperOn）、オンプレミス型（DynaEye 11）、BPO型（eas）、生成AI型（PATPOST・Gen Drive）の順に並べました。**料金は各社の料金ページに出ている金額を掲載します**。DX Suite・SmartRead・LINE WORKS PaperOn・DynaEye 11・PATPOSTは税抜の表記があり、スマートOCR・eas・Gen Driveは料金ページに税込か税抜かの表記がありません。
 
 | 製品（提供元） | 得意な書類（公式の記載） | 料金の決まり方 | 公開の最低料金 |
 |---|---|---|---|
