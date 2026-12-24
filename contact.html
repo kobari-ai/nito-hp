@@ -10,6 +10,21 @@
       gtag('js', new Date());
       gtag('config', 'G-4LTJW13T70');
     </script>
+    <!-- ChatGPT 広告の計測 Pixel（2026-12-24。広告からの訪問を /aio/ で覚え、問い合わせ完了で lead_created を送る） -->
+    <script>
+      (function (w, d, s, u) {
+        if (w.oaiq) return;
+        var q = function () { q.q.push(arguments); };
+        q.q = [];
+        w.oaiq = q;
+        var js = d.createElement(s);
+        js.async = true;
+        js.src = u;
+        var f = d.getElementsByTagName(s)[0];
+        f.parentNode.insertBefore(js, f);
+      })(window, document, "script", "https://bzrcdn.openai.com/sdk/oaiq.min.js");
+      oaiq("init", { pixelId: "WFpet1GGoj4audY6DjEUQM" });
+    </script>
     <!-- Microsoft Clarity -->
     <script type="text/javascript">
       (function(c,l,a,r,i,t,y){
@@ -1082,6 +1097,10 @@
                         lead_category: payload.category || '',
                         lead_referral: payload.referral || ''
                     });
+                }
+                // ChatGPT 広告: generate_lead と同じ相談だけ lead_created を送る（業務提携・イベントは数えない）
+                if (typeof oaiq === 'function' && !['partnership', 'event'].includes(categoryValue)) {
+                    oaiq('measure', 'lead_created', { type: 'customer_action' });
                 }
             } catch (error) {
                 console.error('[contact] 送信失敗:', error);
