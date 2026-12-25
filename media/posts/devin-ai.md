@@ -214,6 +214,10 @@ desc: 仕様駆動開発のKiroの料金と、AWSのIDで会社に入れる条�
 
 CognitionがWindsurfを買収し、2026年6月2日にWindsurfはDevin Desktopに名前を変えました。エディタや設定はそのまま使え、料金も変わっていません。
 
+### Devin DesktopはAIエージェントですか？
+
+Devin Desktop自体はエージェントではなく、手元とクラウドのエージェントをまとめて動かすエディタです。作業を任せる本体はクラウドで動くDevinで、Desktopはその進捗を画面で確認し結果を取り込む窓口です。
+
 ### DevinのACUはいくらですか？
 
 ACUの単価は公開されておらず、Enterpriseの契約ごとに決まります。Pro・Max・Teamsの支払いはACUではなく、プランの利用枠とドル建てのクレジットです。
