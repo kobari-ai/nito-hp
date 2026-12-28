@@ -207,7 +207,7 @@ nitoでは買取を考える売主の質問をChatGPT・Gemini・AIモードな�
 
 ### AIO対策とLLMO対策は違いますか？
 
-呼び方の違いで、どちらもAIの回答に自社の名前が挙がるようにする取り組みです。GoogleのAIによる概要やAIモードが中心ならAIO、ChatGPTやGeminiまで含めるならLLMOと呼ぶことが多いです。AIO対策の呼び方で依頼先を探すなら、「[AIO対策会社おすすめ23選](/media/aio-taisaku-companies/)」が比較に使えます。
+呼び方の違いで、どちらもAIの回答に自社の名前が挙がるようにする取り組みです。GoogleのAIによる概要やAIモードが中心ならAIO、ChatGPTやGeminiまで含めるならLLMOと呼ぶことが多いです。AIO対策の呼び方で依頼先を探すなら、「[AIO対策会社おすすめ22選](/media/aio-taisaku-companies/)」が比較に使えます。
 
 ### 買取と仲介を比べる質問でも名前は挙がりますか？
 
