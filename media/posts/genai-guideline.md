@@ -162,7 +162,7 @@ JDLAのひな形は【（例）会社】【セキュリティ部門】など【�
 
 :::linkcard
 url: /media/genai-training-companies/
-title: 法人向け生成AI研修おすすめ7選
+title: 法人向け生成AI研修おすすめ8選
 desc: 法人向けの生成AI研修を形式・対応するAIツール・料金で比較し、助成金の改正点まで解説しています。
 :::
 
