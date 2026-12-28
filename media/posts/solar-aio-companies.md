@@ -195,7 +195,7 @@ nitoでは狙いたい質問をChatGPT・Gemini・AIモードなどに実際に�
 
 ### AIO対策とLLMO対策は違いますか？
 
-AIの回答で自社の名前が挙がるようにする取り組みを指す点は同じで、違うのは呼び方です。GoogleのAIによる概要やAIモードを中心に言うときはAIO、ChatGPTやGeminiなどの対話型AIを含めて言うときはLLMOと呼ぶことが多いです。AIO対策の呼び方で依頼先を探すなら、「[AIO対策会社おすすめ23選](/media/aio-taisaku-companies/)」が比較に使えます。
+AIの回答で自社の名前が挙がるようにする取り組みを指す点は同じで、違うのは呼び方です。GoogleのAIによる概要やAIモードを中心に言うときはAIO、ChatGPTやGeminiなどの対話型AIを含めて言うときはLLMOと呼ぶことが多いです。AIO対策の呼び方で依頼先を探すなら、「[AIO対策会社おすすめ22選](/media/aio-taisaku-companies/)」が比較に使えます。
 
 ### 何から始めればいいですか？
 

@@ -274,7 +274,7 @@ desc: AIが誤った情報を答える原因と、参照元を整える直し方
 
 ### 採用のLLMO対策とAIO対策は違いますか？
 
-依頼先がどちらの呼び名を使っていても、ChatGPTやGeminiなどの対話型AIとGoogleのAIモードのどこまでを対象にするかを確認してください。依頼先を広く探すなら[AIO対策会社おすすめ23選](/media/aio-taisaku-companies/)も参考になります。
+依頼先がどちらの呼び名を使っていても、ChatGPTやGeminiなどの対話型AIとGoogleのAIモードのどこまでを対象にするかを確認してください。依頼先を広く探すなら[AIO対策会社おすすめ22選](/media/aio-taisaku-companies/)も参考になります。
 
 ### 採用のLLMO対策は自社だけでできますか？
 
