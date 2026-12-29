@@ -1,6 +1,7 @@
 ---
-title: 【2026年10月】ChatGPTの履歴が消えた原因と戻し方を解説｜検索・アーカイブ・プロジェクト・一時チャット
+title: 【2026年12月】ChatGPTの履歴が消えた原因と戻し方を解説｜検索・アーカイブ・プロジェクト・一時チャット
 date: 2026-09-26
+modified: 2026-12-29
 category: AI検索対策
 description: ChatGPTのチャット履歴が消えたときの原因を6つに分け、探す順番を整理。別のワークスペース、サイドバーに出ないだけの古い会話、アーカイブ、プロジェクト、一時チャット、削除に加え、9月に報告されたアプリの表示の不具合も扱います。
 cover_tag: 使い方
@@ -178,7 +179,7 @@ OpenAIは安全上の目的で一時チャットのコピーを最長30日間保
 
 ### ChatGPTのサイドバーが消えたのはなぜですか？
 
-多くは会話の中身でなく「見えている範囲」の問題で、上の6つの原因のどれかに当たります。まずサイドバーの検索で会話の中の語を入れて探してください。それでも一覧の枠ごと画面から消え、再表示するボタンが見当たらないという報告もあります（OpenAI Developer Communityの投稿、2026年12月18日取得、二次情報・公式の案内はまだありません）。この報告ではウィンドウの幅をスマホサイズまで縮めるか、ページを再読み込みすると表示が戻ったとされています。
+会話が一覧に出ないだけなら、上の6つの原因のどれかを確認します。公式に原因は発表されていません。サイドバーを閉じたあと開くボタンが出なくなるという報告は、[OpenAIの開発者フォーラム](https://community.openai.com/t/regression-no-way-to-reopen-the-sidebar-from-an-open-chat/1400852)に2026年9月から出ています。投稿者はホームに移ると再び表示できたものの、開いていた会話からは離れると書いています。11月5日にはOpenAIのサポートが返信し、ページの再読み込み・ブラウザの更新・表示倍率を標準に戻す・シークレットウィンドウで開く・拡張機能の停止・Ctrl+Shift+Sの操作を案内しました。利用者からはウィンドウの幅をスマホほどに狭めると開くボタンが戻ったという声もあります。
 
 ### ChatGPTのアプリで履歴が消えたのはなぜですか？
 
@@ -222,7 +223,7 @@ OpenAIのサポートは2026年2月に、［もう一度試す］は前の回答
 - OpenAI ヘルプセンター「[ChatGPT ホームページ](https://help.openai.com/ja-jp/articles/9125172-the-chatgpt-home-page)」（同）
 - OpenAI ヘルプセンター「[ChatGPT Release Notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)」（英語版、同）
 - GitHub「[openai/codex issue #46800](https://github.com/openai/codex/issues/46800)」（利用者の報告。同）
-- OpenAI Developer Community「[Regression: No way to reopen the sidebar from an open chat](https://community.openai.com/t/regression-no-way-to-reopen-the-sidebar-from-an-open-chat/1400852)」（利用者の報告、2026年12月18日取得。公式の見解は確認できていません）
+- OpenAI Developer Community「[Regression: No way to reopen the sidebar from an open chat](https://community.openai.com/t/regression-no-way-to-reopen-the-sidebar-from-an-open-chat/1400852)」（利用者の報告と11月5日のOpenAIサポートの返信。2026年12月29日取得。原因の発表は確認できていません）
 - OpenAI ヘルプセンター「[ChatGPT での会話とスケジュール済みタスクの共有](https://help.openai.com/ja-jp/articles/7925741-chatgpt-shared-links-faq)」（2026年10月17日取得。プロジェクトのヘルプとリリースノートも同じ日に取り直し）
 - OpenAI Developer Community のスレッド（利用者の報告とサポートの返信。2026年10月17日取得）: [プロジェクトが消えて会話が削除と出る](https://community.openai.com/t/entire-chatgpt-project-disappeared-chats-still-searchable-but-show-conversation-deleted-404/1394754)、[CodexのアプリのWindows版でプロジェクトの一覧が消えた（8月27日）](https://community.openai.com/t/windows-projects-disappeared-after-update-to-26-820-60940-but-chats-remain-intact/1392901)、[同（10月11日）](https://community.openai.com/t/local-projects-disappear-from-sidebar-after-windows-desktop-update/1405156)、[あとから移した会話がサイドバーに出ない](https://community.openai.com/t/project-sidebar-does-not-show-chats-added-to-a-project-afterward/1403758)、[Macのアプリに削除した会話が残る](https://community.openai.com/t/deleted-conversations-remain-in-recents-on-chatgpt-macos-app/1395892)、[もう一度試すは前の回答を置き換える](https://community.openai.com/t/where-are-options-for-choosing-better-answers-in-chatgpt/1375312)、[版の矢印が消えた（2月）](https://community.openai.com/t/chatgpt-web-update-removed-message-version-arrows-cannot-access-edited-message-history/1374666)、[再読み込みで矢印が消える（8月）](https://community.openai.com/t/urgent-regression-message-version-arrows-disappear-after-reload-including-newly-created-versions/1391636)、[矢印を戻す要望（9月）](https://community.openai.com/t/restore-the-ability-to-use-version-arrows-in-chatgpt/1394714)
 - ログアウトの状態の画面は、2026年10月5日にスマホ表示のブラウザで撮影
