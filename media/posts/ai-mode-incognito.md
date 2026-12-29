@@ -1,7 +1,7 @@
 ---
-title: 【2026年9月】Google AIモードはシークレットモードで使える？｜履歴・ログイン・出ないときの見分け方
+title: 【2026年12月】Google AIモードはシークレットモードで使える？｜履歴・ログイン・出ないときの見分け方
 date: 2026-09-30
-modified: 2026-11-27
+modified: 2026-12-30
 category: AI検索対策
 description: Google AIモードをシークレットモードで使うとどうなるかを、Chromeとアカウントのヘルプ、ログインしていない状態で試した画面から解説。履歴が残るか、中でログインしたとき、シークレットでだけ出るときの見分け方までまとめました。
 cover_tag: 使い方
@@ -27,7 +27,7 @@ Chromeのシークレットウィンドウは、Googleアカウントに自動�
 
 <figure class="post-figure"><img src="/media/images/ai-mode-incognito/04_help_incognito.jpg" alt="Google Chromeヘルプのシークレットモードを使用してデバイスに保存される情報を制限するの節。シークレットモードのブラウジングでは、Googleアカウントや他のウェブサイトに自動でログインされない、シークレットモードセッションの終了後はサイトデータやアクセスしたサイトの記録は保持されない、保存したブックマークとダウンロードしたファイルは保持されると書かれている" loading="lazy"><figcaption>Chromeのヘルプ（2026年9月30日取得）</figcaption></figure>
 
-そこで9月30日に、Googleにログインしていないスマホ表示のブラウザで、AIモードに「十五夜と十三夜の違いを教えて」と聞きました。**回答は出典つきでふつうに表示され、画面の下には続けて質問する欄も出ていました。**ヘルプ「[Google 検索の AI モードで AI による回答を取得する](https://support.google.com/websearch/answer/16011537?hl=ja)」の開き方の節（google.com/ai・検索結果の［AI モード］・Googleアプリ）にも、ログインの条件は書かれていません。ただし同じヘルプ（2026年11月27日時点）では、上位のモデルのGemini 4 Carbonを使うには個人のGoogleアカウントへのログインが必要で、図やシミュレーションを操作できるインタラクティブなビジュアルはログイン済みの人に英語で提供すると書かれています。ヘルプでログインが必要と書かれているのは、この2つです。
+そこで9月30日に、Googleにログインしていないスマホ表示のブラウザで、AIモードに「十五夜と十三夜の違いを教えて」と聞きました。**回答は出典つきでふつうに表示され、画面の下には続けて質問する欄も出ていました。**ヘルプ「[Google 検索の AI モードで AI による回答を取得する](https://support.google.com/websearch/answer/16011537?hl=ja)」の開き方の節（google.com/ai・検索結果の［AI モード］・Googleアプリ）にも、ログインの条件は書かれていません。ただし同じヘルプ（2026年12月30日時点）では、Gemini 4のモデル（Hydrogen・Neon・Carbon）をメニューから選んで使うには個人のGoogleアカウントへのログインが必要で、図やシミュレーションを操作できるインタラクティブなビジュアルはログイン済みの人に英語で提供すると書かれています。[画像生成のヘルプ](https://support.google.com/websearch/answer/16649374?hl=ja)によると画像の作成にもログインが必要です。
 
 <figure class="post-figure post-figure--sp"><img src="/media/images/ai-mode-incognito/02_sp_aimode_logout.jpg" alt="Googleにログインしていないスマホ表示のブラウザで、AIモードに十五夜と十三夜の違いを教えてと聞いた画面。右上にログインのボタンがあり、十五夜と十三夜の時期と呼び方の違いを説明する回答と出典が表示され、下に質問するの入力欄がある" loading="lazy"><figcaption>ログインしていない状態のAIモード。回答は表示された（2026年9月30日）</figcaption></figure>
 
@@ -101,7 +101,7 @@ Geminiで履歴を残さずに話す方法は[Geminiのシークレットモー�
 ## よくある質問
 
 ### シークレットモードでGoogle AIモードは使えますか？
-9月30日にログインしていない状態で試したところ、AIモードの回答は表示されました。シークレットウィンドウも自動でログインしない状態で開くため、同じように使えると見ています。ただし高度な画像生成やインタラクティブなビジュアルなど、ログインが必要な機能は使えません。
+9月30日にログインしていない状態で試したところ、AIモードの回答は表示されました。シークレットウィンドウも自動でログインしない状態で開くため、同じように使えると見ています。ただし画像の作成やインタラクティブなビジュアルなど、ログインが必要な機能は使えません。
 
 ### シークレットモードで使ったAIモードの履歴は残りますか？
 ログインしていなければ、アカウントの履歴には入りません。9月30日の画面では履歴のボタンを押すとログインするよう案内が出ました。
@@ -125,7 +125,9 @@ Geminiで履歴を残さずに話す方法は[Geminiのシークレットモー�
 
 - Google Chrome ヘルプ「[シークレット モードでブラウジングする](https://support.google.com/chrome/answer/95464?hl=ja&co=GENIE.Platform%3DDesktop)」（2026年9月30日取得）
 - Google アカウント ヘルプ「[アクティビティを削除する](https://support.google.com/accounts/answer/465?hl=ja)」（2026年9月30日取得）
-- Google 検索 ヘルプ「[Search Labs の「AI モード」](https://support.google.com/websearch/answer/16296315?hl=ja)」「[Google 検索の AI モードで AI による回答を取得する](https://support.google.com/websearch/answer/16011537?hl=ja)」（2026年9月30日取得）
+- Google 検索 ヘルプ「[Search Labs の「AI モード」](https://support.google.com/websearch/answer/16296315?hl=ja)」（2026年9月30日取得）
+- Google 検索 ヘルプ「[Google 検索の AI モードで AI による回答を取得する](https://support.google.com/websearch/answer/16011537?hl=ja)」（2026年12月30日取得）
+- Google 検索 ヘルプ「[Google 検索で画像を作成、編集する](https://support.google.com/websearch/answer/16649374?hl=ja)」（2026年12月30日取得）
 - Yahoo!知恵袋「[GoogleAI検索ですが通常だとこの機能が出ないのですがシークレットウインドウだと出ました](https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q10320126715)」（2025年9月19日）
 - Google 検索 ヘルプ「[Google アプリの設定を変更する](https://support.google.com/websearch/answer/2839743?hl=ja&co=GENIE.Platform%3DiOS)」（iPhone と iPad、2026年11月9日取得）
 - jetstream.blog「[知らなかった。iOS Google「シークレット モード」ジェスチャー切り替え](https://jetstream.blog/2026/05/11/ios-google-incognito-mode-switch-gesture/)」（2026年5月11日）
