@@ -1,6 +1,7 @@
 ---
-title: 【2026年11月】Devinとは？料金・使い方と会社で入れる前に決めること
+title: 【2026年12月】Devinとは？料金・使い方と会社で入れる前に決めること
 date: 2026-11-12
+modified: 2026-12-29
 category: AIエージェント
 keyword: devin
 description: Devin（Devin AI）とは何かを公式情報で解説。できること、Free・Pro・Max・Teamsの料金（月$20〜）とEnterpriseのACU、使い方、コードとデータの扱い、会社で入れる前に決めることまで。
@@ -216,7 +217,7 @@ CognitionがWindsurfを買収し、2026年6月2日にWindsurfはDevin Desktopに
 
 ### Devin DesktopはAIエージェントですか？
 
-Devin Desktop自体はエージェントではなく、手元とクラウドのエージェントをまとめて動かすエディタです。作業を任せる本体はクラウドで動くDevinで、Desktopはその進捗を画面で確認し結果を取り込む窓口です。
+AIエージェントを内蔵したエディタ（IDE）です。手元で動くエージェントのDevin Localを備え、クラウドで作業するDevin Cloudのエージェントとあわせて、Agent Command Centerという画面で管理できます。
 
 ### DevinのACUはいくらですか？
 
