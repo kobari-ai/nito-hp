@@ -10,6 +10,21 @@
       gtag('js', new Date());
       gtag('config', 'G-4LTJW13T70');
     </script>
+    <!-- ChatGPT 広告の計測 Pixel（2026-12-24。広告からの訪問を /aio/ で覚え、問い合わせ完了で lead_created を送る） -->
+    <script>
+      (function (w, d, s, u) {
+        if (w.oaiq) return;
+        var q = function () { q.q.push(arguments); };
+        q.q = [];
+        w.oaiq = q;
+        var js = d.createElement(s);
+        js.async = true;
+        js.src = u;
+        var f = d.getElementsByTagName(s)[0];
+        f.parentNode.insertBefore(js, f);
+      })(window, document, "script", "https://bzrcdn.openai.com/sdk/oaiq.min.js");
+      oaiq("init", { pixelId: "WFpet1GGoj4audY6DjEUQM" });
+    </script>
     <!-- Microsoft Clarity -->
     <script type="text/javascript">
       (function(c,l,a,r,i,t,y){
@@ -29,7 +44,10 @@
     <meta property="og:description" content="株式会社nitoへのお問い合わせフォームです。AI検索対策（AIO）やAIエージェント構築のご相談、業務提携のご連絡をお受けしています。1営業日以内にご返信します。">
     <meta property="og:url" content="https://nito-0210.com/contact.html">
     <meta property="og:image" content="https://nito-0210.com/og-default.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://nito-0210.com/og-default.png">
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1079,6 +1097,10 @@
                         lead_category: payload.category || '',
                         lead_referral: payload.referral || ''
                     });
+                }
+                // ChatGPT 広告: generate_lead と同じ相談だけ lead_created を送る（業務提携・イベントは数えない）
+                if (typeof oaiq === 'function' && !['partnership', 'event'].includes(categoryValue)) {
+                    oaiq('measure', 'lead_created', { type: 'customer_action' });
                 }
             } catch (error) {
                 console.error('[contact] 送信失敗:', error);
