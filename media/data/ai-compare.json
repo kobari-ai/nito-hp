@@ -26,11 +26,11 @@
     "chatgpt": "2026-10-27",
     "gemini": "2026-12-24",
     "claude": "2026-12-22",
-    "ai_mode": "2026-12-22"
+    "ai_mode": "2026-12-29"
   },
   "last_changed": {
-    "date": "2026-12-15",
-    "text": "Geminiアプリの画像の作成のモデルが、使用量上限のヘルプの機能の表でNano Banana 3に（AIプランなしを含む全プランで使える）。表から「Nano Banana Proで画像の再度生成」の行がなくなった。日本語の画像のヘルプはNano Banana 2の表記のままで、公式の中で表記が分かれている"
+    "date": "2026-12-29",
+    "text": "AIモードのヘルプで、Gemini 4の全モデルに1日ごとの使用量上限がある場合があると記載され、上位のモデル（Neon・Carbon）の対象がGoogle AI ProとUltraになった。画像のモデルはNano Banana 3（12月29日に確認）"
   },
   "tables": [
     {
@@ -59,7 +59,7 @@
               ]
             },
             "ai_mode": {
-              "text": "通常の質問は記載なし。Gemini 4 Carbon・画像に1日の上限",
+              "text": "Gemini 4のモデルは1日の上限がある場合あり（回数の記載なし）。画像は24時間の枚数の上限",
               "src": [
                 "m1",
                 "m2"
@@ -92,7 +92,7 @@
               ]
             },
             "ai_mode": {
-              "text": "Gemini 4 Hydrogen（使える人の条件は記載なし）。Gemini 4 Carbonは有料プラン向け（ヘルプはUltraのみ、プランのページはProにも記載）",
+              "text": "Gemini 4 Hydrogen（AIモードが使える全員）。Neon・CarbonはGoogle AI Pro・Ultraの18歳以上",
               "src": [
                 "m1"
               ]
@@ -730,12 +730,12 @@
       "fetch_url": "https://support.google.com/websearch/answer/16011537?hl=ja",
       "auto": true,
       "watch": [
-        "Gemini 4 Carbon には 1 日ごとの使用量上限",
-        "18 歳以上の Google AI Ultra 定期購入者",
-        "AI モードの Gemini 4 Hydrogen は",
+        "Gemini 4 モデルには、1 日ごとの使用量上限",
+        "Google AI Pro と Google AI Ultra",
+        "Gemini 4 Hydrogen は",
         "PDF などのファイルを使用して質問する"
       ],
-      "checked": "2026-12-22"
+      "checked": "2026-12-29"
     },
     {
       "id": "m2",
@@ -749,9 +749,9 @@
         "Plus: 24 時間あたり最大 50 枚",
         "Pro: 24 時間あたり最大 100 枚",
         "Ultra: 24 時間あたり最大 1,000 枚",
-        "AI モードで Nano Banana"
+        "Nano Banana 3"
       ],
-      "checked": "2026-12-22"
+      "checked": "2026-12-29"
     },
     {
       "id": "m3",
@@ -862,6 +862,15 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-29",
+      "ai": "ai_mode",
+      "text": "AIモードのヘルプで、Gemini 4の全モデルに1日ごとの使用量上限がある場合があると記載され、上位のモデル（Neon・Carbon）の対象がGoogle AI ProとUltraになった。画像のモデルはNano Banana 3（12月29日に確認）",
+      "src": [
+        "m1",
+        "m2"
+      ]
+    },
     {
       "date": "2026-12-15",
       "ai": "gemini",
