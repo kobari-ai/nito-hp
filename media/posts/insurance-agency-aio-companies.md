@@ -35,15 +35,15 @@ cover_sub: 法人と個人の相談予約を増やす依頼先
 <!-- table:even -->
 | 会社 | 成果の評価方法（公式の記載） | 支援の範囲 | 料金（公式の記載） |
 |---|---|---|---|
-| 株式会社仁頼（保険代理店の支援事例あり） | GA4で確認するAI経由の流入と成果 | AIO・LLMO対策、ツール「GEO Hack Suite」、SEOと広告運用 | 支援は月128,000円〜（初期費用198,000円〜）、GEO Hack Suiteだけなら月14,800円〜（税抜） |
+| 株式会社仁頼（保険代理店の支援事例あり） | 社名の登場回数と自社ページの引用、AI経由の訪問とフォームの完了件数 | AIO・LLMO対策、ツール「GEO Hack Suite」、SEOと広告運用 | 支援は月128,000円〜（初期費用198,000円〜）、GEO Hack Suiteだけなら月14,800円〜（税抜） |
 | 株式会社nito | AI経由の相談予約の件数（法人・個人別） | 代理店の情報の整理・ページの制作・週次の改善・利用者と同じ画面での計測・AI経由の相談予約の計測 | 無料の現状分析のあと見積もり |
-| 株式会社デジタルアイデンティティ（大手保険会社の支援事例あり） | 言及率・引用率・参照率、GA4で確認するAIからの流入、商談時のヒアリング | 戦略設計・月次コンサル・記事とFAQの制作・構造化データの実装とページの改修・外部サイトへの掲載交渉 | 記載なし（伴走は最低6ヶ月、分析ツールだけなら月10万円〜・税抜） |
+| 株式会社デジタルアイデンティティ（大手保険会社の支援事例あり） | 言及率・引用率・参照率、GA4で確認するAIからの流入、商談時のヒアリング | 戦略設計・月次コンサル・記事とFAQの制作・構造化データの実装とページの改修・外部サイトへの掲載交渉 | 伴走の金額は記載なし（最低6ヶ月）。分析ツールのみは月10万円〜（税抜） |
 | PLAN-B（生命保険のAI調査を公開） | AIの引用率、AI経由のセッション数とコンバージョン数 | ブランド認識調査・戦略・構造化データ・一次情報の制作・デジタルPR | 調査90万円〜（初月）、コンサル70万円〜/月（2ヶ月目以降）、記事8万円〜 |
 | Optyino.ai（保険相談の質問を分析） | 言及率・引用元・AI経由の実流入（GA4連携） | 計測ツールと、施策の実行まで担当者がつくGEOコンサルティング | ツール5,990円〜35,900円/月（月契約・税抜）、コンサルは問い合わせ |
 | 株式会社STSデジタル（損害保険会社と取引） | 公式に記載なし | 構造化データの実装・専門家への取材・サイテーションの強化・記事監修 | 記載なし |
 | Revimy（保険代理店向けの解説を公開） | 主要なAIに地域の質問を月1回入力し、掲載の有無を記録 | 店舗のAIO診断・Googleビジネスプロフィールの登録代行・口コミの仕組み | AIO診断は無料、GBPの登録代行は19,800円（買い切り。年間契約なら0円）、口コミの仕組みは月9,800円〜（税抜） |
 
-月額を統一して比較すると、公式に掲載されている中で最も低いのはOptyino.aiの計測ツール（月契約で月5,990円、上位のプロで月35,900円、いずれも税抜）です。伴走型の月額を掲載しているのはPLAN-Bと仁頼です。PLAN-Bは2ヶ月目以降が月70万円からで、記事は1本8万円からの別料金、仁頼は月128,000円から（税抜、初期費用198,000円から）です。ツールは仁頼が月14,800円から、デジタルアイデンティティが月10万円から（いずれも税抜）、Revimyは口コミの仕組みが月9,800円から（税抜）で、nitoとSTSデジタルは金額の掲載がありません。業種を問わず依頼先を幅広く比較する場合は[AIO対策会社おすすめ23選](/media/aio-taisaku-companies/)、LLMOの名称で探す場合は[LLMO対策会社の比較](/media/llmo-companies/)が参考になります。
+月額を統一して比較すると、公式に掲載されている中で最も低いのはOptyino.aiの計測ツール（月契約で月5,990円、上位のプロで月35,900円、いずれも税抜）です。伴走型の月額を掲載しているのはPLAN-Bと仁頼です。PLAN-Bは2ヶ月目以降が月70万円からで、記事は1本8万円からの別料金、仁頼は月128,000円から（税抜、初期費用198,000円から）です。計測ツールは仁頼が月14,800円から、デジタルアイデンティティが月10万円からです（いずれも税抜）。Revimyは口コミの仕組みが月9,800円から（税抜）で、nitoとSTSデジタルは金額の掲載がありません。業種を問わず依頼先を幅広く比較する場合は[AIO対策会社おすすめ23選](/media/aio-taisaku-companies/)、LLMOの名称で探す場合は[LLMO対策会社の比較](/media/llmo-companies/)が参考になります。
 
 ## 保険代理店のAIO対策とは？他の業界と何が違う？
 
@@ -92,7 +92,7 @@ AIは代理店を推薦するとき、取扱保険会社の数や相談料、対
 
 言及率は施策の途中で確認する指標にはなりますが、契約件数そのものではありません。名前が挙がる質問が保険の一般的な仕組みを尋ねるものばかりでは、相談予約が増えない場合もあります。
 
-**どの相談の種類のどの質問で名前が挙がれば予約につながるかを先に定め、受付で認知経路まで確認する会社**であれば、費用対効果を予約と契約の件数で確認できます。比較した会社ではnitoが予約フォームに「何で知ったか」「AIに何を質問したか」の項目を追加し、AIで知った人からの相談予約の件数を法人と個人に分けて月次で報告します。PLAN-BはAI経由のセッション数とコンバージョン数の可視化を、仁頼はGA4でのAI経由の流入と成果の確認を、Optyino.aiはGA4と連携したAI経由の実流入の計測を、デジタルアイデンティティはGA4での流入確認と商談時のヒアリングを、それぞれ公式に掲げています。
+**どの相談の種類のどの質問で名前が挙がれば予約につながるかを先に定め、受付で認知経路まで確認する会社**であれば、費用対効果を予約と契約の件数で確認できます。比較した会社ではnitoが予約フォームに「何で知ったか」「AIに何を質問したか」の項目を追加し、AIで知った人からの相談予約の件数を法人と個人に分けて月次で報告します。PLAN-BはAI経由のセッション数とコンバージョン数の可視化を、仁頼はAI経由の訪問とフォームの完了件数の確認を、Optyino.aiはGA4と連携したAI経由の実流入の計測を、デジタルアイデンティティはGA4での流入確認と商談時のヒアリングを、それぞれ公式に掲げています。
 
 ### 相談者と同じ画面で計測しているか
 
@@ -112,7 +112,7 @@ AIの回答の取得方式は2種類で、プログラム用の接続口（API�
 
 仁頼は保険代理店の支援事例を公開しています。保険代理店F様の事例ではSEOと広告運用で問い合わせが3倍になりました。
 
-AIO・LLMO対策にも対応し、支援のプランは月128,000円〜（初期費用198,000円〜）、ツールの「GEO Hack Suite」だけなら月14,800円〜（いずれも税抜）です。**GA4でAI経由の流入と成果を確認する**としています。
+AIO・LLMO対策にも対応し、支援のプランは月128,000円〜（初期費用198,000円〜）、ツールの「GEO Hack Suite」だけなら月14,800円〜（いずれも税抜）です。**社名の登場回数と自社ページの引用を分けて記録し、アクセス解析で判別できるAI経由の訪問とフォームの完了件数も確認する**としています。
 
 保険代理店のSEOや広告の実績を持つ会社に、AI検索対策もあわせて依頼したい代理店に適しています。
 
@@ -152,7 +152,7 @@ AIO・LLMO対策にも対応し、支援のプランは月128,000円〜（初期
 |---|---|
 | 依頼できる内容 | 毎月の分析と施策の提案、CEPを起点にした戦略設計、FAQや記事の制作、構造化データの実装やページの改修、比較サイトなど外部への掲載交渉 |
 | 観測するAI | ChatGPTとGeminiが中心（Perplexity・Copilot・Claudeは要相談） |
-| 料金（公式の記載） | 金額の掲載なし（分析ツールだけなら月10万円〜・税抜）。毎月の伴走は6ヶ月以上の契約で、現状調査のみの依頼も可能 |
+| 料金（公式の記載） | 伴走の金額は掲載なし（分析ツールのみは月10万円〜・税抜）。毎月の伴走は6ヶ月以上の契約で、現状調査のみの依頼も可能 |
 
 比較サイトや保険メディアでの掲載内容まで改善したい代理店に適しています。
 
@@ -226,7 +226,7 @@ Revimyは株式会社スマッチプラスの口コミ・MEO・AIO対策のサ�
 - 金融庁「[令和７年保険業法改正に係る内閣府令及び「保険会社向けの総合的な監督指針」等の一部改正（案）に対するパブリックコメントの結果等の公表について](https://www.fsa.go.jp/news/r8/hoken/20260828/20260828.html)」（2026年8月28日、2028年3月1日施行・適用）
 - 金融庁「[保険会社向けの総合的な監督指針（Ⅱ－４ 業務の適切性）](https://www.fsa.go.jp/common/law/guide/ins/02d.html)」
 - e-Gov法令検索「[保険業法](https://laws.e-gov.go.jp/law/407AC0000000105)」第300条
-- 各社の公式サイト（2027年1月2日確認）: <a href="https://jinrai.co.jp/geo-hack/" rel="nofollow noopener" target="_blank">仁頼 GEO Hackの料金</a>・<a href="https://www.geo-hack-suite.app/" rel="nofollow noopener" target="_blank">GEO Hack Suite</a>・<a href="https://digitalidentity.co.jp/service/llmo/llmo-analytics/" rel="nofollow noopener" target="_blank">デジタルアイデンティティ LLMO分析ツール</a>・<a href="https://digitalidentity.co.jp/service/llmo/" rel="nofollow noopener" target="_blank">デジタルアイデンティティ LLMOコンサルティング</a>・<a href="https://www.plan-b.co.jp/solution/seo/llmo-consulting/" rel="nofollow noopener" target="_blank">PLAN-B LLMOコンサルティング</a>・<a href="https://optyino.ai/pricing" rel="nofollow noopener" target="_blank">Optyino.ai 料金プラン</a>・<a href="https://sts-d.com/business/web-strategy/aio/" rel="nofollow noopener" target="_blank">STSデジタル AIO対策代行</a>と<a href="https://sts-d.com/about/" rel="nofollow noopener" target="_blank">会社概要</a>・<a href="https://revimy.jp/columns/insurance-agency-aio" rel="nofollow noopener" target="_blank">Revimy 保険代理店AIO</a>と<a href="https://revimy.jp/gbp_setup" rel="nofollow noopener" target="_blank">GBP登録代行</a>・<a href="https://jinrai.co.jp/blog/case/case-insurance-agency/" rel="nofollow noopener" target="_blank">仁頼 保険代理店の事例</a>と<a href="https://jinrai.co.jp/" rel="nofollow noopener" target="_blank">会社サイト</a>・<a href="https://optyino.ai/faq" rel="nofollow noopener" target="_blank">Optyino.ai よくある質問</a>
+- 各社の公式サイト（2027年1月2日確認）: <a href="https://revimy.jp/" rel="nofollow noopener" target="_blank">Revimy 料金</a>・<a href="https://jinrai.co.jp/geo-hack/" rel="nofollow noopener" target="_blank">仁頼 GEO Hackの料金</a>・<a href="https://www.geo-hack-suite.app/" rel="nofollow noopener" target="_blank">GEO Hack Suite</a>・<a href="https://digitalidentity.co.jp/service/llmo/llmo-analytics/" rel="nofollow noopener" target="_blank">デジタルアイデンティティ LLMO分析ツール</a>・<a href="https://digitalidentity.co.jp/service/llmo/consulting/" rel="nofollow noopener" target="_blank">デジタルアイデンティティ LLMOコンサルティング</a>・<a href="https://www.plan-b.co.jp/solution/seo/llmo-consulting/" rel="nofollow noopener" target="_blank">PLAN-B LLMOコンサルティング</a>・<a href="https://optyino.ai/pricing" rel="nofollow noopener" target="_blank">Optyino.ai 料金プラン</a>・<a href="https://sts-d.com/business/web-strategy/aio/" rel="nofollow noopener" target="_blank">STSデジタル AIO対策代行</a>と<a href="https://sts-d.com/about/" rel="nofollow noopener" target="_blank">会社概要</a>・<a href="https://revimy.jp/columns/insurance-agency-aio" rel="nofollow noopener" target="_blank">Revimy 保険代理店AIO</a>と<a href="https://revimy.jp/gbp_setup" rel="nofollow noopener" target="_blank">GBP登録代行</a>・<a href="https://jinrai.co.jp/blog/case/case-insurance-agency/" rel="nofollow noopener" target="_blank">仁頼 保険代理店の事例</a>と<a href="https://jinrai.co.jp/" rel="nofollow noopener" target="_blank">会社サイト</a>・<a href="https://optyino.ai/faq" rel="nofollow noopener" target="_blank">Optyino.ai よくある質問</a>
 - デジタルアイデンティティ「<a href="https://digitalidentity.co.jp/blog/llmo/life-insurance-llmo-report.html" rel="nofollow noopener" target="_blank">生命保険業界、AIに最も言及されるブランドは回答の何%に登場するのか</a>」（2026年11月19日更新）
 - PLAN-B「[AIがおすすめする生命保険会社は、消費者の想起とどこまで重なる？](https://www.zaikei.co.jp/releases/3634284/)」（2026年9月29日）・「<a href="https://www.plan-b.co.jp/news/search-write_update_202610/" rel="nofollow noopener" target="_blank">SEARCH WRITEのアップデート（LLMO/GEOエージェント）</a>」（2026年10月19日）
 - Optyino.ai「<a href="https://optyino.ai/press/ai-insurance-fp-brand-search-query-study" rel="nofollow noopener" target="_blank">AIが保険相談で検索するブランドとは？</a>」（2026年7月15日）
